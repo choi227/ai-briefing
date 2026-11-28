@@ -85,7 +85,13 @@ h2{font-size:58px;font-weight:800;letter-spacing:-.035em;line-height:1.22;margin
 .mag .media{margin-top:36px;height:620px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border-radius:24px;overflow:hidden;background:#1c1f29}
 .mag .media>svg{width:100%;height:100%;background:#f5f5f5}
 .mag .media>img{width:100%;height:100%;object-fit:contain;background:#f4f4f4}
-.mag .media .code{margin:0;width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;border-radius:0;font-size:24px}
+.mag .media .term{width:100%;height:100%;background:#11131a;border:2px solid #262a36;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.mag .media .term .bar{height:54px;display:flex;align-items:center;gap:12px;padding:0 26px;background:#1c1f29;font-size:22px;color:#8d919c}
+.mag .media .term .bar i{width:16px;height:16px;border-radius:50%;background:#3a3d48;display:inline-block}
+.mag .media .term .code{flex:1;font-size:27px;padding:44px 38px}
+.code .p{color:#c9b6ff}
+.code .cur{display:inline-block;width:.6em;height:1.1em;background:#c9b6ff;vertical-align:-.15em}
+.mag .media .code{margin:0;width:100%;height:100%;display:block;padding:60px 40px;border-radius:0;font-size:24px}
 .mag .media .pts{width:100%;padding:0 44px;margin:0}
 .mag .media .pts div{background:#262a36;color:#e8e6f0}
 .mag .media .pts div strong{color:#c9b6ff}
@@ -130,7 +136,7 @@ const n = p.slides.length + 2;
 const head = (i, dark) => `<div class="brand">${PIECE}${BRAND}</div><div class="no">${i} / ${n}</div>`;
 const foot = () => `<div class="foot">${HANDLE}<span>${p.series || ''}</span></div>`;
 const pages = [];
-const motion = new Set();
+const motion = new Map();
 
 const c = p.cover;
 const img = f => `data:image/${path.extname(f).slice(1).replace('jpg','jpeg')};base64,${fs.readFileSync(path.resolve(path.dirname(src), f)).toString('base64')}`;
@@ -165,10 +171,10 @@ p.slides.forEach((s, j) => {
     let media = '';
     if (s.svg) media = fs.readFileSync(path.resolve(path.dirname(src), s.svg), 'utf8');
     else if (s.image) media = `<img src="data:image/${path.extname(s.image).slice(1)};base64,${fs.readFileSync(path.resolve(path.dirname(src), s.image)).toString('base64')}">`;
-    else if (s.code) media = `<div class="code">${esc(s.code).replace(/^(#.*)$/gm, '<span class="c">$1</span>')}</div>`;
+    else if (s.code) { const hl = esc(s.code).replace(/^(#.*)$/gm, '<span class="c">$1</span>').replace(/^(&gt; )/gm, '<span class="p">$1</span>'); media = s.terminal ? `<div class="term"><div class="bar"><i></i><i></i><i></i><span>${esc(s.terminal)}</span></div><div class="code" data-full="${esc(s.code)}">${hl}</div></div>` : `<div class="code">${hl}</div>`; }
     else if (s.points) media = `<div class="pts">${s.points.map(t => `<div>${t.label ? `<strong>${esc(t.label)}</strong>` : ''}${rich(t.text ?? t)}</div>`).join('')}</div>`;
     else if (s.repo) media = inner.slice(0, inner.indexOf('<div class="panel">'));
-    if (s.motion) motion.add(pages.length);
+    if (s.motion) motion.set(pages.length, s.motionSecs || p.motionSecs || 6);
     pages.push(`<div class="pg mag">${head(i, true)}<div class="media">${media}</div><div class="num">${j + 1}</div><h2>${rich(s.heading)}</h2>${s.body ? `<div class="body">${rich(s.body)}</div>` : ''}${s.source ? `<div class="src">출처: ${esc(s.source)}</div>` : ''}${foot()}</div>`);
     return;
   }
@@ -199,6 +205,10 @@ window.__seek=t=>{
   document.querySelectorAll('[data-t]').forEach(g=>{const a=+g.dataset.t;const p=ease(E(a,a+.45,t));g.style.opacity=p;if(g.classList.contains('pop'))g.style.transform='scale('+(.85+.15*p+(g.classList.contains('focal')&&t>a+.45?0.03*Math.sin((t-a-.45)*4):0))+')'});
   document.querySelectorAll('[data-draw]').forEach(l=>{const a=+l.dataset.draw;const L=l.getTotalLength();const p=ease(E(a,a+.5,t));if(!l.dataset.m){l.dataset.m=l.getAttribute('marker-end')||'';}l.style.strokeDasharray=L;l.style.strokeDashoffset=L*(1-p);if(p<.98)l.removeAttribute('marker-end');else if(l.dataset.m)l.setAttribute('marker-end',l.dataset.m)});
   const r=document.getElementById('route'),pk=document.getElementById('packet');if(r&&pk){if(t<3.8){pk.setAttribute('opacity',0)}else{const L=r.getTotalLength();const ph=((t-3.8)%1.8)/1.8;const q=r.getPointAtLength(L*ph);pk.setAttribute('cx',q.x);pk.setAttribute('cy',q.y);pk.setAttribute('opacity',ph<.08?ph/.08:ph>.92?(1-ph)/.08:1);pk.style.filter='drop-shadow(0 0 4px rgba(191,69,32,.9))'}}
+  document.querySelectorAll('.mag .media .pts>div').forEach((d,i)=>{const p=ease(E(.7+i*.35,1.15+i*.35,t));d.style.opacity=p;d.style.transform='translateX('+((1-p)*-70)+'px)';d.style.boxShadow=(t>1.15+i*.35&&t<1.6+i*.35)?'0 0 0 3px rgba(201,182,255,.55)':'none'});
+  document.querySelectorAll('[data-fly]').forEach(g=>{const [dx,dy]=g.dataset.fly.split(',').map(Number);const a=+g.dataset.t;const p=ease(E(a,a+.5,t));g.setAttribute('transform','translate('+(dx*(1-p))+','+(dy*(1-p))+')')});
+  document.querySelectorAll('[data-ring]').forEach(c=>{const a=+c.dataset.ring;if(t<a){c.setAttribute('opacity',0);return}const ph=((t-a)%1.3)/1.3;c.setAttribute('r',6+ph*24);c.setAttribute('opacity',1-ph)});
+  document.querySelectorAll('.code[data-full]').forEach(c=>{const full=c.dataset.full;let n=0,tt=.7;for(;n<full.length;n++){tt+=full[n]==='\\n'?.35:1/34;if(tt>t)break}const shown=full.slice(0,n);const esc=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');c.innerHTML=esc(shown).replace(/^(#.*)$/gm,'<span class="c">$1</span>').replace(/^(&gt; )/gm,'<span class="p">$1</span>')+(Math.floor(t*2.5)%2||n<full.length?'<span class="cur"></span>':'')});
   document.querySelectorAll('.mag h2 b').forEach(b=>{const p=ease(E(1.3,2.0,t));b.style.backgroundImage='linear-gradient(transparent 68%, rgba(124,77,255,.5) 68%)';b.style.backgroundRepeat='no-repeat';b.style.backgroundSize=(p*100)+'% 100%'});
 };`;
 const browser = await chromium.launch();
@@ -213,7 +223,7 @@ for (let i = 0; i < pages.length; i++) {
     const { execFileSync } = await import('node:child_process');
     const tmp = fs.mkdtempSync(path.join(outDir, 'f-'));
     await page.evaluate(SEEK);
-    const fps = 30, secs = p.motionSecs || 6;
+    const fps = 30, secs = motion.get(i);
     for (let f = 0; f < fps * secs; f++) {
       await page.evaluate(t => window.__seek(t), f / fps);
       await page.screenshot({ path: path.join(tmp, `${String(f).padStart(4, '0')}.jpg`), type: 'jpeg', quality: 95 });

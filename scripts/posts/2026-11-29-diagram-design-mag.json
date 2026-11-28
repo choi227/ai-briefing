@@ -29,10 +29,11 @@
       "motion": true
     },
     {
-      "image": "img/dd-quadrant.png",
       "heading": "4분면부터 간트까지 **52종**",
       "body": "\"효과 대비 노력 4분면 그려 줘\"처럼 평소 말투로 부탁하면 알아서 골라 그려요.",
-      "source": "diagram-design 공식 예시 (MIT)"
+      "source": "diagram-design 공식 예시 (MIT)",
+      "svg": "img/dd-quadrant-anim.svg",
+      "motion": true
     },
     {
       "points": [
@@ -54,12 +55,16 @@
         }
       ],
       "heading": "깔끔한 비결은 **빼기**",
-      "body": "AI에게 없던 디자인 취향을 규칙으로 적어 넣은 스킬이에요."
+      "body": "AI에게 없던 디자인 취향을 규칙으로 적어 넣은 스킬이에요.",
+      "motion": true
     },
     {
-      "code": "# Claude Code\n/plugin marketplace add cathrynlavery/diagram-design\n/plugin install diagram-design@diagram-design\n\n# Cursor·Codex 등\nnpx skills add cathrynlavery/diagram-design",
+      "code": "> /plugin marketplace add cathrynlavery/diagram-design\n> /plugin install diagram-design@diagram-design\n\n# 설치 끝. 이제 말로 부탁하면 돼요\n> 우리 서비스 구조도 그려 줘",
       "heading": "설치는 **명령어 두 줄**",
-      "body": "설치한 뒤 \"우리 서비스 구조도 그려 줘\"처럼 부탁하면 끝이에요."
+      "body": "Cursor·Codex에선 터미널에 **npx skills add** 한 줄이면 돼요.",
+      "terminal": "Claude Code",
+      "motion": true,
+      "motionSecs": 7
     },
     {
       "points": [
@@ -77,7 +82,8 @@
         }
       ],
       "heading": "쓰기 전에 알아 둘 점",
-      "body": "자주 고치는 개발 문서엔 Mermaid가 낫다고 **제작자도** 적어 뒀어요."
+      "body": "자주 고치는 개발 문서엔 Mermaid가 낫다고 **제작자도** 적어 뒀어요.",
+      "motion": true
     }
   ],
   "outro": {

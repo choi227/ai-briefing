@@ -1,0 +1,31 @@
+<svg viewBox="100 64 800 380" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+<style>@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;family=Geist+Mono:wght@400;600&amp;display=swap');.pop,.fade{transform-box:fill-box;transform-origin:center}</style>
+<defs>
+          <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
+          </pattern>
+        </defs>
+<rect x="0" y="0" width="1000" height="500" fill="#f5f5f5"/><rect x="0" y="0" width="1000" height="500" fill="url(#dots)" opacity="0.55"/>
+<rect data-t="3.3" x="120" y="80" width="380" height="170" fill="rgba(191,69,32,0.07)"/>
+<line data-draw="0.2" x1="120" y1="250" x2="880" y2="250" stroke="rgba(45,49,66,0.45)" stroke-width="1"/>
+<line data-draw="0.45" x1="500" y1="80" x2="500" y2="420" stroke="rgba(45,49,66,0.45)" stroke-width="1"/>
+<g data-t="0.9"><text x="880" y="266" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.14em">HIGH EFFORT →</text><text x="120" y="266" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">← LOW EFFORT</text><text x="512" y="80" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">↑ HIGH IMPACT</text><text x="512" y="432" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">↓ LOW IMPACT</text></g>
+<g data-t="1.1"><text x="140" y="104" fill="#bf4520" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.18em" font-weight="600">DO FIRST</text><text x="860" y="104" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.18em">MAJOR PROJECTS</text><text x="140" y="412" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.18em">QUICK WINS</text><text x="860" y="412" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.18em">AVOID</text></g>
+<g data-t="1.50" data-fly="180,50"><circle cx="320" cy="200" r="4" fill="#2d3142"/>
+        <text x="332" y="204" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Update changelog</text></g>
+<g data-t="1.72" data-fly="-120,110"><circle cx="620" cy="140" r="4" fill="#2d3142"/>
+        <text x="632" y="144" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Design v4 refresh</text></g>
+<g data-t="1.94" data-fly="-260,70"><circle cx="760" cy="180" r="4" fill="#2d3142"/>
+        <text x="772" y="184" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">New publication</text></g>
+<g data-t="2.16" data-fly="240,-70"><circle cx="260" cy="320" r="4" fill="#2d3142"/>
+        <text x="272" y="324" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Fix footer link</text></g>
+<g data-t="2.38" data-fly="140,-130"><circle cx="360" cy="380" r="4" fill="#2d3142"/>
+        <text x="372" y="384" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Update OG tags</text></g>
+<g data-t="2.60" data-fly="-140,-130"><circle cx="640" cy="380" r="4" fill="#2d3142"/>
+        <text x="652" y="384" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Rewrite build pipeline</text></g>
+<g data-t="2.82" data-fly="-280,-70"><circle cx="780" cy="320" r="4" fill="#2d3142"/>
+        <text x="792" y="324" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Port to Nuxt</text></g>
+<circle data-ring="3.4" cx="220" cy="140" r="6" fill="none" stroke="#bf4520" stroke-width="1.5" opacity="0"/>
+<g data-t="3.0" data-fly="280,110"><circle cx="220" cy="140" r="6" fill="#bf4520"/>
+        <text x="232" y="144" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif">Schematic skill v4</text></g>
+</svg>
