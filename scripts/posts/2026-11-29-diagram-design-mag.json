@@ -18,13 +18,15 @@
         "lang": "HTML"
       },
       "heading": "깃허브에서 지금 뜨는\n**도표 스킬**",
-      "body": "**diagram-design**은 말로 부탁하면 도표를 그려 주는 무료 스킬이에요. 하루에만 별 725개를 받았어요."
+      "body": "**diagram-design**은 말로 부탁하면 도표를 그려 주는 무료 스킬이에요. 하루에만 별 725개를 받았어요.",
+      "motion": true
     },
     {
-      "image": "img/dd-architecture.png",
       "heading": "구조도가 **HTML 한 장**으로",
       "body": "더블클릭하면 브라우저에서 바로 열리고, PNG·SVG로도 내보낼 수 있어요.",
-      "source": "diagram-design 공식 예시 (MIT)"
+      "source": "diagram-design 공식 예시 (MIT)",
+      "svg": "img/dd-architecture-anim.svg",
+      "motion": true
     },
     {
       "image": "img/dd-quadrant.png",

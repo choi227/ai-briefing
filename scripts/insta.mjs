@@ -83,6 +83,7 @@ h2{font-size:58px;font-weight:800;letter-spacing:-.035em;line-height:1.22;margin
 .shot{display:block;width:100%;margin-top:30px;border-radius:18px;border:2px solid #e7e4ee}
 .mag{background:#0d0f14;color:#fff}
 .mag .media{margin-top:36px;height:620px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border-radius:24px;overflow:hidden;background:#1c1f29}
+.mag .media>svg{width:100%;height:100%;background:#f5f5f5}
 .mag .media>img{width:100%;height:100%;object-fit:contain;background:#f4f4f4}
 .mag .media .code{margin:0;width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;border-radius:0;font-size:24px}
 .mag .media .pts{width:100%;padding:0 44px;margin:0}
@@ -109,7 +110,9 @@ h2{font-size:58px;font-weight:800;letter-spacing:-.035em;line-height:1.22;margin
 .repo .meta{display:flex;gap:46px;margin-top:34px;padding-top:28px;border-top:2px solid #efedf3}
 .repo .meta div{font-size:34px;font-weight:800}
 .repo .meta div span{display:block;font-size:21px;font-weight:600;color:#8d919c;margin-top:2px}
-.repo .meta .hot{color:#d9890a}
+.repo .meta .hot{color:#d9890a;position:relative}
+.repo .meta i{font-style:normal;display:inline-block}
+.star{position:absolute;left:40px;top:0;font-size:26px;color:#f2b53a;opacity:0}
 .repo+.panel{margin-top:26px}
 
 /* 마무리 */
@@ -127,6 +130,7 @@ const n = p.slides.length + 2;
 const head = (i, dark) => `<div class="brand">${PIECE}${BRAND}</div><div class="no">${i} / ${n}</div>`;
 const foot = () => `<div class="foot">${HANDLE}<span>${p.series || ''}</span></div>`;
 const pages = [];
+const motion = new Set();
 
 const c = p.cover;
 const img = f => `data:image/${path.extname(f).slice(1).replace('jpg','jpeg')};base64,${fs.readFileSync(path.resolve(path.dirname(src), f)).toString('base64')}`;
@@ -147,7 +151,7 @@ p.slides.forEach((s, j) => {
   if (s.repo) {
     const [own, name] = s.repo.name.split('/');
     inner += `<div class="repo"><div class="own">${esc(own)}/<strong>${esc(name)}</strong></div><div class="ds">${esc(s.repo.desc)}</div>
-      <div class="meta"><div>${k(s.repo.stars)}<span>Stars</span></div>${s.repo.forks ? `<div>${k(s.repo.forks)}<span>Forks</span></div>` : ''}${s.repo.today ? `<div class="hot">+${s.repo.today.toLocaleString()}<span>오늘 받은 별</span></div>` : ''}${s.repo.lang ? `<div>${esc(s.repo.lang)}<span>언어</span></div>` : ''}</div></div>`;
+      <div class="meta"><div><i data-n="${s.repo.stars}">${k(s.repo.stars)}</i><span>Stars</span></div>${s.repo.forks ? `<div><i data-n="${s.repo.forks}">${k(s.repo.forks)}</i><span>Forks</span></div>` : ''}${s.repo.today ? `<div class="hot"><i data-n="${s.repo.today}" data-raw="1" data-plus="1">+${s.repo.today.toLocaleString()}</i><span>오늘 받은 별</span></div>` : ''}${s.repo.lang ? `<div>${esc(s.repo.lang)}<span>언어</span></div>` : ''}</div></div>`;
   }
   inner += `<div class="panel">${s.step ? `<div class="step">${esc(s.step)}</div>` : ''}<h2>${rich(s.heading)}</h2>
     ${s.body ? `<div class="body">${rich(s.body)}</div>` : ''}
@@ -159,10 +163,12 @@ p.slides.forEach((s, j) => {
     ${s.source ? `<div class="src">출처: ${esc(s.source)}</div>` : ''}</div>`;
   if (p.style === 'mag') {
     let media = '';
-    if (s.image) media = `<img src="data:image/${path.extname(s.image).slice(1)};base64,${fs.readFileSync(path.resolve(path.dirname(src), s.image)).toString('base64')}">`;
+    if (s.svg) media = fs.readFileSync(path.resolve(path.dirname(src), s.svg), 'utf8');
+    else if (s.image) media = `<img src="data:image/${path.extname(s.image).slice(1)};base64,${fs.readFileSync(path.resolve(path.dirname(src), s.image)).toString('base64')}">`;
     else if (s.code) media = `<div class="code">${esc(s.code).replace(/^(#.*)$/gm, '<span class="c">$1</span>')}</div>`;
     else if (s.points) media = `<div class="pts">${s.points.map(t => `<div>${t.label ? `<strong>${esc(t.label)}</strong>` : ''}${rich(t.text ?? t)}</div>`).join('')}</div>`;
     else if (s.repo) media = inner.slice(0, inner.indexOf('<div class="panel">'));
+    if (s.motion) motion.add(pages.length);
     pages.push(`<div class="pg mag">${head(i, true)}<div class="media">${media}</div><div class="num">${j + 1}</div><h2>${rich(s.heading)}</h2>${s.body ? `<div class="body">${rich(s.body)}</div>` : ''}${s.source ? `<div class="src">출처: ${esc(s.source)}</div>` : ''}${foot()}</div>`);
     return;
   }
@@ -176,6 +182,25 @@ pages.push(`<div class="pg outro">${head(n, true)}<div style="margin:auto 0">
   ${o.cta ? `<div class="cta">${rich(o.cta)}</div>` : ''}
   <div class="site">${esc(p.site || '설치 가이드는 프로필 링크에서')}</div></div>${foot()}</div>`);
 
+
+const SEEK = `
+const E=(a,b,t)=>Math.min(1,Math.max(0,(t-a)/(b-a)));
+const ease=x=>1-Math.pow(1-x,3);
+const fmt=n=>n>=10000?(n/10000).toFixed(1).replace(/\.0$/,'')+'만':n>=1000?(n/1000).toFixed(1).replace(/\.0$/,'')+'천':String(Math.round(n));
+const hot=document.querySelector('.hot');
+if(hot){for(let i=0;i<7;i++){const st=document.createElement('b');st.className='star';st.textContent='★';hot.appendChild(st)}}
+window.__seek=t=>{
+  const m=document.querySelector('.media>*');
+  if(m){const p=ease(E(0,.8,t));const z=m.tagName==='IMG'?1+0.05*E(.8,6,t):1;m.style.transform='translateY('+((1-p)*70)+'px) scale('+((.95+.05*p)*z)+')';m.style.opacity=p;}
+  [['.num',.5],['h2',.7],['.body',.9],['.src',1.0]].forEach(([q,d])=>{const e=document.querySelector('.mag '+q);if(e){const p=ease(E(d,d+.6,t));e.style.opacity=p;e.style.transform='translateY('+((1-p)*30)+'px)'}});
+  document.querySelectorAll('[data-n]').forEach((e,i)=>{const n=+e.dataset.n;const p=ease(E(.8+i*.25,2.4+i*.25,t));const v=n*p;e.textContent=(e.dataset.plus?'+':'')+(e.dataset.raw?Math.round(v).toLocaleString():fmt(v))});
+  if(hot){const num=hot.querySelector('i');const p=E(2.9,3.4,t);num.style.transform='scale('+(t<2.9?1:1+0.35*Math.sin(p*Math.PI))+')';num.style.textShadow=t>3?'0 0 '+(10+8*Math.sin((t-3)*5))+'px rgba(242,181,58,.75)':'none';
+    hot.querySelectorAll('.star').forEach((s,i)=>{if(t<3){s.style.opacity=0;return}const ph=((t-3)+i*.34)%2.4;s.style.opacity=Math.sin(ph/2.4*Math.PI);s.style.transform='translate('+((i%4-1.5)*22)+'px,'+(-ph*70-10)+'px) scale('+(.6+ph*.25)+')'})}
+  document.querySelectorAll('[data-t]').forEach(g=>{const a=+g.dataset.t;const p=ease(E(a,a+.45,t));g.style.opacity=p;if(g.classList.contains('pop'))g.style.transform='scale('+(.85+.15*p+(g.classList.contains('focal')&&t>a+.45?0.03*Math.sin((t-a-.45)*4):0))+')'});
+  document.querySelectorAll('[data-draw]').forEach(l=>{const a=+l.dataset.draw;const L=l.getTotalLength();const p=ease(E(a,a+.5,t));if(!l.dataset.m){l.dataset.m=l.getAttribute('marker-end')||'';}l.style.strokeDasharray=L;l.style.strokeDashoffset=L*(1-p);if(p<.98)l.removeAttribute('marker-end');else if(l.dataset.m)l.setAttribute('marker-end',l.dataset.m)});
+  const r=document.getElementById('route'),pk=document.getElementById('packet');if(r&&pk){if(t<3.8){pk.setAttribute('opacity',0)}else{const L=r.getTotalLength();const ph=((t-3.8)%1.8)/1.8;const q=r.getPointAtLength(L*ph);pk.setAttribute('cx',q.x);pk.setAttribute('cy',q.y);pk.setAttribute('opacity',ph<.08?ph/.08:ph>.92?(1-ph)/.08:1);pk.style.filter='drop-shadow(0 0 4px rgba(191,69,32,.9))'}}
+  document.querySelectorAll('.mag h2 b').forEach(b=>{const p=ease(E(1.3,2.0,t));b.style.backgroundImage='linear-gradient(transparent 68%, rgba(124,77,255,.5) 68%)';b.style.backgroundRepeat='no-repeat';b.style.backgroundSize=(p*100)+'% 100%'});
+};`;
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
 for (let i = 0; i < pages.length; i++) {
@@ -184,6 +209,19 @@ for (let i = 0; i < pages.length; i++) {
   const over = await page.evaluate(() => { const g = document.querySelector('.pg'); return g.scrollHeight > g.clientHeight; });
   if (over) console.warn(`경고: ${i + 1}장 내용이 넘침 — 글을 줄이세요`);
   await page.screenshot({ path: path.join(outDir, `${String(i + 1).padStart(2, '0')}.jpg`), type: 'jpeg', quality: 92 });
+  if (motion.has(i)) {
+    const { execFileSync } = await import('node:child_process');
+    const tmp = fs.mkdtempSync(path.join(outDir, 'f-'));
+    await page.evaluate(SEEK);
+    const fps = 30, secs = p.motionSecs || 6;
+    for (let f = 0; f < fps * secs; f++) {
+      await page.evaluate(t => window.__seek(t), f / fps);
+      await page.screenshot({ path: path.join(tmp, `${String(f).padStart(4, '0')}.jpg`), type: 'jpeg', quality: 95 });
+    }
+    const out = path.join(outDir, `${String(i + 1).padStart(2, '0')}.mp4`);
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(fps), '-i', path.join(tmp, '%04d.jpg'), '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-c:a', 'aac', '-movflags', '+faststart', out]);
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
 }
 await browser.close();
 fs.writeFileSync(path.join(outDir, 'caption.txt'), String(p.caption).slice(0, 2200));
