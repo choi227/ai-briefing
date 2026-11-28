@@ -48,6 +48,12 @@ b{font-weight:700;color:#5b1fd1}
 .cover{background:#0d0f14;color:#fff}
 .cover .bg{position:absolute;left:60px;top:170px;font-size:330px;font-weight:800;letter-spacing:-.06em;line-height:.9;color:#1c1f29;white-space:nowrap;text-align:right}
 .cover .glow{position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,#5b1fd155,transparent 65%);right:-300px;top:-200px}
+.cover.photo .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover.photo .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,20,.35) 0%,rgba(13,15,20,0) 22%,rgba(13,15,20,0) 42%,rgba(13,15,20,.85) 68%,#0d0f14 100%)}
+.cover.photo .tag{position:relative;margin-top:auto;align-self:flex-start;font-size:26px;font-weight:700;letter-spacing:.06em;color:#0d0f14;background:#fff;padding:8px 16px;border-radius:6px}
+.cover.photo h1{font-size:96px;margin-top:24px}
+.cover.photo .brand{position:relative}
+.cover.photo .no{z-index:1}
 .cover .kicker{display:inline-block;margin-top:auto;font-size:30px;font-weight:700;color:#0d0f14;background:#c9b6ff;padding:10px 22px;border-radius:10px;align-self:flex-start;position:relative}
 .cover h1{position:relative;font-size:104px;font-weight:800;letter-spacing:-.045em;line-height:1.14;margin-top:30px;text-wrap:balance}
 .cover h1 em{font-style:normal;color:#c9b6ff}
@@ -105,7 +111,12 @@ const foot = () => `<div class="foot">${HANDLE}<span>${p.series || ''}</span></d
 const pages = [];
 
 const c = p.cover;
-pages.push(`<div class="pg cover"><div class="glow"></div>${c.bg ? `<div class="bg">${esc(c.bg)}</div>` : ''}${head(1, true)}
+const img = f => `data:image/${path.extname(f).slice(1).replace('jpg','jpeg')};base64,${fs.readFileSync(path.resolve(path.dirname(src), f)).toString('base64')}`;
+pages.push(c.image ? `<div class="pg cover photo"><img class="ph" src="${img(c.image)}" style="object-position:${c.pos || 'center'}"><div class="shade"></div>${head(1, true)}
+  <span class="tag">${esc(c.tag || 'AI | SKILL')}</span>
+  <h1>${esc(c.title).replace(/\n/g, '<br>').replace(/\*\*(.+?)\*\*/g, '<em>$1</em>')}</h1>
+  ${c.sub ? `<div class="sub">${rich(c.sub)}</div>` : ''}
+  <div class="swipe">밀어서 자세히 보기 →</div></div>` : `<div class="pg cover"><div class="glow"></div>${c.bg ? `<div class="bg">${esc(c.bg)}</div>` : ''}${head(1, true)}
   <span class="kicker">${esc(c.kicker)}</span>
   <h1>${esc(c.title).replace(/\n/g, '<br>').replace(/\*\*(.+?)\*\*/g, '<em>$1</em>')}</h1>
   ${c.sub ? `<div class="sub">${rich(c.sub)}</div>` : ''}
