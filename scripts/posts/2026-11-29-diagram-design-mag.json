@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-29-diagram-design-mag",
+  "type": "github",
+  "series": "· 오늘의 스킬",
+  "cover": {
+    "image": "img/dd-cover.png",
+    "pos": "center top",
+    "tag": "AI | SKILL",
+    "title": "AI 도표 촌스러웠다면\n**이거 하나**면 끝나요.."
+  },
+  "slides": [
+    {
+      "repo": {
+        "name": "cathrynlavery/diagram-design",
+        "desc": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.",
+        "stars": 74501,
+        "today": 725,
+        "lang": "HTML"
+      },
+      "heading": "깃허브에서 지금 뜨는\n**도표 스킬**",
+      "body": "**diagram-design**은 말로 부탁하면 도표를 그려 주는 무료 스킬이에요. 하루에만 별 725개를 받았어요."
+    },
+    {
+      "image": "img/dd-architecture.png",
+      "heading": "구조도가 **HTML 한 장**으로",
+      "body": "더블클릭하면 브라우저에서 바로 열리고, PNG·SVG로도 내보낼 수 있어요.",
+      "source": "diagram-design 공식 예시 (MIT)"
+    },
+    {
+      "image": "img/dd-quadrant.png",
+      "heading": "4분면부터 간트까지 **52종**",
+      "body": "\"효과 대비 노력 4분면 그려 줘\"처럼 평소 말투로 부탁하면 알아서 골라 그려요.",
+      "source": "diagram-design 공식 예시 (MIT)"
+    },
+    {
+      "points": [
+        {
+          "label": "강조색",
+          "text": "가장 중요한 1~2곳에만"
+        },
+        {
+          "label": "그림자",
+          "text": "쓰지 않고 얇은 선만"
+        },
+        {
+          "label": "배치",
+          "text": "모든 좌표를 4px 격자에"
+        },
+        {
+          "label": "분량",
+          "text": "상자 9개 넘으면 둘로 나눔"
+        }
+      ],
+      "heading": "깔끔한 비결은 **빼기**",
+      "body": "AI에게 없던 디자인 취향을 규칙으로 적어 넣은 스킬이에요."
+    },
+    {
+      "code": "# Claude Code\n/plugin marketplace add cathrynlavery/diagram-design\n/plugin install diagram-design@diagram-design\n\n# Cursor·Codex 등\nnpx skills add cathrynlavery/diagram-design",
+      "heading": "설치는 **명령어 두 줄**",
+      "body": "설치한 뒤 \"우리 서비스 구조도 그려 줘\"처럼 부탁하면 끝이에요."
+    },
+    {
+      "points": [
+        {
+          "label": "브랜드",
+          "text": "내 사이트 주소를 주면 색·글꼴을 맞춰 줘요"
+        },
+        {
+          "label": "들쭉날쭉",
+          "text": "같은 부탁도 배치가 매번 달라질 수 있어요"
+        },
+        {
+          "label": "수정",
+          "text": "끌어서 고치는 파일이 아니라 다시 말로 고쳐요"
+        }
+      ],
+      "heading": "쓰기 전에 알아 둘 점",
+      "body": "자주 고치는 개발 문서엔 Mermaid가 낫다고 **제작자도** 적어 뒀어요."
+    }
+  ],
+  "outro": {
+    "heading": "도표 그리느라 쓰던 시간,\n이제 **한 문장**이면 돼요",
+    "question": "여러분은 어떤 도표를 가장 자주 그리세요? 💭",
+    "cta": "📌 저장해 두고, 발표 준비하는 동료에게 보내 주세요"
+  },
+  "caption": "깃허브 트렌딩 Claude Code 스킬 diagram-design, 말 한마디로 발표용 도표 52종을 그려 주는 AI 스킬이에요.\n\nAI에게 도표를 부탁하면 둥근 상자와 화살표만 가득한 그림이 나오곤 하죠. diagram-design은 강조색은 1~2곳만, 그림자 없이 얇은 선, 4px 격자 같은 디자인 규칙을 AI에게 미리 알려 주는 스킬이에요. 결과는 HTML 파일 하나로 나오고 PNG·SVG로 내보낼 수 있어요.\n\nClaude Code, Cursor, Codex, GitHub Copilot 등에서 쓸 수 있고, 내 사이트 주소를 주면 색과 글꼴도 맞춰 줘요. 다만 그릴 때마다 배치가 조금씩 달라질 수 있고, 끌어서 고치는 편집 파일은 아니에요.\n\n여러분은 어떤 도표를 가장 자주 그리세요? 댓글로 알려 주세요.\n저장해 두고 발표 준비하는 동료에게 보내 주세요.\n설치 방법과 바로 쓰는 프롬프트는 프로필 링크의 블로그에 정리해 뒀어요.\n\n#깃허브트렌딩 #ClaudeCode #AI스킬 #AI도구 #업무자동화",
+  "style": "mag"
+}

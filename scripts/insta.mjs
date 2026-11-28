@@ -81,6 +81,24 @@ h2{font-size:58px;font-weight:800;letter-spacing:-.035em;line-height:1.22;margin
 .code .c{color:#7d8290}
 .note{margin-top:28px;font-size:28px;line-height:1.55;color:#5d636a}
 .shot{display:block;width:100%;margin-top:30px;border-radius:18px;border:2px solid #e7e4ee}
+.mag{background:#0d0f14;color:#fff}
+.mag .media{margin-top:36px;height:620px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border-radius:24px;overflow:hidden;background:#1c1f29}
+.mag .media>img{width:100%;height:100%;object-fit:contain;background:#f4f4f4}
+.mag .media .code{margin:0;width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;border-radius:0;font-size:24px}
+.mag .media .pts{width:100%;padding:0 44px;margin:0}
+.mag .media .pts div{background:#262a36;color:#e8e6f0}
+.mag .media .pts div strong{color:#c9b6ff}
+.mag .media .repo{margin:0;width:88%;color:#111417}
+.mag h2 b{color:#c9b6ff}
+.mag .media .pts{gap:14px}
+.mag .media .pts div{font-size:29px;padding:18px 26px}
+.mag .media .pts div strong{font-size:23px;margin-bottom:2px}
+.mag .num{margin-top:44px;align-self:flex-start;min-width:46px;height:46px;padding:0 10px;background:#3a3d48;color:#fff;font-size:26px;font-weight:700;display:flex;align-items:center;justify-content:center;border-radius:4px}
+.mag h2{color:#fff;font-size:60px;margin-top:22px}
+.mag .body{color:#b9bcc6;font-size:32px;line-height:1.6;margin-top:20px}
+.mag .body strong,.mag .body b{color:#fff}
+.mag .src{font-size:22px;margin-top:14px;color:#6a7077}
+.mag .foot{color:#fff}
 .src{margin-top:30px;font-size:24px;color:#8d919c}
 
 /* GitHub 저장소 카드 */
@@ -139,6 +157,15 @@ p.slides.forEach((s, j) => {
     ${s.image ? `<img class="shot" src="data:image/${path.extname(s.image).slice(1)};base64,${fs.readFileSync(path.resolve(path.dirname(src), s.image)).toString('base64')}">` : ''}
     ${s.note ? `<div class="note">${rich(s.note)}</div>` : ''}
     ${s.source ? `<div class="src">출처: ${esc(s.source)}</div>` : ''}</div>`;
+  if (p.style === 'mag') {
+    let media = '';
+    if (s.image) media = `<img src="data:image/${path.extname(s.image).slice(1)};base64,${fs.readFileSync(path.resolve(path.dirname(src), s.image)).toString('base64')}">`;
+    else if (s.code) media = `<div class="code">${esc(s.code).replace(/^(#.*)$/gm, '<span class="c">$1</span>')}</div>`;
+    else if (s.points) media = `<div class="pts">${s.points.map(t => `<div>${t.label ? `<strong>${esc(t.label)}</strong>` : ''}${rich(t.text ?? t)}</div>`).join('')}</div>`;
+    else if (s.repo) media = inner.slice(0, inner.indexOf('<div class="panel">'));
+    pages.push(`<div class="pg mag">${head(i, true)}<div class="media">${media}</div><div class="num">${j + 1}</div><h2>${rich(s.heading)}</h2>${s.body ? `<div class="body">${rich(s.body)}</div>` : ''}${s.source ? `<div class="src">출처: ${esc(s.source)}</div>` : ''}${foot()}</div>`);
+    return;
+  }
   pages.push(`<div class="pg">${head(i)}<div class="mid">${inner}</div>${foot()}</div>`);
 });
 
