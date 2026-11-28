@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-28-github",
+  "type": "github",
+  "series": "· GitHub 트렌딩",
+  "cover": {
+    "kicker": "오늘 GitHub 트렌딩 1위",
+    "title": "Claude Code를\n**버그 헌터**로 바꾸는\n스킬 85개",
+    "rank": [
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "today": 1608,
+        "on": true
+      },
+      {
+        "name": "obra/superpowers",
+        "today": 922
+      },
+      {
+        "name": "XiaoYouChR/Ghost-Downloader-3",
+        "today": 836
+      }
+    ]
+  },
+  "slides": [
+    {
+      "repo": {
+        "name": "elementalsouls/Claude-BugHunter",
+        "desc": "A Claude Code skill bundle for bug hunting and external red-team work",
+        "stars": 26700,
+        "forks": 2700,
+        "today": 1608
+      },
+      "heading": "보안 점검 전문가가 되는 스킬 묶음",
+      "body": "Claude Code에 설치하면 **버그 바운티 헌터·레드팀**처럼 움직이게 해 주는 오픈소스예요. 스킬 85개와 명령어 16개, 실제 공개된 해커원 보고서 681건에서 뽑은 취약점 패턴이 들어 있어요."
+    },
+    {
+      "step": "어떻게 동작해요?",
+      "heading": "4단계가 차곡차곡 쌓여 있어요",
+      "points": [
+        {
+          "label": "1. 생각",
+          "text": "점검 순서와 레드팀식 사고방식"
+        },
+        {
+          "label": "2. 웹앱 사냥",
+          "text": "취약점 종류별 스킬 58개 (IDOR, SSRF, OAuth 등)"
+        },
+        {
+          "label": "3. 기업 경계",
+          "text": "M365·Okta·VPN 장비 등 최신 CVE 공격 경로"
+        },
+        {
+          "label": "4. 보고",
+          "text": "심각도 판단, 증거 정리, 개인정보 가리기"
+        }
+      ],
+      "note": "스킬 이름을 부를 필요 없이, 무엇을 점검할지 말하면 맞는 스킬이 **자동으로** 불려와요."
+    },
+    {
+      "step": "설치하기",
+      "heading": "Claude Code 안에서 두 줄이면 끝",
+      "code": "# 마켓플레이스 추가\n/plugin marketplace add\n  elementalsouls/Claude-BugHunter\n\n# 설치\n/plugin install\n  claude-bughunter@elementalsouls",
+      "note": "해커원 계정은 **선택**이에요. 비워 둬도 스킬과 명령어는 다 써요. Codex CLI·OpenCode 같은 다른 에이전트에도 설치할 수 있어요."
+    },
+    {
+      "step": "이렇게 써요",
+      "heading": "평소 말투로 시키면 돼요",
+      "code": "> acme.com은 해커원 범위 안의 대상이야.\n  정찰하고 공격 표면 순위 매겨 줘.",
+      "body": "하위 도메인을 모으고, 살아 있는 서버와 기술 스택을 확인한 뒤 **어디부터 볼지 순위**를 매겨 줘요. 다음 점검 단계도 먼저 제안해요."
+    },
+    {
+      "step": "꼭 알아 두세요",
+      "heading": "허가받은 대상에만 쓰세요",
+      "body": "버그 바운티 프로그램 범위 안이거나, **계약으로 허락받은** 점검에만 써야 해요. 허락 없이 남의 서비스를 두드리면 불법이에요.\n\n스킬 자체도 범위 밖 요청을 막도록 만들어져 있어요. 코드는 MIT 라이선스예요."
+    }
+  ],
+  "outro": {
+    "heading": "AI 에이전트에\n'전문가 스킬'을 입히는 시대",
+    "body": "오늘 트렌딩 상위 10개 중 절반이 에이전트 스킬이었어요.",
+    "question": "여러분은 Claude Code에 어떤 스킬을 붙여 보고 싶나요? 💭"
+  },
+  "caption": "Claude Code가 보안 점검 전문가가 된다면? 🔍\n\n오늘 GitHub 트렌딩 1위는 'Claude-BugHunter'예요. 하루 만에 별 1,608개를 받았어요. 버그 바운티와 레드팀 작업용 Claude Code 스킬 85개, 명령어 16개, 실제 공개된 해커원 보고서 681건에서 뽑은 취약점 패턴이 들어 있어요.\n\n설치는 Claude Code 안에서 두 줄이면 되고, 점검할 대상을 평소 말투로 설명하면 맞는 스킬이 자동으로 불려와요. 단, 허가받은 대상에만 써야 해요.\n\n여러분은 Claude Code에 어떤 스킬을 붙여 보고 싶나요? 💭\n\n매일 아침 AI 소식은 프로필 링크에서 👉\n\n#깃허브트렌딩 #GitHub #ClaudeCode #AI오픈소스 #바이브코딩 #보안 #AI에이전트"
+}
