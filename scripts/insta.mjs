@@ -71,9 +71,10 @@ h2{font-size:58px;font-weight:800;letter-spacing:-.035em;line-height:1.22;margin
 .stat{background:#f6f4fb;border-radius:24px;padding:34px 32px}
 .stat strong{display:block;font-size:68px;font-weight:800;letter-spacing:-.04em;color:#5b1fd1;line-height:1.1}
 .stat span{display:block;font-size:27px;color:#5d636a;margin-top:10px;line-height:1.4}
-.code{margin-top:34px;background:#0d0f14;color:#e8e6f0;border-radius:22px;padding:34px 36px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:25px;line-height:1.7;white-space:pre-wrap;word-break:break-all;letter-spacing:-.02em}
+.code{margin-top:34px;background:#0d0f14;color:#e8e6f0;border-radius:22px;padding:34px 36px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:23px;line-height:1.7;white-space:pre-wrap;word-break:break-all;letter-spacing:-.02em}
 .code .c{color:#7d8290}
 .note{margin-top:28px;font-size:28px;line-height:1.55;color:#5d636a}
+.shot{display:block;width:100%;margin-top:30px;border-radius:18px;border:2px solid #e7e4ee}
 .src{margin-top:30px;font-size:24px;color:#8d919c}
 
 /* GitHub 저장소 카드 */
@@ -124,6 +125,7 @@ p.slides.forEach((s, j) => {
     ${s.stats ? `<div class="stats">${s.stats.map(t => `<div class="stat"><strong>${esc(t.value)}</strong><span>${esc(t.label)}</span></div>`).join('')}</div>` : ''}
     ${s.points ? `<div class="pts">${s.points.map(t => `<div>${t.label ? `<strong>${esc(t.label)}</strong>` : ''}${rich(t.text ?? t)}</div>`).join('')}</div>` : ''}
     ${s.code ? `<div class="code">${esc(s.code).replace(/^(#.*)$/gm, '<span class="c">$1</span>')}</div>` : ''}
+    ${s.image ? `<img class="shot" src="data:image/${path.extname(s.image).slice(1)};base64,${fs.readFileSync(path.resolve(path.dirname(src), s.image)).toString('base64')}">` : ''}
     ${s.note ? `<div class="note">${rich(s.note)}</div>` : ''}
     ${s.source ? `<div class="src">출처: ${esc(s.source)}</div>` : ''}</div>`;
   pages.push(`<div class="pg">${head(i)}<div class="mid">${inner}</div>${foot()}</div>`);

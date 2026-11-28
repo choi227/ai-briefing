@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-29-diagram-design",
+  "type": "github",
+  "series": "· 오늘의 스킬",
+  "cover": {
+    "kicker": "Claude·Cursor 쓰는 직장인이라면",
+    "title": "말 한마디로\n**발표용 도표**가 나와요",
+    "sub": "깃허브에서 지금 뜨는 스킬, diagram-design\n누적 별 7.4만 개, 하루에 725개씩 늘고 있어요",
+    "bg": "52"
+  },
+  "slides": [
+    {
+      "repo": {
+        "name": "cathrynlavery/diagram-design",
+        "desc": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.",
+        "stars": 74501,
+        "today": 725,
+        "lang": "HTML"
+      },
+      "heading": "AI한테 도표를 부탁하면\n왜 늘 **촌스러울까요?**",
+      "body": "둥근 상자에 화살표만 잔뜩 붙은 그림이 나오죠. 만든 사람도 같은 불만 때문에 이 스킬을 만들었대요. AI에게 없던 **디자인 취향을 규칙으로 적어 넣은** 거예요."
+    },
+    {
+      "step": "결과물",
+      "heading": "이런 도표가\n**HTML 파일 하나**로 나와요",
+      "image": "img/dd-architecture.png",
+      "note": "더블클릭하면 브라우저에서 바로 열리고, PNG·SVG로 내보낼 수도 있어요.",
+      "source": "diagram-design 공식 예시 (MIT 라이선스)"
+    },
+    {
+      "step": "결과물",
+      "heading": "\"효과 대비 노력\" 4분면도\n**말로 부탁**하면 끝",
+      "image": "img/dd-quadrant.png",
+      "note": "구조도, 순서도, 타임라인, 간트, 퍼널, 벤 다이어그램까지 **52종**을 골라서 그려 줘요.",
+      "source": "diagram-design 공식 예시 (MIT 라이선스)"
+    },
+    {
+      "step": "왜 깔끔할까?",
+      "heading": "비결은 **빼기**예요",
+      "points": [
+        {
+          "label": "강조색",
+          "text": "가장 중요한 1~2곳에만"
+        },
+        {
+          "label": "그림자",
+          "text": "쓰지 않고 얇은 선만"
+        },
+        {
+          "label": "배치",
+          "text": "모든 좌표를 4px 격자에 맞춤"
+        },
+        {
+          "label": "분량",
+          "text": "상자 9개가 넘으면 도표를 둘로 나눔"
+        }
+      ]
+    },
+    {
+      "step": "설치하기",
+      "heading": "명령어 두 줄이면 끝나요",
+      "code": "# Claude Code\n/plugin marketplace add cathrynlavery/diagram-design\n/plugin install diagram-design@diagram-design\n\n# Cursor·Codex 등\nnpx skills add cathrynlavery/diagram-design",
+      "note": "설치한 뒤 \"우리 서비스 구조도 그려 줘. 화면, 서버, DB, 캐시\"처럼 **평소 말투로** 부탁하면 돼요."
+    },
+    {
+      "step": "알고 쓰기",
+      "heading": "쓰기 전에 알아 둘 3가지",
+      "points": [
+        {
+          "label": "브랜드",
+          "text": "내 사이트 주소를 주면 색과 글꼴을 맞춰 줘요"
+        },
+        {
+          "label": "들쭉날쭉",
+          "text": "같은 부탁도 그릴 때마다 배치가 달라질 수 있어요"
+        },
+        {
+          "label": "수정",
+          "text": "상자를 끌어서 고치는 편집 파일은 아니에요. 다시 부탁해서 고쳐요"
+        }
+      ],
+      "note": "자주 고치는 개발 문서에는 Mermaid가 낫다고 **제작자도 직접** 적어 뒀어요. 이건 \"보여 줄 도표\"용이에요."
+    }
+  ],
+  "outro": {
+    "heading": "도표 그리느라 쓰던 시간,\n이제 **한 문장**이면 돼요",
+    "question": "여러분은 어떤 도표를 가장 자주 그리세요? 💭",
+    "cta": "📌 저장해 두고, 발표 준비하는 동료에게 보내 주세요"
+  },
+  "caption": "깃허브 트렌딩 Claude Code 스킬 diagram-design, 말 한마디로 발표용 도표 52종을 그려 주는 AI 스킬이에요.\n\nAI에게 도표를 부탁하면 둥근 상자와 화살표만 가득한 그림이 나오곤 하죠. diagram-design은 강조색은 1~2곳만, 그림자 없이 얇은 선, 4px 격자 같은 디자인 규칙을 AI에게 미리 알려 주는 스킬이에요. 결과는 HTML 파일 하나로 나오고 PNG·SVG로 내보낼 수 있어요.\n\nClaude Code, Cursor, Codex, GitHub Copilot 등에서 쓸 수 있고, 내 사이트 주소를 주면 색과 글꼴도 맞춰 줘요. 다만 그릴 때마다 배치가 조금씩 달라질 수 있고, 끌어서 고치는 편집 파일은 아니에요.\n\n여러분은 어떤 도표를 가장 자주 그리세요? 댓글로 알려 주세요.\n저장해 두고 발표 준비하는 동료에게 보내 주세요.\n설치 방법과 바로 쓰는 프롬프트는 프로필 링크의 블로그에 정리해 뒀어요.\n\n#깃허브트렌딩 #ClaudeCode #AI스킬 #AI도구 #업무자동화"
+}
