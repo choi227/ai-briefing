@@ -131,6 +131,7 @@ h2{font-size:58px;font-weight:800;letter-spacing:-.035em;line-height:1.22;margin
 .outro .cta b{color:#0d0f14}
 .outro .site{margin-top:44px;font-size:30px;color:#c9b6ff;font-weight:700}
 .outro .foot{color:#fff}
+.outro h2 b{color:#c9b6ff}
 `;
 
 const n = p.slides.length + 2;
