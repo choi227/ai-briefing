@@ -90,6 +90,8 @@ h2{font-size:58px;font-weight:800;letter-spacing:-.035em;line-height:1.22;margin
 .outro h2{font-size:72px;color:#fff}
 .outro .body{color:#b9bcc6}
 .outro .q{margin-top:56px;font-size:38px;font-weight:700;line-height:1.5;color:#fff;background:#1c1f29;border-radius:24px;padding:40px 44px}
+.outro .cta{margin-top:40px;font-size:34px;font-weight:700;color:#0d0f14;background:#c9b6ff;border-radius:20px;padding:28px 36px;line-height:1.5}
+.outro .cta b{color:#0d0f14}
 .outro .site{margin-top:44px;font-size:30px;color:#c9b6ff;font-weight:700}
 .outro .foot{color:#fff}
 `;
@@ -129,6 +131,7 @@ const o = p.outro;
 pages.push(`<div class="pg outro">${head(n, true)}<div style="margin:auto 0">
   <h2>${rich(o.heading)}</h2>${o.body ? `<div class="body">${rich(o.body)}</div>` : ''}
   ${o.question ? `<div class="q">${rich(o.question)}</div>` : ''}
+  ${o.cta ? `<div class="cta">${rich(o.cta)}</div>` : ''}
   <div class="site">매일 아침 AI 브리핑 → 프로필 링크</div></div>${foot()}</div>`);
 
 const browser = await chromium.launch();
