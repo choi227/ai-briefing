@@ -16,7 +16,9 @@ const outDir = path.join(here, '..', 'public', 'cards', p.date);
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 
-const BRAND = 'AI BRIEFING';
+const BRAND = '스킬픽';
+const HANDLE = '@skillpick.daily';
+const PIECE = '<svg viewBox="-10 -70 280 280" width="34" height="34"><path d="M0,0 L70,0 C70,-10 60,-20 60,-35 C60,-62 140,-62 140,-35 C140,-20 130,-10 130,0 L200,0 L200,70 C210,70 220,60 235,60 C262,60 262,140 235,140 C220,140 210,130 200,130 L200,200 L0,200 L0,130 C10,130 20,140 35,140 C62,140 62,60 35,60 C20,60 10,70 0,70 Z" fill="#7c4dff" stroke="#7c4dff" stroke-width="14" stroke-linejoin="round"/></svg>';
 const SITE = 'ai-briefing.a2teosis.workers.dev';
 const font = w => `url(data:font/woff2;base64,${fs.readFileSync(path.join(here, 'fonts', `Pretendard-${w}.woff2`)).toString('base64')})`;
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -34,12 +36,12 @@ html,body{width:1080px;height:1350px}
 body{font-family:P,sans-serif;color:#111417;background:#f4f3f6;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
 b{font-weight:700;color:#5b1fd1}
 .pg{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;padding:72px 76px 64px}
-.brand{font-size:24px;font-weight:800;letter-spacing:.14em;display:flex;align-items:center;gap:14px}
+.brand{font-size:28px;font-weight:800;letter-spacing:.02em;display:flex;align-items:center;gap:14px}
 .brand i{width:14px;height:14px;border-radius:4px;background:#7c4dff;display:inline-block}
 .no{position:absolute;top:72px;right:76px;font-size:24px;font-weight:600;opacity:.55}
 .mid{margin:auto 0;padding:20px 0}
 .mid>.panel:first-child,.mid>.repo:first-child{margin-top:0}
-.foot{margin-top:auto;text-align:center;font-size:24px;font-weight:700;letter-spacing:.14em;color:#111417;opacity:.85}
+.foot{margin-top:auto;text-align:center;font-size:24px;font-weight:700;letter-spacing:.02em;color:#111417;opacity:.85}
 .foot span{font-weight:400;letter-spacing:.02em;opacity:.6;margin-left:10px}
 
 /* 표지: 어두운 배경 + 큰 제목 */
@@ -97,8 +99,8 @@ h2{font-size:58px;font-weight:800;letter-spacing:-.035em;line-height:1.22;margin
 `;
 
 const n = p.slides.length + 2;
-const head = (i, dark) => `<div class="brand"><i></i>${BRAND}</div><div class="no">${i} / ${n}</div>`;
-const foot = () => `<div class="foot">${BRAND}<span>${p.series || ''}</span></div>`;
+const head = (i, dark) => `<div class="brand">${PIECE}${BRAND}</div><div class="no">${i} / ${n}</div>`;
+const foot = () => `<div class="foot">${HANDLE}<span>${p.series || ''}</span></div>`;
 const pages = [];
 
 const c = p.cover;
@@ -132,7 +134,7 @@ pages.push(`<div class="pg outro">${head(n, true)}<div style="margin:auto 0">
   <h2>${rich(o.heading)}</h2>${o.body ? `<div class="body">${rich(o.body)}</div>` : ''}
   ${o.question ? `<div class="q">${rich(o.question)}</div>` : ''}
   ${o.cta ? `<div class="cta">${rich(o.cta)}</div>` : ''}
-  <div class="site">매일 아침 AI 브리핑 → 프로필 링크</div></div>${foot()}</div>`);
+  <div class="site">${esc(p.site || '설치 가이드는 프로필 링크에서')}</div></div>${foot()}</div>`);
 
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
