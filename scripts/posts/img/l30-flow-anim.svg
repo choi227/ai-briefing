@@ -1,0 +1,30 @@
+<svg viewBox="0 0 1000 540" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" font-family="P, sans-serif"><style>.pop,.fade{transform-box:fill-box;transform-origin:center}</style>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c9b6ff"/></marker></defs>
+<path data-draw="1.60" d="M282,56 C420,56 420,270 480,270" fill="none" stroke="rgba(201,182,255,.35)" stroke-width="2"/>
+<path data-draw="1.68" d="M282,128 C420,128 420,270 480,270" fill="none" stroke="rgba(201,182,255,.35)" stroke-width="2"/>
+<path data-draw="1.76" d="M282,200 C420,200 420,270 480,270" fill="none" stroke="rgba(201,182,255,.35)" stroke-width="2"/>
+<path data-draw="1.84" d="M282,272 C420,272 420,270 480,270" fill="none" stroke="rgba(201,182,255,.35)" stroke-width="2"/>
+<path data-draw="1.92" d="M282,344 C420,344 420,270 480,270" fill="none" stroke="rgba(201,182,255,.35)" stroke-width="2"/>
+<path data-draw="2.00" d="M282,416 C420,416 420,270 480,270" fill="none" stroke="rgba(201,182,255,.35)" stroke-width="2"/>
+<path data-draw="2.08" d="M282,488 C420,488 420,270 480,270" fill="none" stroke="rgba(201,182,255,.35)" stroke-width="2"/>
+<g data-t="0.30" data-fly="-60,0"><rect x="20" y="30" width="262" height="52" rx="12" fill="#1c1f29" stroke="#262a36" stroke-width="2"/><circle cx="46" cy="56" r="8" fill="#ff6b3d"/><text x="66" y="63" fill="#fff" font-size="21" font-weight="700">레딧</text><text x="268" y="62" fill="#9aa0ab" font-size="16" text-anchor="end">업보트·댓글</text></g>
+<g data-t="0.48" data-fly="-60,0"><rect x="20" y="102" width="262" height="52" rx="12" fill="#1c1f29" stroke="#262a36" stroke-width="2"/><circle cx="46" cy="128" r="8" fill="#e8e6f0"/><text x="66" y="135" fill="#fff" font-size="21" font-weight="700">X</text><text x="268" y="134" fill="#9aa0ab" font-size="16" text-anchor="end">좋아요·리포스트</text></g>
+<g data-t="0.66" data-fly="-60,0"><rect x="20" y="174" width="262" height="52" rx="12" fill="#1c1f29" stroke="#262a36" stroke-width="2"/><circle cx="46" cy="200" r="8" fill="#ff4d5e"/><text x="66" y="207" fill="#fff" font-size="21" font-weight="700">유튜브</text><text x="268" y="206" fill="#9aa0ab" font-size="16" text-anchor="end">영상 자막</text></g>
+<g data-t="0.84" data-fly="-60,0"><rect x="20" y="246" width="262" height="52" rx="12" fill="#1c1f29" stroke="#262a36" stroke-width="2"/><circle cx="46" cy="272" r="8" fill="#3ee0d0"/><text x="66" y="279" fill="#fff" font-size="21" font-weight="700">틱톡</text><text x="268" y="278" fill="#9aa0ab" font-size="16" text-anchor="end">조회수·댓글</text></g>
+<g data-t="1.02" data-fly="-60,0"><rect x="20" y="318" width="262" height="52" rx="12" fill="#1c1f29" stroke="#262a36" stroke-width="2"/><circle cx="46" cy="344" r="8" fill="#f0a35a"/><text x="66" y="351" fill="#fff" font-size="21" font-weight="700">해커뉴스</text><text x="268" y="350" fill="#9aa0ab" font-size="16" text-anchor="end">점수·댓글</text></g>
+<g data-t="1.20" data-fly="-60,0"><rect x="20" y="390" width="262" height="52" rx="12" fill="#1c1f29" stroke="#262a36" stroke-width="2"/><circle cx="46" cy="416" r="8" fill="#5aa2ff"/><text x="66" y="423" fill="#fff" font-size="21" font-weight="700">폴리마켓</text><text x="268" y="422" fill="#9aa0ab" font-size="16" text-anchor="end">실제 돈 배당</text></g>
+<g data-t="1.38" data-fly="-60,0"><rect x="20" y="462" width="262" height="52" rx="12" fill="#1c1f29" stroke="#262a36" stroke-width="2"/><circle cx="46" cy="488" r="8" fill="#9aa0ab"/><text x="66" y="495" fill="#fff" font-size="21" font-weight="700">깃허브</text><text x="268" y="494" fill="#9aa0ab" font-size="16" text-anchor="end">별·릴리스</text></g>
+<path id="route" d="M282,56 C420,56 420,270 480,270 L640,270 L728,270" fill="none" stroke="none"/>
+<g class="pop focal" data-t="2.4"><rect x="480" y="215" width="160" height="110" rx="18" fill="#7c4dff"/><text x="560" y="262" fill="#fff" font-size="26" font-weight="800" text-anchor="middle">AI 판정</text><text x="560" y="295" fill="#e9e1ff" font-size="17" text-anchor="middle">반응 큰 것만 골라요</text></g>
+<circle data-ring="2.9" cx="560" cy="270" r="6" fill="none" stroke="#c9b6ff" stroke-width="3"/>
+<line data-draw="3.0" x1="640" y1="270" x2="724" y2="270" stroke="#c9b6ff" stroke-width="3" marker-end="url(#ar)"/>
+<g class="pop" data-t="3.3"><rect x="730" y="120" width="250" height="300" rx="18" fill="#f4f1fb"/><text x="756" y="166" fill="#0d0f14" font-size="24" font-weight="800">한 장 요약</text><text x="756" y="194" fill="#6b6f7a" font-size="15">최근 30일 · 출처 숫자 포함</text>
+<rect x="756" y="222" width="8" height="8" rx="2" fill="#7c4dff"/><rect x="772" y="222" width="170" height="9" rx="4" fill="#d9d3e8"/>
+<rect x="756" y="252" width="8" height="8" rx="2" fill="#7c4dff"/><rect x="772" y="252" width="140" height="9" rx="4" fill="#d9d3e8"/>
+<rect x="756" y="282" width="8" height="8" rx="2" fill="#7c4dff"/><rect x="772" y="282" width="178" height="9" rx="4" fill="#d9d3e8"/>
+<rect x="756" y="312" width="8" height="8" rx="2" fill="#7c4dff"/><rect x="772" y="312" width="120" height="9" rx="4" fill="#d9d3e8"/>
+<rect x="756" y="342" width="8" height="8" rx="2" fill="#7c4dff"/><rect x="772" y="342" width="160" height="9" rx="4" fill="#d9d3e8"/>
+<rect x="756" y="372" width="8" height="8" rx="2" fill="#7c4dff"/><rect x="772" y="372" width="100" height="9" rx="4" fill="#d9d3e8"/>
+</g>
+<circle id="packet" cx="282" cy="56" r="8" fill="#c9b6ff" opacity="0"/>
+</svg>
