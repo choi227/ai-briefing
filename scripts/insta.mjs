@@ -54,6 +54,7 @@ b{font-weight:700;color:#5b1fd1}
 .cover.photo h1{font-size:96px;margin-top:24px}
 .cover.photo .brand{position:relative}
 .cover.photo .no{z-index:1}
+.cover.photo{padding-left:120px;padding-right:120px} /* 프로필 격자 3:4 잘림 대비 좌우 안전 여백 */
 .cover .kicker{display:inline-block;margin-top:auto;font-size:30px;font-weight:700;color:#0d0f14;background:#c9b6ff;padding:10px 22px;border-radius:10px;align-self:flex-start;position:relative}
 .cover h1{position:relative;font-size:104px;font-weight:800;letter-spacing:-.045em;line-height:1.14;margin-top:30px;text-wrap:balance}
 .cover h1 em{font-style:normal;color:#c9b6ff}
