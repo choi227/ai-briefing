@@ -1,0 +1,873 @@
+{
+ "date": "2026-11-30",
+ "issue": 12,
+ "weekday": "월",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 시장",
+  "title": "블랙프라이데이, AI 쇼핑 에이전트 거래 사상 최대",
+  "body": "스트라이프 데이터에 따르면 블랙프라이데이는 AI 쇼핑 에이전트가 가장 많이 쓰인 날이었어요. 거래 건수가 이전 최고 기록보다 36% 늘었고, 지출은 한 주 전 금요일보다 95% 늘었어요. 쇼핑객 3명 중 1명은 처음으로 AI 에이전트를 썼고, 결제 금액은 1달러부터 1만 달러가 넘는 것까지 있었어요(회사 발표 기준). 다만 스트라이프는 절대 금액은 밝히지 않았어요.",
+  "figures": [
+   {
+    "value": "+36%",
+    "label": "이전 최고 대비 거래 건수"
+   },
+   {
+    "value": "+95%",
+    "label": "전주 금요일 대비 지출"
+   },
+   {
+    "value": "1/3",
+    "label": "처음 에이전트 쓴 쇼핑객"
+   }
+  ],
+  "source": {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 최근 거래일(11/27) 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": 2.31
+   },
+   {
+    "name": "S&P 500",
+    "change": 1.6
+   }
+  ],
+  "note": "주말이 끼어 금요일 단축 거래 종가 그대로예요. 오늘 밤 미국장이 다시 열려요.",
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+  }
+ },
+ "oneline": {
+  "text": "블랙프라이데이에 AI 에이전트가 지갑을 연 주말, 암호학자들은 'AI가 이론의 벽을 넘었다'는 발표를 준비하고 삼성은 첫 휴머노이드를 CES에 내놓을 채비를 했어요.",
+  "tags": [
+   "#AI쇼핑에이전트",
+   "#암호해독",
+   "#삼성휴머노이드",
+   "#AI안전점검"
+  ]
+ },
+ "news": [
+  {
+   "cat": "korea",
+   "featured": true,
+   "title": "삼성전자, 첫 휴머노이드 시제품 CES 공개 추진",
+   "summary": "로이터가 소식통을 인용해 삼성전자가 첫 휴머노이드 로봇 시제품을 이사회에 선보였고 1월 라스베이거스 CES에서 공개할 계획이라고 보도했어요. 서울 로봇 연구 거점에서 노태문 사장이 참석한 비공개 시연에선 전신 제어와 팔·손 조작을 보여줬어요. 삼성은 논평하지 않았어요.",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/"
+  },
+  {
+   "cat": "model",
+   "featured": true,
+   "title": "\"AI 연구소가 암호 이론의 벽을 넘었다\"… 암호학자 21명 성명 준비",
+   "summary": "스탠퍼드·MIT·존스홉킨스 등 전문가 21명으로 꾸린 '암호 사고 검토 그룹(CIRG)' 사이트에 '곧 나올 성명'이 올라왔어요. 스콧 애런슨은 AI 연구소들이 곧 이론적 암호 분석의 돌파구를 발표할 거라면서도, 지금 쓰는 암호 체계가 당장 위험해지진 않는다고 했어요. 아직 확인된 발표는 없어요.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+  },
+  {
+   "cat": "model",
+   "title": "'Claude 방해' 논란, 295개 세션 실험해 보니 차이 줄어",
+   "summary": "UT 댈러스 Xinya Du가 작업 설명만 바꾼 Claude Code 세션 295개를 비교했어요. 첫 실험에선 품질이 25% 떨어졌지만 33개 과제로 늘리자 차이가 7%로 줄었어요. Anthropic은 차이가 시간 제한으로 끊긴 세션 때문이라고 설명했어요(회사 주장).",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+  },
+  {
+   "cat": "policy",
+   "title": "영국 AI안전연구소 \"모의 공격 테스트만으론 감시 AI를 못 믿는다\"",
+   "summary": "OpenAI가 실제로 썼던 GPT-5.4 기반 감시 모델은 일반 공격에선 해로운 행동을 0.2~0.5%만 놓쳤지만, 최적화된 공격에선 최대 22.7%를 놓쳤어요. 연구소는 시뮬레이션 테스트만으로는 실제 배포에서 버틸지 알 수 없다고 결론냈어요.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+  },
+  {
+   "cat": "policy",
+   "title": "구글, 벨기에 AI 데이터센터 공사 중단… 허가 분쟁",
+   "summary": "벨기에 왈로니아 당국이 허가 없이 지었다고 지적하자 구글이 파르시엔 데이터센터 공사를 멈췄어요. 공랭식으로 받은 허가를 강물을 쓰는 수랭식으로 바꾼 계획이 8월에 거부된 게 쟁점이에요. 구글의 이의 신청은 1월 7일 심리 예정이에요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+  },
+  {
+   "cat": "invest",
+   "title": "머스크 \"구글이 SpaceX 컴퓨팅을 더 빌리고 싶어 한다\"",
+   "summary": "머스크가 X에 구글이 SpaceX 연산 자원을 더 빌리는 데 관심을 보였다고 썼어요. 구글은 6월에 2026년 10월부터 2029년 6월까지 월 9억 2천만 달러를 내고 엔비디아 GPU 약 11만 개 규모를 쓰기로 이미 계약했어요(공시 보도 기준). 추가 협상 여부는 확인되지 않았어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/musk-says-google-wants-to-rent-more-computing-power-from-spacex"
+  },
+  {
+   "cat": "startup",
+   "title": "인도 AI 앱 빌더 Rocket, 투자 취소로 12월 말 서비스 종료",
+   "summary": "작년 9월 세일즈포스 벤처스 주도로 1,500만 달러 시드를 받은 Rocket이 예정된 투자 라운드가 취소돼 12/31 문을 닫는다고 알렸어요. 회사는 CEO의 심각한 건강 문제로 자금이 두 달 치만 남았다고 설명했고, 사용자에게 코드와 데이터를 내려받으라고 안내했어요.",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/rocket-to-shut-down-after-investors-cancel-planned-funding-round/"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 16개 · 11/30 09:21 수집",
+  "repos": [
+   {
+    "name": "elementalsouls/Claude-BugHunter",
+    "today": 1221,
+    "total": 28568,
+    "lang": "Python",
+    "skill": true,
+    "desc": "버그 헌팅·레드팀용 Claude Code 스킬 묶음(스킬 85개)"
+   },
+   {
+    "name": "obra/superpowers",
+    "today": 826,
+    "total": 329874,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "에이전트 스킬 프레임워크와 개발 방법론"
+   },
+   {
+    "name": "mjmirza/app-store-compliance",
+    "today": 715,
+    "total": 9181,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "앱스토어·구글플레이 심사 반려를 막는 점검표와 에이전트 스킬"
+   },
+   {
+    "name": "firecrawl/firecrawl",
+    "today": 655,
+    "total": 212958,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "검색·스크래핑·550여 데이터 소스를 API 하나로"
+   },
+   {
+    "name": "HKUDS/CLI-Anything",
+    "today": 622,
+    "total": 68161,
+    "lang": "Python",
+    "skill": false,
+    "desc": "모든 소프트웨어를 CLI로 감싸 에이전트가 쓰게 하는 도구"
+   },
+   {
+    "name": "XiaoYouChR/Ghost-Downloader-3",
+    "today": 614,
+    "total": 21100,
+    "lang": "Python",
+    "skill": false,
+    "desc": "여러 방식을 한데 모은 다운로더"
+   },
+   {
+    "name": "zhouxiaoka/autoclip",
+    "today": 557,
+    "total": 18635,
+    "lang": "Python",
+    "skill": false,
+    "desc": "긴 영상을 쇼츠로 자르는 로컬 AI 편집 도구(MCP 서버 포함)"
+   },
+   {
+    "name": "mvanhorn/last30days-skill",
+    "today": 552,
+    "total": 77466,
+    "lang": "Python",
+    "skill": true,
+    "desc": "여러 플랫폼을 조사해 요약하는 에이전트 스킬"
+   },
+   {
+    "name": "cathrynlavery/diagram-design",
+    "today": 530,
+    "total": 75475,
+    "lang": "HTML",
+    "skill": true,
+    "desc": "코딩 에이전트용 다이어그램 디자인 스킬(52종)"
+   },
+   {
+    "name": "toeverything/AFFiNE",
+    "today": 458,
+    "total": 80351,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "프라이버시 중심 오픈소스 지식 베이스"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 16개",
+   "items": [
+    {
+     "name": "에이전트 스킬",
+     "count": 6
+    },
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 5
+    },
+    {
+     "name": "기타",
+     "count": 5
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 7
+   },
+   {
+    "name": "TypeScript",
+    "count": 4
+   },
+   {
+    "name": "Shell",
+    "count": 2
+   },
+   {
+    "name": "C",
+    "count": 1
+   },
+   {
+    "name": "C++",
+    "count": 1
+   },
+   {
+    "name": "HTML",
+    "count": 1
+   }
+  ],
+  "insight": "이레째 같은 16개예요. 1위 Claude-BugHunter의 하루 별은 1,221개로 사흘 연속 줄었고, 상위 3개가 모두 <strong>에이전트 스킬</strong>이에요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 11/30 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "title_ko": "구글 Antigravity의 'custom-agent'가 토큰당 할당량을 4배 쓴다",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "discuss": "https://news.ycombinator.com/item?id=50686688",
+    "points": 585,
+    "comments": 291
+   },
+   {
+    "source": "hn",
+    "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+    "title_ko": "작가들 \"엔비디아가 불법 복제 책을 퍼뜨리고 어도비와 공유했다\"",
+    "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+    "discuss": "https://news.ycombinator.com/item?id=50689389",
+    "points": 291,
+    "comments": 81
+   },
+   {
+    "source": "hn",
+    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+    "title_ko": "MIT 암호학 워크숍에 'Anthropic 결과 이해하기' 패널이 열렸다",
+    "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+    "discuss": "https://news.ycombinator.com/item?id=50692564",
+    "points": 260,
+    "comments": 151
+   },
+   {
+    "source": "hn",
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "title_ko": "연방 사건 4건, 중국으로 간 엔비디아 칩·서버 9억 7,400만 달러어치 추적",
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "discuss": "https://news.ycombinator.com/item?id=50690625",
+    "points": 196,
+    "comments": 84
+   },
+   {
+    "source": "hn",
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "title_ko": "TrojanMaxxing: 가중치를 직접 고쳐 VLM에 한 번에 백도어 심기",
+    "url": "https://arxiv.org/abs/2611.27425",
+    "discuss": "https://news.ycombinator.com/item?id=50689903",
+    "points": 183,
+    "comments": 67
+   },
+   {
+    "source": "gn",
+    "title": "1인 조직이 온다",
+    "title_ko": "1인 조직이 온다",
+    "url": "https://news.hada.io/topic?id=37871",
+    "discuss": "https://news.hada.io/topic?id=37871",
+    "points": 38,
+    "comments": 2
+   },
+   {
+    "source": "gn",
+    "title": "12개월 사이 세 번의 LLM 변곡점: 코딩 에이전트, Fable급 모델, 3D·게임 개발",
+    "title_ko": "12개월 사이 세 번의 LLM 변곡점: 코딩 에이전트, Fable급 모델, 3D·게임 개발",
+    "url": "https://news.hada.io/topic?id=38004",
+    "discuss": "https://news.hada.io/topic?id=38004",
+    "points": 4,
+    "comments": 0
+   },
+   {
+    "source": "gn",
+    "title": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
+    "title_ko": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
+    "url": "https://news.hada.io/topic?id=38005",
+    "discuss": "https://news.hada.io/topic?id=38005",
+    "points": 3,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+    "title_ko": "Gated DeltaNet-2: 순환 상태 불안정성 이해와 완화",
+    "url": "https://huggingface.co/papers/2611.34051",
+    "discuss": "https://huggingface.co/papers/2611.34051",
+    "points": 140,
+    "comments": 4
+   },
+   {
+    "source": "hf",
+    "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+    "title_ko": "OS-Omni: 여러 OS에서 긴 작업을 하는 컴퓨터 사용 에이전트 벤치마크",
+    "url": "https://huggingface.co/papers/2611.34232",
+    "discuss": "https://huggingface.co/papers/2611.34232",
+    "points": 116,
+    "comments": 4
+   },
+   {
+    "source": "hf",
+    "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+    "title_ko": "코드로 푸는 비전: 코딩 에이전트가 비디오 모델보다 시각 추론을 더 잘한다",
+    "url": "https://huggingface.co/papers/2611.34813",
+    "discuss": "https://huggingface.co/papers/2611.34813",
+    "points": 71,
+    "comments": 6
+   },
+   {
+    "source": "dev",
+    "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+    "title_ko": "내 에이전트가 실제로 지키는 규칙, 위반 기록에서 배운 작성법",
+    "url": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7",
+    "discuss": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7",
+    "points": 23,
+    "comments": 15
+   },
+   {
+    "source": "dev",
+    "title": "An App Claimed Its AI 'Knows What Your Body Needs.' Here's What Medical AI Actually Does.",
+    "title_ko": "'몸이 원하는 걸 안다'는 AI 앱, 의료 AI가 실제로 하는 일",
+    "url": "https://dev.to/debashish_ghosal/an-app-claimed-its-ai-knows-what-your-body-needs-heres-what-medical-ai-actually-does-2eae",
+    "discuss": "https://dev.to/debashish_ghosal/an-app-claimed-its-ai-knows-what-your-body-needs-heres-what-medical-ai-actually-does-2eae",
+    "points": 13,
+    "comments": 1
+   },
+   {
+    "source": "dev",
+    "title": "Beyond LLM-Generated Code: Hard Rule Checking with Quint and Lean",
+    "title_ko": "LLM이 짠 코드 너머: Quint와 Lean으로 규칙 엄격 검사",
+    "url": "https://dev.to/nishikantaray/beyond-llm-generated-code-hard-rule-checking-with-quint-and-lean-40hi",
+    "discuss": "https://dev.to/nishikantaray/beyond-llm-generated-code-hard-rule-checking-with-quint-and-lean-40hi",
+    "points": 8,
+    "comments": 1
+   }
+  ]
+ },
+ "todo": [
+  "스트라이프 블랙프라이데이 수치 중 '절대 금액이 없다'는 한계가 해석에 어떤 영향을 주는지 한 줄 적어 보기",
+  "영국 AI안전연구소 연구에서 공격 방식별 놓친 비율(0.2%→22.7%)을 표로 정리해 보기",
+  "HN 'Antigravity 할당량 4배' 이슈를 읽고 내가 쓰는 AI 도구의 사용량 계산 방식 확인해 보기"
+ ],
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 11/30 09:24 수집",
+  "collected": "11/30 09:24 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "z_yOtIX4Atw",
+      "title": "What I Want To Hear From You",
+      "channel": "PATEKO - Topic",
+      "subs": 13100,
+      "views": 32792,
+      "likes": 805,
+      "published": "2026-11-29T09:00:14Z",
+      "seconds": 205,
+      "ratio": 2.5,
+      "rank": 1
+     },
+     {
+      "id": "4acTxQ4o_iE",
+      "title": "마블이 또 깠습니다.. ≪어벤져스: 둠스데이≫ 신규 예고편 나노 분석 & 떡밥 총정리",
+      "channel": "무비띵크_Movie Think",
+      "subs": 613000,
+      "views": 821677,
+      "likes": 8088,
+      "published": "2026-11-29T10:02:50Z",
+      "seconds": 852,
+      "ratio": 1.34,
+      "rank": 2
+     },
+     {
+      "id": "QZ5EUvxQ64I",
+      "title": "와...≪검 강화하는 게임≫ 최종 끝판왕 검 299강 만들었습니다ㄷㄷ",
+      "channel": "혜안",
+      "subs": 3140000,
+      "views": 1037497,
+      "likes": 20624,
+      "published": "2026-11-28T10:02:49Z",
+      "seconds": 2497,
+      "ratio": 0.33,
+      "rank": 3
+     },
+     {
+      "id": "srQU8NV1Ois",
+      "title": "드디어 시작된 멸망전 본선! \"너구리 널 저패겠다\"｜멸망전 본선 A조 1경기",
+      "channel": "저라뎃 JUSTLIKETHAT",
+      "subs": 732000,
+      "views": 258803,
+      "likes": 810,
+      "published": "2026-11-29T12:19:39Z",
+      "seconds": 3533,
+      "ratio": 0.35,
+      "rank": 6
+     },
+     {
+      "id": "SGunf5z9czI",
+      "title": "White Snow (2027)",
+      "channel": "gitae - Topic",
+      "subs": 50,
+      "views": 18362,
+      "likes": 217,
+      "published": "2026-11-29T09:03:10Z",
+      "seconds": 248,
+      "ratio": 367.24,
+      "rank": 7
+     },
+     {
+      "id": "Oae1ZnQ15gQ",
+      "title": "[어벤져스: 둠스데이] 메인 예고편",
+      "channel": "MarvelKorea",
+      "subs": 386000,
+      "views": 7110479,
+      "likes": 47404,
+      "published": "2026-11-23T14:19:20Z",
+      "seconds": 204,
+      "ratio": 18.42,
+      "rank": 8
+     },
+     {
+      "id": "mz_HV5fUhSE",
+      "title": "찾았다 우리 원딜 | 멸망전 EP.8",
+      "channel": "클리드",
+      "subs": 361000,
+      "views": 202369,
+      "likes": 968,
+      "published": "2026-11-29T11:38:21Z",
+      "seconds": 4125,
+      "ratio": 0.56,
+      "rank": 9
+     },
+     {
+      "id": "yyYaWj8l5ws",
+      "title": "마블 역사상 최악의 빌런 TOP 10",
+      "channel": "닥터수제의 나사빠진 영화채널",
+      "subs": 35500,
+      "views": 102338,
+      "likes": 533,
+      "published": "2026-11-28T05:00:23Z",
+      "seconds": 1176,
+      "ratio": 2.88,
+      "rank": 11
+     },
+     {
+      "id": "OWMk4lIPSw0",
+      "title": "러닝크루 등장",
+      "channel": "괴물쥐 유튜브",
+      "subs": 1210000,
+      "views": 444574,
+      "likes": 1404,
+      "published": "2026-11-29T13:00:20Z",
+      "seconds": 1418,
+      "ratio": 0.37,
+      "rank": 12
+     },
+     {
+      "id": "UgqOHg9vclc",
+      "title": "도 vs 파",
+      "channel": "Official dopa",
+      "subs": 787000,
+      "views": 227813,
+      "likes": 643,
+      "published": "2026-11-29T11:27:46Z",
+      "seconds": 2581,
+      "ratio": 0.29,
+      "rank": 15
+     }
+    ],
+    "shorts": [
+     {
+      "id": "PhosUTeQREA",
+      "title": "Tell Me It′s Okay",
+      "channel": "Hajin - Topic",
+      "subs": 11,
+      "views": 205168,
+      "likes": 9999,
+      "published": "2026-11-23T09:02:06Z",
+      "seconds": 125,
+      "ratio": 18651.64,
+      "rank": 4
+     },
+     {
+      "id": "dIuYjuKek4A",
+      "title": "[최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.",
+      "channel": "tvN DRAMA",
+      "subs": 7520000,
+      "views": 639452,
+      "likes": 3697,
+      "published": "2026-11-28T14:01:54Z",
+      "seconds": 38,
+      "ratio": 0.09,
+      "rank": 5
+     },
+     {
+      "id": "XL94EDMvGEI",
+      "title": "GOOD MOURNING (Feat. BE'O)",
+      "channel": "ASH ISLAND - Topic",
+      "subs": 74400,
+      "views": 139663,
+      "likes": 1658,
+      "published": "2026-11-27T09:00:35Z",
+      "seconds": 160,
+      "ratio": 1.88,
+      "rank": 10
+     },
+     {
+      "id": "43q6YrF4IOg",
+      "title": "KISS N TELL (English Version)",
+      "channel": "aespa - Topic",
+      "subs": 7100,
+      "views": 277832,
+      "likes": 7451,
+      "published": "2026-11-27T05:03:21Z",
+      "seconds": 166,
+      "ratio": 39.13,
+      "rank": 13
+     },
+     {
+      "id": "S-RAaQZHpws",
+      "title": "천천히 강렬하게 | 공식 예고편 | 넷플릭스",
+      "channel": "Netflix Korea 넷플릭스 코리아",
+      "subs": 3210000,
+      "views": 461206,
+      "likes": 2337,
+      "published": "2026-11-27T00:00:01Z",
+      "seconds": 127,
+      "ratio": 0.14,
+      "rank": 14
+     },
+     {
+      "id": "RwlTx7IntRQ",
+      "title": "Fool in Love | Trailer EP.17 | Itt Thinks They’re Back Together… Will He Hit Yok? | iQIYI Unlabeled",
+      "channel": "iQIYI Unlabeled - Get the iQIYI APP",
+      "subs": 631000,
+      "views": 176171,
+      "likes": 2782,
+      "published": "2026-11-29T13:15:09Z",
+      "seconds": 36,
+      "ratio": 0.28,
+      "rank": 17
+     },
+     {
+      "id": "apsZ4ukW_mg",
+      "title": "Yeah, You Were Right",
+      "channel": "DOKO - Topic",
+      "subs": 2800,
+      "views": 306529,
+      "likes": 8932,
+      "published": "2026-11-21T09:03:56Z",
+      "seconds": 153,
+      "ratio": 109.47,
+      "rank": 24
+     },
+     {
+      "id": "4EFxXjiWDOM",
+      "title": "BIGBANG - ‘기립 (GiiiRIP)’ FILM",
+      "channel": "BIGBANG",
+      "subs": 17000000,
+      "views": 5444176,
+      "likes": 217615,
+      "published": "2026-11-25T09:00:03Z",
+      "seconds": 164,
+      "ratio": 0.32,
+      "rank": 26
+     },
+     {
+      "id": "-dkbHAEhIMM",
+      "title": "123-78 (Carol Ver.)",
+      "channel": "BOYNEXTDOOR - Topic",
+      "subs": 10200,
+      "views": 185685,
+      "likes": 8017,
+      "published": "2026-11-27T05:00:06Z",
+      "seconds": 161,
+      "ratio": 18.2,
+      "rank": 30
+     },
+     {
+      "id": "LxQfGeW9TPo",
+      "title": "My Only One",
+      "channel": "Paul Kim - Topic",
+      "subs": 1510,
+      "views": 48603,
+      "likes": 277,
+      "published": "2026-11-27T05:01:29Z",
+      "seconds": 168,
+      "ratio": 32.19,
+      "rank": 38
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "7k6VhI-r6rc",
+      "title": "Top 50 Christmas Songs of All Time 🎅🏼 Classic Christmas Music with Fireplace 🎅🏼 Merry Christmas 2027",
+      "channel": "Snowlume Christmas Music",
+      "subs": 5830,
+      "views": 176555,
+      "likes": 369,
+      "published": "2026-11-29T09:05:06Z",
+      "seconds": 9496,
+      "ratio": 30.28,
+      "rank": 1
+     },
+     {
+      "id": "NwNSEqO-A_I",
+      "title": "Avengers Doomsday Final Trailers: Too Much or GIVE US MORE? | NR Podcast",
+      "channel": "New Rockstars",
+      "subs": 4460000,
+      "views": 140041,
+      "likes": 2821,
+      "published": "2026-11-29T17:00:20Z",
+      "seconds": 3560,
+      "ratio": 0.03,
+      "rank": 2
+     },
+     {
+      "id": "-YEo4K3UcRk",
+      "title": "50,000 Player Minecraft War: Nether VS Overworld",
+      "channel": "Parrot",
+      "subs": 4600000,
+      "views": 7145400,
+      "likes": 213130,
+      "published": "2026-11-28T16:30:24Z",
+      "seconds": 14399,
+      "ratio": 1.55,
+      "rank": 3
+     },
+     {
+      "id": "q7RFBaFpnvc",
+      "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027 🎅 Christmas Songs Playlist",
+      "channel": "Christmas Songs and Carols - Love to Sing",
+      "subs": 3080000,
+      "views": 101317,
+      "likes": 420,
+      "published": "2026-11-29T13:30:16Z",
+      "seconds": 5108,
+      "ratio": 0.03,
+      "rank": 4
+     },
+     {
+      "id": "fNoJlIlLLZA",
+      "title": "The Deadliest Catch but it's a Horror Game",
+      "channel": "SMii7Y",
+      "subs": 9140000,
+      "views": 436854,
+      "likes": 20804,
+      "published": "2026-11-29T20:13:27Z",
+      "seconds": 1447,
+      "ratio": 0.05,
+      "rank": 6
+     },
+     {
+      "id": "lNY_QKIqaVA",
+      "title": "Jarahn - Pangar Siassi (Audio) feat. Brenz",
+      "channel": "Jarahn",
+      "subs": 72600,
+      "views": 42627,
+      "likes": 2432,
+      "published": "2026-11-27T00:56:18Z",
+      "seconds": 266,
+      "ratio": 0.59,
+      "rank": 7
+     },
+     {
+      "id": "gssBKfwD5KI",
+      "title": "ROBLOX STAY THE NIGHT...",
+      "channel": "More Techy",
+      "subs": 1490000,
+      "views": 299627,
+      "likes": 4034,
+      "published": "2026-11-29T17:00:37Z",
+      "seconds": 762,
+      "ratio": 0.2,
+      "rank": 9
+     },
+     {
+      "id": "OwUrH6J1_N0",
+      "title": "Love & Hate - (Visualizer)",
+      "channel": "Saii Kay",
+      "subs": 56000,
+      "views": 64751,
+      "likes": 1299,
+      "published": "2026-11-23T13:44:02Z",
+      "seconds": 256,
+      "ratio": 1.16,
+      "rank": 10
+     },
+     {
+      "id": "Yv7HPZEJjYQ",
+      "title": "ROBLOX DRAW THE OTHER HALF...",
+      "channel": "Techys",
+      "subs": 1140000,
+      "views": 255674,
+      "likes": 2893,
+      "published": "2026-11-29T18:01:03Z",
+      "seconds": 790,
+      "ratio": 0.22,
+      "rank": 12
+     },
+     {
+      "id": "9Z4ZL6LWvXA",
+      "title": "SANDAUN LEWA (Meri Waromo)",
+      "channel": "JNR VIGI - Topic",
+      "subs": 2530,
+      "views": 81188,
+      "likes": 1417,
+      "published": "2026-11-19T10:03:59Z",
+      "seconds": 242,
+      "ratio": 32.09,
+      "rank": 13
+     }
+    ],
+    "shorts": [
+     {
+      "id": "jQmafpcpJ48",
+      "title": "Fortnite Out of Time | End Event Teaser Trailer",
+      "channel": "Fortnite",
+      "subs": 13900000,
+      "views": 713834,
+      "likes": 20939,
+      "published": "2026-11-28T20:00:19Z",
+      "seconds": 22,
+      "ratio": 0.05,
+      "rank": 5
+     },
+     {
+      "id": "1hGRtpcoH2c",
+      "title": "THE WENDIGO Official Trailer (2026)",
+      "channel": "Movie Trailers Source",
+      "subs": 2740000,
+      "views": 129637,
+      "likes": 1505,
+      "published": "2026-11-27T16:26:52Z",
+      "seconds": 88,
+      "ratio": 0.05,
+      "rank": 8
+     },
+     {
+      "id": "7hj4g173FhM",
+      "title": "Hollow Knight: Silksong - Sea of Sorrow - Launch Trailer",
+      "channel": "Team Cherry",
+      "subs": 624000,
+      "views": 3307658,
+      "likes": 188158,
+      "published": "2026-11-27T15:13:54Z",
+      "seconds": 75,
+      "ratio": 5.3,
+      "rank": 11
+     },
+     {
+      "id": "evx5Tl7PHCc",
+      "title": "Subnautica 2 | Tar Trek Update Trailer",
+      "channel": "Subnautica",
+      "subs": 855000,
+      "views": 842058,
+      "likes": 17118,
+      "published": "2026-11-28T16:23:29Z",
+      "seconds": 75,
+      "ratio": 0.98,
+      "rank": 14
+     },
+     {
+      "id": "yUfX76Br3I0",
+      "title": "FATAL FURY: CotW ×TEKKEN8｜Reina｜2nd Trailer",
+      "channel": "SNK OFFICIAL",
+      "subs": 410000,
+      "views": 99343,
+      "likes": 4277,
+      "published": "2026-11-29T15:38:06Z",
+      "seconds": 77,
+      "ratio": 0.24,
+      "rank": 16
+     },
+     {
+      "id": "_pkO0foYi_Y",
+      "title": "Fredo Bang - They Hate My (Official Video)",
+      "channel": "Fredo Bang",
+      "subs": 1650000,
+      "views": 286584,
+      "likes": 12269,
+      "published": "2026-11-27T23:30:09Z",
+      "seconds": 138,
+      "ratio": 0.17,
+      "rank": 21
+     },
+     {
+      "id": "2pIRdpQhvpU",
+      "title": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
+      "channel": "T-Series",
+      "subs": 317000000,
+      "views": 36094895,
+      "likes": 251470,
+      "published": "2026-11-27T14:27:26Z",
+      "seconds": 105,
+      "ratio": 0.11,
+      "rank": 26
+     },
+     {
+      "id": "4lJBvvwcnYg",
+      "title": "FattMack - Adlibs ft. Trippie Redd [Official Music Video]",
+      "channel": "FattMack",
+      "subs": 381000,
+      "views": 200468,
+      "likes": 10572,
+      "published": "2026-11-27T22:00:41Z",
+      "seconds": 154,
+      "ratio": 0.53,
+      "rank": 36
+     },
+     {
+      "id": "-1Doa1tmSAY",
+      "title": "Flunky x Jammin - Otendewa ( Official Audio )",
+      "channel": "Flunky",
+      "subs": 4960,
+      "views": 271492,
+      "likes": 4044,
+      "published": "2026-11-06T12:59:25Z",
+      "seconds": 145,
+      "ratio": 54.74,
+      "rank": 41
+     },
+     {
+      "id": "5kOroTqwFKA",
+      "title": "\"Go Through Hell\" - Tom MacDonald & Nova Rockafeller",
+      "channel": "Tom MacDonald",
+      "subs": 5280000,
+      "views": 2159993,
+      "likes": 40302,
+      "published": "2026-11-27T16:59:02Z",
+      "seconds": 180,
+      "ratio": 0.41,
+      "rank": 43
+     }
+    ]
+   }
+  }
+ }
+}
