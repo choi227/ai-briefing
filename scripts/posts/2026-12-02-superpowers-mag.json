@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-02-superpowers-mag",
+  "type": "github",
+  "series": "· 오늘의 스킬",
+  "style": "mag",
+  "cover": {
+    "image": "img/sp-cover.png",
+    "pos": "center top",
+    "tag": "AI | SKILL",
+    "size": 88,
+    "title": "Claude Code 쓴다면\n무조건 깔아야 할\n**별 33만 개 스킬**"
+  },
+  "slides": [
+    {
+      "repo": {"name": "obra/superpowers", "desc": "A complete software development methodology for your coding agents, built on composable skills.", "stars": 330798, "today": 911, "lang": "Shell"},
+      "heading": "별 33만 개를 넘긴\n**코딩 스킬 묶음**",
+      "body": "**superpowers**는 AI 코딩 도구에 '일하는 순서'를 가르치는 무료 스킬 묶음이에요. 오늘도 별 911개를 받았어요.",
+      "motion": true
+    },
+    {
+      "svg": "img/sp-flow-anim.svg",
+      "heading": "바로 코딩 안 하고\n**순서대로** 일해요",
+      "body": "질문으로 원하는 걸 정리하고, 계획을 세우고, 테스트를 먼저 쓴 뒤 작업마다 검토해요.",
+      "motion": true,
+      "motionSecs": 7
+    },
+    {
+      "points": [
+        {"label": "자동", "text": "따로 부르지 않아도 상황에 맞는 스킬이 켜져요"},
+        {"label": "계획", "text": "할 일을 2~5분짜리 작업으로 잘게 나눠요"},
+        {"label": "검증", "text": "고쳤다고 말하기 전에 직접 확인해요"},
+        {"label": "자율", "text": "계획대로 몇 시간씩 혼자 작업하기도 해요"}
+      ],
+      "heading": "깔아 두면 **알아서** 돌아가요",
+      "body": "제작자 설명으로는 계획에서 벗어나지 않고 두어 시간 일하는 경우도 흔하대요.",
+      "motion": true
+    },
+    {
+      "code": "> /plugin install superpowers@claude-plugins-official\n\n# 설치 끝. 평소처럼 부탁하면 돼요\n> 할 일 관리 앱 만들어 줘\n# 바로 코드 대신 질문부터 시작해요",
+      "terminal": "Claude Code",
+      "heading": "설치는 **명령어 한 줄**",
+      "body": "Anthropic 공식 플러그인 마켓에 올라가 있어요.",
+      "motion": true,
+      "motionSecs": 7
+    },
+    {
+      "points": [
+        {"label": "Cursor", "text": "에이전트 채팅에 /add-plugin superpowers"},
+        {"label": "Codex", "text": "앱 사이드바 Plugins에서 Superpowers 추가"},
+        {"label": "Gemini CLI", "text": "gemini extensions install로 설치"}
+      ],
+      "heading": "다른 도구에서도 **그대로**",
+      "body": "Copilot CLI, OpenCode 등 10곳이 넘는 도구를 지원해요.",
+      "motion": true
+    },
+    {
+      "points": [
+        {"label": "느려짐", "text": "작은 수정에도 질문·계획 단계를 거쳐요"},
+        {"label": "사용량", "text": "검토를 여러 번 해서 토큰을 더 써요"},
+        {"label": "통계", "text": "버전 정보만 보내며, 환경변수로 끌 수 있어요"}
+      ],
+      "heading": "쓰기 전에 알아 둘 점",
+      "body": "오타 하나 고치기보다 **기능 하나 만들 때** 진가가 나와요.",
+      "motion": true
+    },
+    {
+      "points": [
+        {"label": "설치", "text": "/plugin install superpowers@claude-plugins-official"},
+        {"label": "사용", "text": "평소처럼 만들고 싶은 걸 말하기"},
+        {"label": "요령", "text": "질문에 성실히 답할수록 결과가 좋아져요"}
+      ],
+      "heading": "저장용 **한 장 요약**",
+      "body": "캡처해 두면 설치할 때 이 장만 보면 돼요.",
+      "motion": true
+    }
+  ],
+  "outro": {
+    "heading": "AI가 엉뚱한 코드 짰다면,\n이제 **순서**부터 가르쳐요",
+    "cta": "📌 Claude Code 쓰는 동료에게 보내 주세요"
+  },
+  "site": "설치 가이드와 프롬프트는 프로필 링크 블로그에",
+  "caption": "Claude Code 쓴다면 먼저 깔아 볼 깃허브 스킬 superpowers, 별 33만 개를 넘긴 AI 코딩 작업 방식 묶음이에요.\n\nAI한테 기능을 부탁하면 바로 코드부터 쏟아내다 엉뚱한 데로 가곤 하죠. superpowers를 깔면 먼저 질문으로 원하는 걸 정리하고, 2~5분짜리 작업으로 계획을 나누고, 테스트를 먼저 쓴 다음 작업마다 검토해요. 상황에 맞는 스킬이 알아서 켜져서 따로 부를 필요도 없어요.\n\nClaude Code는 공식 플러그인 마켓에서 한 줄로 설치하고, Cursor, Codex, Gemini CLI에서도 쓸 수 있어요. MIT 라이선스예요. 다만 작은 수정에도 단계를 거쳐서 느리고 사용량이 늘 수 있어요.\n\n설치 방법과 첫 부탁 예시는 프로필 링크의 블로그에 정리했어요.\n\nClaude Code 쓰는 동료가 있다면 이 게시물을 보내 주세요.\n\n#깃허브트렌딩 #ClaudeCode #AI코딩 #개발자",
+  "alt": "보라빛 배경에 터미널 창이 떠 있고 brainstorming, writing-plans 같은 스킬이 차례로 켜지는 모습, 노란 '별 33만 개' 딱지와 'Claude Code 쓴다면 무조건 깔아야 할 별 33만 개 스킬'이라고 적힌 표지"
+}

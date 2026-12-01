@@ -145,7 +145,7 @@ const c = p.cover;
 const img = f => `data:image/${path.extname(f).slice(1).replace('jpg','jpeg')};base64,${fs.readFileSync(path.resolve(path.dirname(src), f)).toString('base64')}`;
 pages.push(c.image ? `<div class="pg cover photo"><img class="ph" src="${img(c.image)}" style="object-position:${c.pos || 'center'}"><div class="shade"></div>${head(1, true)}
   <span class="tag">${esc(c.tag || 'AI | SKILL')}</span>
-  <h1>${esc(c.title).replace(/\n/g, '<br>').replace(/\*\*(.+?)\*\*/g, '<em>$1</em>')}</h1>
+  <h1${c.size ? ` style="font-size:${c.size}px"` : ''}>${esc(c.title).replace(/\n/g, '<br>').replace(/\*\*(.+?)\*\*/g, '<em>$1</em>')}</h1>
   ${c.sub ? `<div class="sub">${rich(c.sub)}</div>` : ''}
   <div class="swipe">밀어서 자세히 보기 →</div></div>` : `<div class="pg cover"><div class="glow"></div>${c.bg ? `<div class="bg">${esc(c.bg)}</div>` : ''}${head(1, true)}
   <span class="kicker">${esc(c.kicker)}</span>
