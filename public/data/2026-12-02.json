@@ -1,0 +1,980 @@
+{
+ "date": "2026-12-02",
+ "issue": 14,
+ "weekday": "수",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 투자",
+  "title": "OpenAI, 이미 줄인 200억 달러 투자 유치도 마무리 못 해",
+  "body": "파이낸셜타임스에 따르면 OpenAI가 3분의 1로 줄인 투자 라운드도 닫지 못하고 있어요. 9월엔 기업가치 1조 4천억 달러 이상에 300억 달러가 목표였는데, 10월 말 1조 2,500억 달러에 200억 달러로 낮췄어요. 11월 초 1차 마감 때 약 110억 달러가 약정됐다는 보도가 있었고, 월 현금 소진은 '수십억 달러'에 이른다고 해요. OpenAI는 공개 논평을 하지 않았어요.",
+  "figures": [
+   {
+    "value": "$200억",
+    "label": "축소된 목표 금액"
+   },
+   {
+    "value": "$1.25조",
+    "label": "목표 기업가치"
+   },
+   {
+    "value": "$110억",
+    "label": "1차 마감 약정(보도)"
+   }
+  ],
+  "source": {
+   "name": "TNW",
+   "url": "https://thenextweb.com/news/openai-20-billion-funding-round-struggles"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/1 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": 1.31
+   },
+   {
+    "name": "S&P 500",
+    "change": 0.83
+   }
+  ],
+  "note": "AI 인프라·반도체주가 이끌며 11월 부진 뒤 반등했어요. 델(+7.48%)과 블룸에너지(+18.09%)가 AI 수혜주로 꼽혔어요.",
+  "source": {
+   "name": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+  }
+ },
+ "oneline": {
+  "text": "OpenAI의 돈줄이 빡빡해진 날, 애플은 영업비밀 481건을 들이밀었고 Cursor는 'Grok Build'로 이름을 바꿨어요.",
+  "tags": [
+   "#OpenAI투자",
+   "#애플소송",
+   "#GrokBuild",
+   "#Codex"
+  ]
+ },
+ "news": [
+  {
+   "cat": "policy",
+   "featured": true,
+   "title": "애플 \"OpenAI가 영업비밀 481건 빼갔다\"… 소장 수정",
+   "summary": "애플이 수정 소장에서 직원 영입을 통해 최소 481건의 영업비밀을 빼갔다고 주장했어요(블룸버그 보도). 대부분 OpenAI 최고하드웨어책임자로 옮긴 탕 탄에 관한 것으로, 수만 건의 기밀 파일을 개인 컴퓨터로 옮겼다는 내용이에요. OpenAI는 애플이 직원들에게 '함정'을 팠다고 반박했어요. 모두 양측 주장이에요.",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/"
+  },
+  {
+   "cat": "model",
+   "featured": true,
+   "title": "OpenAI Codex, 브라우저·데스크톱을 직접 조작해 앱을 만들고 시험",
+   "summary": "Codex가 Codex Cloud 안에서 브라우저와 데스크톱을 조작해 새 기능을 만들고 테스트하거나 버그를 재현할 수 있게 됐어요. 노트북을 닫아도 OpenAI 가상 머신에서 작업이 계속되고, 실시간으로 지켜보거나 미리보기 링크로 확인할 수 있어요(회사 발표 기준). 모든 클라우드 작업에서 되는 건 아니에요.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/"
+  },
+  {
+   "cat": "startup",
+   "title": "Cursor, 'Grok Build'로 이름 바꿔… SpaceX 인수 뒤 첫 개편",
+   "summary": "SpaceX의 AI 부문이 코딩 도구 Cursor를 Grok Build로 리브랜딩했어요. 12/7부터 Slack·GitHub 등에선 @Cursor 대신 @Build를 써야 해요. 회사는 새로 짠 앱이 3~10배 빠르다고 주장했어요. SpaceX 공시 기준 인수 대가는 425억 달러예요.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/goodbye-cursor-spacex-rebrands-ai-coding-tool-as-grok-build"
+  },
+  {
+   "cat": "chip",
+   "title": "엔비디아·세레브라스 손잡아… 입력 처리와 답 생성을 나눠 맡는다",
+   "summary": "엔비디아 GB300 NVL72가 프롬프트 처리(prefill)를, 세레브라스 CS-3가 토큰 생성(decode)을 맡고 엔비디아 Dynamo가 조율하는 방식이에요. 2027년엔 Vera Rubin과 CS-4·CS-5로 넓힐 계획이고, 세레브라스 클라우드로 먼저 제공한다고 했어요(회사 발표 기준).",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/cerebras-nvidia-partner-to-accelerate-agentic-ai-inference"
+  },
+  {
+   "cat": "model",
+   "title": "Literal Labs, 9B 모델을 2GB로… 아이폰에서 오프라인 실행",
+   "summary": "가중치를 -1·0·1 세 값으로만 쓰는 삼진 모델 Whittle 9B를 공개했어요. Qwen3.5 9B 기반으로 저장 공간이 18.4GB에서 2GB로 줄었어요. 회사는 19개 벤치마크에서 원본 성능의 평균 97%를 지키고 추론이 7배 빠르다고 주장해요.",
+   "source": "Tech.eu",
+   "url": "https://tech.eu/2026/12/01/literal-labs-makes-large-ai-models-nine-times-smaller-with-whittle/"
+  },
+  {
+   "cat": "startup",
+   "title": "8년 무투자로 버틴 스위스 Visium, 첫 투자 900만 달러",
+   "summary": "제약·특수화학 기업에 AI 에이전트를 공급하는 Visium이 Columbus Venture Partners와 Concentric 공동 주도로 첫 기관 투자를 받았어요. 허깅페이스 공동창업자 토마스 울프도 참여했어요. 회사는 연 매출 2천만 달러 규모라고 밝혔어요(회사 발표 기준).",
+   "source": "Tech.eu",
+   "url": "https://tech.eu/2026/12/01/visium-raises-9m-to-scale-agentic-ai-across-life-sciences-and-specialty-chemicals/"
+  },
+  {
+   "cat": "policy",
+   "title": "캐나다, 정부망 침입에 수출통제 서비스 내려… \"AI 도구 쓴 정황\"",
+   "summary": "캐나다 정부가 무단 접근을 감지하고 수출통제 온라인 서비스를 내렸다가 11/28 복구했어요. 당국은 공격자가 AI 도구를 쓴 것으로 보인다고 했지만 누가 했는지, 정보가 빠져나갔는지는 밝히지 않았어요. 다른 공공 사이트도 예방 차원에서 잠시 내릴 수 있다고 경고했어요.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/canada-warns-of-cyber-threats-as-ai-linked-breach-hits-government-network"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 16개 · 12/02 09:21 수집",
+  "repos": [
+   {
+    "name": "elementalsouls/Claude-BugHunter",
+    "today": 1587,
+    "total": 31724,
+    "lang": "Python",
+    "skill": true,
+    "desc": "버그 헌팅·레드팀용 Claude Code 스킬 묶음(스킬 85개)"
+   },
+   {
+    "name": "obra/superpowers",
+    "today": 1022,
+    "total": 330565,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "에이전트 스킬 프레임워크와 개발 방법론"
+   },
+   {
+    "name": "cathrynlavery/diagram-design",
+    "today": 897,
+    "total": 77155,
+    "lang": "HTML",
+    "skill": true,
+    "desc": "코딩 에이전트용 다이어그램 디자인 스킬(52종)"
+   },
+   {
+    "name": "XiaoYouChR/Ghost-Downloader-3",
+    "today": 821,
+    "total": 22702,
+    "lang": "Python",
+    "skill": false,
+    "desc": "여러 방식을 한데 모은 다운로더"
+   },
+   {
+    "name": "firecrawl/firecrawl",
+    "today": 814,
+    "total": 214524,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "검색·스크래핑·550여 데이터 소스를 API 하나로"
+   },
+   {
+    "name": "zhouxiaoka/autoclip",
+    "today": 799,
+    "total": 20187,
+    "lang": "Python",
+    "skill": false,
+    "desc": "긴 영상을 쇼츠로 자르는 로컬 AI 편집 도구(MCP 서버 포함)"
+   },
+   {
+    "name": "mvanhorn/last30days-skill",
+    "today": 757,
+    "total": 78928,
+    "lang": "Python",
+    "skill": true,
+    "desc": "여러 플랫폼을 조사해 요약하는 에이전트 스킬"
+   },
+   {
+    "name": "jingyaogong/minimind",
+    "today": 699,
+    "total": 74279,
+    "lang": "Python",
+    "skill": false,
+    "desc": "2시간 만에 64M 파라미터 LLM을 처음부터 학습"
+   },
+   {
+    "name": "HKUDS/CLI-Anything",
+    "today": 618,
+    "total": 69417,
+    "lang": "Python",
+    "skill": false,
+    "desc": "모든 소프트웨어를 CLI로 감싸 에이전트가 쓰게 하는 도구"
+   },
+   {
+    "name": "mjmirza/app-store-compliance",
+    "today": 571,
+    "total": 10188,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "앱스토어·구글플레이 심사 반려를 막는 점검표와 에이전트 스킬"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 16개",
+   "items": [
+    {
+     "name": "에이전트 스킬",
+     "count": 6
+    },
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 5
+    },
+    {
+     "name": "기타",
+     "count": 5
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 7
+   },
+   {
+    "name": "TypeScript",
+    "count": 4
+   },
+   {
+    "name": "Shell",
+    "count": 2
+   },
+   {
+    "name": "C",
+    "count": 1
+   },
+   {
+    "name": "C++",
+    "count": 1
+   },
+   {
+    "name": "HTML",
+    "count": 1
+   }
+  ],
+  "insight": "아흐레째 같은 16개예요. 1위 Claude-BugHunter가 하루 별 1,587개로 이틀 연속 늘었고, 3위 <strong>diagram-design</strong>은 897개로 한 주 만에 가장 많이 받았어요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 12/02 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "title_ko": "아마존 Ergo: 빠르고 저렴한 오픈 웨이트 모델",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "discuss": "https://news.ycombinator.com/item?id=50718402",
+    "points": 852,
+    "comments": 364
+   },
+   {
+    "source": "hn",
+    "title": "Cryptopocalypse",
+    "title_ko": "크립토포칼립스: 암호의 종말?",
+    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "discuss": "https://news.ycombinator.com/item?id=50716305",
+    "points": 450,
+    "comments": 252
+   },
+   {
+    "source": "hn",
+    "title": "Ty 1.0: Fast Python type checker and language server",
+    "title_ko": "Ty 1.0: 빠른 파이썬 타입 검사기·언어 서버",
+    "url": "https://astral.sh/blog/ty-1.0",
+    "discuss": "https://news.ycombinator.com/item?id=50717444",
+    "points": 397,
+    "comments": 96
+   },
+   {
+    "source": "hn",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "title_ko": "Claude 5분 프롬프트 캐시 대 GPT 30분 캐시: 쉬는 시간의 비용",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "discuss": "https://news.ycombinator.com/item?id=50717029",
+    "points": 319,
+    "comments": 141
+   },
+   {
+    "source": "hn",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "title_ko": "CellGemma: 세포 반응을 예측해 암 연구를 앞당긴다",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "discuss": "https://news.ycombinator.com/item?id=50717614",
+    "points": 172,
+    "comments": 43
+   },
+   {
+    "source": "gn",
+    "title": "AI보다 잘하는 일이 하나는 있어야 한다",
+    "title_ko": "AI보다 잘하는 일이 하나는 있어야 한다",
+    "url": "https://news.hada.io/topic?id=38090",
+    "discuss": "https://news.hada.io/topic?id=38090",
+    "points": 21,
+    "comments": 3
+   },
+   {
+    "source": "gn",
+    "title": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
+    "title_ko": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
+    "url": "https://news.hada.io/topic?id=38169",
+    "discuss": "https://news.hada.io/topic?id=38169",
+    "points": 18,
+    "comments": 0
+   },
+   {
+    "source": "gn",
+    "title": "에이전트 하네스 비쥬얼 가이드",
+    "title_ko": "에이전트 하네스 비쥬얼 가이드",
+    "url": "https://news.hada.io/topic?id=38162",
+    "discuss": "https://news.hada.io/topic?id=38162",
+    "points": 17,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "When Does Temporal Grounding Help Video Reasoning?",
+    "title_ko": "시간 근거 찾기는 언제 영상 추론에 도움이 될까?",
+    "url": "https://huggingface.co/papers/2611.37452",
+    "discuss": "https://huggingface.co/papers/2611.37452",
+    "points": 69,
+    "comments": 2
+   },
+   {
+    "source": "hf",
+    "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+    "title_ko": "Semantic Forcing: 실시간 상호작용 영상 생성에서 의미 변화 펼치기",
+    "url": "https://huggingface.co/papers/2611.41909",
+    "discuss": "https://huggingface.co/papers/2611.41909",
+    "points": 53,
+    "comments": 2
+   },
+   {
+    "source": "hf",
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "title_ko": "에이전트 시대의 비전: 재귀적 자기 개선을 향해",
+    "url": "https://huggingface.co/papers/2611.41879",
+    "discuss": "https://huggingface.co/papers/2611.41879",
+    "points": 25,
+    "comments": 1
+   },
+   {
+    "source": "dev",
+    "title": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+    "title_ko": "AI 워크플로를 100배 싸고 27% 빠르게 만든 법: LLM에게 결정을 맡기지 않았다",
+    "url": "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+    "discuss": "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+    "points": 29,
+    "comments": 33
+   },
+   {
+    "source": "dev",
+    "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+    "title_ko": "보호 안 된 AI 엔드포인트 하나가 하룻밤에 API 예산을 날린다",
+    "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+    "discuss": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+    "points": 28,
+    "comments": 11
+   },
+   {
+    "source": "dev",
+    "title": "A Practical Guide to Engineering with AI Agents",
+    "title_ko": "AI 에이전트와 함께 개발하는 실전 가이드",
+    "url": "https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j",
+    "discuss": "https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j",
+    "points": 20,
+    "comments": 20
+   }
+  ]
+ },
+ "todo": [
+  "OpenAI 투자 기사에서 9월→10월→지금까지 목표 금액·기업가치 변화를 표로 정리해 보기",
+  "HN 'Claude 5분 캐시 대 GPT 30분 캐시' 글을 읽고 내 작업 패턴에서 캐시 비용이 어떻게 달라질지 생각해 보기",
+  "dev.to '100배 싸게' 글에서 LLM 대신 규칙으로 바꾼 결정 하나 찾아보기"
+ ],
+ "searchtrend": {
+  "label": "AI 서비스 검색 관심도 · 구글 트렌드 한국 · 최근 7일",
+  "dates": [
+   "11/25",
+   "11/26",
+   "11/27",
+   "11/28",
+   "11/29",
+   "11/30",
+   "12/01",
+   "12/02"
+  ],
+  "keywords": [
+   {
+    "name": "Gemini",
+    "series": [
+     53.4,
+     52.5,
+     48.6,
+     39.8,
+     43.0,
+     56.2,
+     50.7,
+     64.0
+    ],
+    "avg": 51.0
+   },
+   {
+    "name": "ChatGPT",
+    "series": [
+     41.2,
+     40.4,
+     36.7,
+     29.9,
+     31.9,
+     41.8,
+     40.5,
+     60.0
+    ],
+    "avg": 40.3
+   },
+   {
+    "name": "Claude",
+    "series": [
+     40.1,
+     38.5,
+     35.1,
+     27.4,
+     30.5,
+     41.7,
+     38.0,
+     54.0
+    ],
+    "avg": 38.2
+   },
+   {
+    "name": "Grok",
+    "series": [
+     3.7,
+     3.7,
+     3.9,
+     3.8,
+     3.1,
+     3.7,
+     4.4,
+     3.0
+    ],
+    "avg": 3.7
+   },
+   {
+    "name": "Perplexity",
+    "series": [
+     1.8,
+     1.6,
+     1.2,
+     0.5,
+     0.9,
+     1.7,
+     1.5,
+     3.0
+    ],
+    "avg": 1.5
+   }
+  ],
+  "rising": [
+   {
+    "query": "엔비디아 블랙웰 인공 지능 칩 중국 유출 의혹 논란 의 최신 뉴스 알려줘",
+    "value": 46150
+   },
+   {
+    "query": "인공 지능 으로 딸깍 수선",
+    "value": 19200
+   },
+   {
+    "query": "연세대 학교 인공 지능 융합 대학원",
+    "value": 350
+   },
+   {
+    "query": "국가 인공 지능 전략 위원회",
+    "value": 190
+   },
+   {
+    "query": "광운 인공 지능 고등학교",
+    "value": 150
+   }
+  ]
+ },
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/02 09:24 수집",
+  "collected": "12/02 09:24 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "k6xDu0E5_aw",
+      "title": "토르가 진짜 미쳤습니다.. ≪어벤져스: 둠스데이≫ 메인 예고편 나노 분석 4탄 & 댓글 떡밥 총정리",
+      "channel": "무비띵크_Movie Think",
+      "subs": 615000,
+      "views": 765940,
+      "likes": 7708,
+      "published": "2026-12-01T07:05:26Z",
+      "seconds": 887,
+      "ratio": 1.25,
+      "rank": 2
+     },
+     {
+      "id": "zYn8FP4WmXA",
+      "title": "컨닝의 왕",
+      "channel": "이도원",
+      "subs": 538000,
+      "views": 332648,
+      "likes": 6308,
+      "published": "2026-12-01T08:00:26Z",
+      "seconds": 1817,
+      "ratio": 0.62,
+      "rank": 3
+     },
+     {
+      "id": "z_yOtIX4Atw",
+      "title": "What I Want To Hear From You",
+      "channel": "PATEKO - Topic",
+      "subs": 13100,
+      "views": 414542,
+      "likes": 7342,
+      "published": "2026-11-29T09:00:14Z",
+      "seconds": 205,
+      "ratio": 31.64,
+      "rank": 4
+     },
+     {
+      "id": "U27ydwgQ7xw",
+      "title": "감정없는 사이코라 그런가",
+      "channel": "괴물쥐 유튜브",
+      "subs": 1210000,
+      "views": 412330,
+      "likes": 1637,
+      "published": "2026-12-01T13:01:01Z",
+      "seconds": 1790,
+      "ratio": 0.34,
+      "rank": 6
+     },
+     {
+      "id": "djeymlHkHEo",
+      "title": "My Wish",
+      "channel": "D.O. - Topic",
+      "subs": 224000,
+      "views": 97687,
+      "likes": 6650,
+      "published": "2026-12-01T09:00:29Z",
+      "seconds": 203,
+      "ratio": 0.44,
+      "rank": 7
+     },
+     {
+      "id": "1y6ALSrLNDE",
+      "title": "\"오늘은 만큼은 클리드 널..!!\"｜멸망전 본선 A조 승자전",
+      "channel": "저라뎃 JUSTLIKETHAT",
+      "subs": 732000,
+      "views": 380337,
+      "likes": 1158,
+      "published": "2026-12-01T03:30:28Z",
+      "seconds": 3992,
+      "ratio": 0.52,
+      "rank": 9
+     },
+     {
+      "id": "rhpcH2IwNYg",
+      "title": "The Guest",
+      "channel": "AKMU - Topic",
+      "subs": 3570,
+      "views": 70158,
+      "likes": 1872,
+      "published": "2026-12-01T09:02:11Z",
+      "seconds": 216,
+      "ratio": 19.65,
+      "rank": 10
+     },
+     {
+      "id": "Tjv5qkBYfn0",
+      "title": "8시간 동안 *12,415*개의 블럭으로 건물 딱 한 채 만드는 게임",
+      "channel": "YouTube지누",
+      "subs": 346000,
+      "views": 286031,
+      "likes": 2776,
+      "published": "2026-12-01T07:22:24Z",
+      "seconds": 3524,
+      "ratio": 0.83,
+      "rank": 12
+     },
+     {
+      "id": "zQhJGoSvyAg",
+      "title": "Lowkey",
+      "channel": "PLAVE - Topic",
+      "subs": 29400,
+      "views": 271528,
+      "likes": 10988,
+      "published": "2026-11-30T03:04:53Z",
+      "seconds": 188,
+      "ratio": 9.24,
+      "rank": 13
+     },
+     {
+      "id": "uMDo93ScRkk",
+      "title": "흑선봉명록 11화 공식 예고편 | The King's Mystic: Chronicles of Seoha 11 – Official Trailer",
+      "channel": "로보랩 스튜디오",
+      "subs": 18300,
+      "views": 20770,
+      "likes": 634,
+      "published": "2026-12-01T08:20:07Z",
+      "seconds": 266,
+      "ratio": 1.13,
+      "rank": 14
+     }
+    ],
+    "shorts": [
+     {
+      "id": "PuJRiSCuOnI",
+      "title": "In My Head",
+      "channel": "TAEYEON - Topic",
+      "subs": 228000,
+      "views": 360255,
+      "likes": 4751,
+      "published": "2026-11-30T09:03:40Z",
+      "seconds": 127,
+      "ratio": 1.58,
+      "rank": 1
+     },
+     {
+      "id": "dIuYjuKek4A",
+      "title": "[최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.",
+      "channel": "tvN DRAMA",
+      "subs": 7520000,
+      "views": 663653,
+      "likes": 3760,
+      "published": "2026-11-28T14:01:54Z",
+      "seconds": 38,
+      "ratio": 0.09,
+      "rank": 5
+     },
+     {
+      "id": "rIkWII9A1AU",
+      "title": "[스타워즈: 스타파이터] 티저 예고편",
+      "channel": "Star Wars Korea",
+      "subs": 14800,
+      "views": 382442,
+      "likes": 2461,
+      "published": "2026-12-01T01:25:27Z",
+      "seconds": 95,
+      "ratio": 25.84,
+      "rank": 8
+     },
+     {
+      "id": "BaRFGlaVsR8",
+      "title": "Voltron - Exclusive Trailer (2027) Henry Cavill, Alba Baptista, Sterling K. Brown",
+      "channel": "IGN",
+      "subs": 20100000,
+      "views": 2784877,
+      "likes": 45953,
+      "published": "2026-12-01T14:00:17Z",
+      "seconds": 124,
+      "ratio": 0.14,
+      "rank": 11
+     },
+     {
+      "id": "IIwEGjhdxmo",
+      "title": "High Korea: 약한 사람들 | 공식 예고편 | 넷플릭스",
+      "channel": "Netflix Korea 넷플릭스 코리아",
+      "subs": 3210000,
+      "views": 144095,
+      "likes": 748,
+      "published": "2026-12-01T00:00:00Z",
+      "seconds": 133,
+      "ratio": 0.04,
+      "rank": 17
+     },
+     {
+      "id": "SPM2UAV72EM",
+      "title": "To. Tukutz",
+      "channel": "DJ TUKUTZ - Topic",
+      "subs": 615,
+      "views": 246187,
+      "likes": 2753,
+      "published": "2026-11-30T03:03:01Z",
+      "seconds": 89,
+      "ratio": 400.3,
+      "rank": 19
+     },
+     {
+      "id": "yuoliDipGJQ",
+      "title": "새 얼굴의 등장! 기다렸던 그 가족이 온다! [가족계획 시즌2] 메인 예고편",
+      "channel": "쿠팡플레이 Coupang Play",
+      "subs": 920000,
+      "views": 446746,
+      "likes": 531,
+      "published": "2026-12-01T04:00:03Z",
+      "seconds": 83,
+      "ratio": 0.49,
+      "rank": 20
+     },
+     {
+      "id": "SUwcBC1FBgY",
+      "title": "2027 뮤지컬 모차르트! (Musical MOZART!) | Official Trailer",
+      "channel": "EMK MUSICAL",
+      "subs": 140000,
+      "views": 35757,
+      "likes": 1314,
+      "published": "2026-12-01T00:00:32Z",
+      "seconds": 72,
+      "ratio": 0.26,
+      "rank": 23
+     },
+     {
+      "id": "eCAJREgYyHs",
+      "title": "Third Spring (feat. khaki)",
+      "channel": "hayawn - Topic",
+      "subs": 486,
+      "views": 42797,
+      "likes": 807,
+      "published": "2026-11-30T03:03:48Z",
+      "seconds": 166,
+      "ratio": 88.06,
+      "rank": 29
+     },
+     {
+      "id": "PhosUTeQREA",
+      "title": "Tell Me It′s Okay",
+      "channel": "Hajin - Topic",
+      "subs": 11,
+      "views": 414553,
+      "likes": 14396,
+      "published": "2026-11-23T09:02:06Z",
+      "seconds": 125,
+      "ratio": 37686.64,
+      "rank": 41
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "lNY_QKIqaVA",
+      "title": "Jarahn - Pangar Siassi (Audio) feat. Brenz",
+      "channel": "Jarahn",
+      "subs": 72700,
+      "views": 62942,
+      "likes": 2746,
+      "published": "2026-11-27T00:56:18Z",
+      "seconds": 266,
+      "ratio": 0.87,
+      "rank": 1
+     },
+     {
+      "id": "u7YVa3wwlms",
+      "title": "I Got A Job At A Bakery…",
+      "channel": "CaseOh",
+      "subs": 11600000,
+      "views": 987435,
+      "likes": 18589,
+      "published": "2026-11-30T23:00:01Z",
+      "seconds": 5503,
+      "ratio": 0.09,
+      "rank": 5
+     },
+     {
+      "id": "OwUrH6J1_N0",
+      "title": "Love & Hate - (Visualizer)",
+      "channel": "Saii Kay",
+      "subs": 56100,
+      "views": 82329,
+      "likes": 1434,
+      "published": "2026-11-23T13:44:02Z",
+      "seconds": 256,
+      "ratio": 1.47,
+      "rank": 6
+     },
+     {
+      "id": "YqDI8mOYZ5E",
+      "title": "GTA 6 #3",
+      "channel": "CoryxKenshin",
+      "subs": 24900000,
+      "views": 4029523,
+      "likes": 183611,
+      "published": "2026-11-30T00:36:14Z",
+      "seconds": 6851,
+      "ratio": 0.16,
+      "rank": 8
+     },
+     {
+      "id": "aRxLqjhQhWY",
+      "title": "Why Does Key Lento Feel So Real?",
+      "channel": "Any Austin",
+      "subs": 1660000,
+      "views": 2194620,
+      "likes": 67136,
+      "published": "2026-11-30T21:43:13Z",
+      "seconds": 1209,
+      "ratio": 1.32,
+      "rank": 11
+     },
+     {
+      "id": "9Z4ZL6LWvXA",
+      "title": "SANDAUN LEWA (Meri Waromo)",
+      "channel": "JNR VIGI - Topic",
+      "subs": 2530,
+      "views": 96718,
+      "likes": 1639,
+      "published": "2026-11-19T10:03:59Z",
+      "seconds": 242,
+      "ratio": 38.23,
+      "rank": 12
+     },
+     {
+      "id": "_00qdY-e-iw",
+      "title": "YAY RAT GAME",
+      "channel": "SMii7Yplus",
+      "subs": 4610000,
+      "views": 1789360,
+      "likes": 61534,
+      "published": "2026-11-30T20:13:36Z",
+      "seconds": 1300,
+      "ratio": 0.39,
+      "rank": 14
+     },
+     {
+      "id": "keP4Gp4I4Ts",
+      "title": "Top 50 Christmas Songs of All Time 🎄 Best Christmas Songs Playlist 2027",
+      "channel": "Christmas Songs and Carols - Love to Sing",
+      "subs": 3090000,
+      "views": 265848,
+      "likes": 764,
+      "published": "2026-11-30T13:00:09Z",
+      "seconds": 10879,
+      "ratio": 0.09,
+      "rank": 15
+     },
+     {
+      "id": "pUCpaRe18uY",
+      "title": "Star Wars: Starfighter Teaser Trailer Breakdown: Star Wars Easter Eggs you missed!",
+      "channel": "ScreenCrush",
+      "subs": 1950000,
+      "views": 648447,
+      "likes": 7658,
+      "published": "2026-11-30T21:32:43Z",
+      "seconds": 847,
+      "ratio": 0.33,
+      "rank": 16
+     },
+     {
+      "id": "ltU3ji37SEI",
+      "title": "I Attempted A Gaming Gauntlet...",
+      "channel": "Joe Bart Games",
+      "subs": 2870000,
+      "views": 244289,
+      "likes": 4953,
+      "published": "2026-12-01T14:51:11Z",
+      "seconds": 10529,
+      "ratio": 0.09,
+      "rank": 17
+     }
+    ],
+    "shorts": [
+     {
+      "id": "-2--8j4JRcI",
+      "title": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
+      "channel": "Star Wars",
+      "subs": 4320000,
+      "views": 17948972,
+      "likes": 277685,
+      "published": "2026-11-30T17:00:00Z",
+      "seconds": 95,
+      "ratio": 4.15,
+      "rank": 2
+     },
+     {
+      "id": "fdXxs_ZDxps",
+      "title": "Suzuki",
+      "channel": "Release - Topic",
+      "subs": 128,
+      "views": 1716168,
+      "likes": 13766,
+      "published": "2026-11-30T14:03:23Z",
+      "seconds": 114,
+      "ratio": 13407.56,
+      "rank": 3
+     },
+     {
+      "id": "BaRFGlaVsR8",
+      "title": "Voltron - Exclusive Trailer (2027) Henry Cavill, Alba Baptista, Sterling K. Brown",
+      "channel": "IGN",
+      "subs": 20100000,
+      "views": 2784877,
+      "likes": 45953,
+      "published": "2026-12-01T14:00:17Z",
+      "seconds": 124,
+      "ratio": 0.14,
+      "rank": 4
+     },
+     {
+      "id": "o0PrjF7u8ow",
+      "title": "Kirby and the World Beyond – Pre-Order Trailer – Nintendo Switch 2",
+      "channel": "Nintendo of America",
+      "subs": 10300000,
+      "views": 1665299,
+      "likes": 61416,
+      "published": "2026-12-01T14:00:09Z",
+      "seconds": 163,
+      "ratio": 0.16,
+      "rank": 7
+     },
+     {
+      "id": "7Fc9szTNqBM",
+      "title": "BigXthaPlug - ONE (Official Lyric Video)",
+      "channel": "BigXthaPlug",
+      "subs": 1910000,
+      "views": 144628,
+      "likes": 5263,
+      "published": "2026-11-27T19:00:32Z",
+      "seconds": 160,
+      "ratio": 0.08,
+      "rank": 9
+     },
+     {
+      "id": "XR0zx5NUu-I",
+      "title": "The Take | Official Teaser | Netflix",
+      "channel": "Netflix",
+      "subs": 33900000,
+      "views": 4122454,
+      "likes": 59403,
+      "published": "2026-12-01T14:00:00Z",
+      "seconds": 126,
+      "ratio": 0.12,
+      "rank": 10
+     },
+     {
+      "id": "JfuFJlzafHw",
+      "title": "VOLTRON Official Trailer (2027) Henry Cavill",
+      "channel": "KinoCheck.com",
+      "subs": 5010000,
+      "views": 123862,
+      "likes": 2072,
+      "published": "2026-12-01T15:00:25Z",
+      "seconds": 143,
+      "ratio": 0.02,
+      "rank": 13
+     },
+     {
+      "id": "1KooqnG5C00",
+      "title": "The Studio — Season 2 Official Teaser | Apple TV",
+      "channel": "Apple TV",
+      "subs": 2520000,
+      "views": 499027,
+      "likes": 7105,
+      "published": "2026-12-01T13:59:46Z",
+      "seconds": 68,
+      "ratio": 0.2,
+      "rank": 19
+     },
+     {
+      "id": "aQgX0oEQiXw",
+      "title": "RodSlime - ONLY1SLIME (Official Music Video)",
+      "channel": "RodSlime",
+      "subs": 17200,
+      "views": 20009,
+      "likes": 1750,
+      "published": "2026-12-01T19:00:14Z",
+      "seconds": 167,
+      "ratio": 1.16,
+      "rank": 21
+     },
+     {
+      "id": "jL21MxTAs6o",
+      "title": "Glokk40Spaz - Paralysis",
+      "channel": "GL4 Spaz",
+      "subs": 226000,
+      "views": 57779,
+      "likes": 5712,
+      "published": "2026-12-01T19:17:02Z",
+      "seconds": 134,
+      "ratio": 0.26,
+      "rank": 26
+     }
+    ]
+   }
+  }
+ }
+}
