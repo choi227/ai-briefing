@@ -1,116 +1,116 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-02 09:21 KST",
+ "fetched": "2026-12-03 09:21 KST",
  "repos": [
   {
    "name": "elementalsouls/Claude-BugHunter",
-   "today": 1587,
-   "total": 31724,
+   "today": 1595,
+   "total": 33144,
    "lang": "Python",
    "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
   },
   {
    "name": "obra/superpowers",
-   "today": 1022,
-   "total": 330565,
+   "today": 973,
+   "total": 331426,
    "lang": "Shell",
    "desc": "An agentic skills framework & software development methodology that works."
   },
   {
    "name": "HKUDS/CLI-Anything",
-   "today": 618,
-   "total": 69417,
+   "today": 577,
+   "total": 69956,
    "lang": "Python",
    "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
   },
   {
    "name": "jingyaogong/minimind",
-   "today": 699,
-   "total": 74279,
+   "today": 557,
+   "total": 74794,
    "lang": "Python",
    "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
   },
   {
    "name": "cursor/plugins",
-   "today": 228,
-   "total": 20846,
+   "today": 232,
+   "total": 21085,
    "lang": "TypeScript",
    "desc": "Cursor plugin specification and official plugins"
   },
   {
    "name": "firecrawl/firecrawl",
-   "today": 814,
-   "total": 214524,
+   "today": 839,
+   "total": 215401,
    "lang": "TypeScript",
    "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
   },
   {
    "name": "nginx/nginx",
-   "today": 145,
-   "total": 34144,
+   "today": 132,
+   "total": 34249,
    "lang": "C",
    "desc": "The official NGINX Open Source repository."
   },
   {
    "name": "openvinotoolkit/openvino",
-   "today": 164,
-   "total": 13469,
+   "today": 157,
+   "total": 13608,
    "lang": "C++",
    "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference"
   },
   {
    "name": "cathrynlavery/diagram-design",
-   "today": 897,
-   "total": 77155,
+   "today": 809,
+   "total": 77883,
    "lang": "HTML",
    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
   },
   {
    "name": "mvanhorn/last30days-skill",
-   "today": 757,
-   "total": 78928,
+   "today": 693,
+   "total": 79574,
    "lang": "Python",
-   "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
   },
   {
    "name": "google-labs-code/stitch-skills",
-   "today": 465,
-   "total": 15270,
+   "today": 400,
+   "total": 15698,
    "lang": "TypeScript",
    "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
   },
   {
    "name": "mjmirza/app-store-compliance",
-   "today": 571,
-   "total": 10188,
+   "today": 396,
+   "total": 10596,
    "lang": "Shell",
    "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents."
   },
   {
    "name": "Tracer-Cloud/opensre",
-   "today": 314,
-   "total": 17323,
+   "today": 302,
+   "total": 17597,
    "lang": "Python",
    "desc": "The open-source agent for CI/CD reliability."
   },
   {
    "name": "toeverything/AFFiNE",
-   "today": 485,
-   "total": 81295,
+   "today": 463,
+   "total": 81749,
    "lang": "TypeScript",
    "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use."
   },
   {
    "name": "XiaoYouChR/Ghost-Downloader-3",
-   "today": 821,
-   "total": 22702,
+   "today": 771,
+   "total": 23507,
    "lang": "Python",
    "desc": "The only downloader you need. 下载器的集大成者。"
   },
   {
    "name": "zhouxiaoka/autoclip",
-   "today": 799,
-   "total": 20187,
+   "today": 790,
+   "total": 20966,
    "lang": "Python",
    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
   }
