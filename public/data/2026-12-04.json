@@ -1,0 +1,873 @@
+{
+ "date": "2026-12-04",
+ "issue": 16,
+ "weekday": "금",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 정책",
+  "title": "애플·구글·MS·OpenAI·Anthropic 등 8개사 \"양자내성 암호로 서둘러 옮기자\"",
+  "body": "아마존·Anthropic·애플·클라우드플레어·구글·마이크로소프트·OpenAI·오라클이 미국 정부의 양자내성암호(PQC) 전환 지침을 지지하는 공동 성명을 냈어요. 같은 날 NSA·CISA 등은 미국 AI 기업들이 지금 쓰는 일부 암호의 보안에 영향을 주는 발견을 공유했다며, 심각한 위협이지만 당장 광범위한 위험은 아니라고 했어요. Anthropic은 그 주에 격자 기반 암호에 대한 연구 논문 4편을 냈어요.",
+  "figures": [
+   {
+    "value": "8개사",
+    "label": "공동 성명 참여 기업"
+   },
+   {
+    "value": "4편",
+    "label": "Anthropic 격자 암호 논문"
+   },
+   {
+    "value": "2035년",
+    "label": "미 연방기관 전환 시한"
+   }
+  ],
+  "source": {
+   "name": "TNW",
+   "url": "https://thenextweb.com/news/tech-giants-post-quantum-encryption-ai"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/3 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": 0.3
+   },
+   {
+    "name": "S&P 500",
+    "change": 0.06
+   }
+  ],
+  "note": "AI가 암호를 약화시킬 수 있다는 NSA 경고에 보안주는 오르고 비트코인은 10% 가까이 떨어졌어요. 젠슨 황의 상원 증언 중 엔비디아는 약세였어요.",
+  "source": {
+   "name": "The Library (AP 등 인용)",
+   "url": "https://thelibraryestate.com/united-states-markets-closing-report-cybersecurity-stocks-surge-as-dow-streak-ends-dec-3-2026/"
+  }
+ },
+ "oneline": {
+  "text": "빅테크 8곳이 '암호를 바꾸자'고 한목소리를 낸 날, 엔비디아는 멜라녹스 인수 때 중국과 맺은 조건으로 의회의 추궁을 받았어요.",
+  "tags": [
+   "#양자내성암호",
+   "#엔비디아청문회",
+   "#Crashtral",
+   "#AI와언론"
+  ]
+ },
+ "news": [
+  {
+   "cat": "chip",
+   "featured": true,
+   "title": "미 하원 \"엔비디아, 멜라녹스 승인 받으려 중국과 기술 반출 조건 합의\"",
+   "summary": "하원 중국특위 위원장 존 물레나는 엔비디아 법무책임자가 비공개 면담에서 2020년 멜라녹스(약 70억 달러) 인수 승인 조건으로 핵심 기술을 미국 밖에 두기로 했다고 밝혔다고 주장했어요. 어떤 기술인지, 지금도 유효한지는 말하지 않았어요. 엔비디아는 로이터에 논평하지 않았어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker"
+  },
+  {
+   "cat": "model",
+   "featured": true,
+   "title": "미스트랄, 자동차 충돌을 몇 초 만에 계산하는 물리 AI 'Crashtral'",
+   "summary": "미스트랄의 첫 물리 파운데이션 모델로, 차량 메시와 용접점 등을 토큰으로 바꿔 정면충돌 변형을 계산해요. 8개 차종의 전체 차량 시뮬레이션 4만 건 이상으로 학습했고, 보통 몇 시간 걸리는 계산을 몇 초에 한다고 해요(회사 주장). 스텔란티스가 시험 중이고 2027년 1월부터 가중치를 공개할 계획이에요.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/"
+  },
+  {
+   "cat": "policy",
+   "title": "독일 BSI \"AI 발전 고려해 양자내성 암호 전환 서둘러라\"",
+   "summary": "독일 연방정보보안청(BSI)이 12/3 기업·기관에 양자내성 암호로 빨리 옮기라고 권고했어요. 지금 당장 광범위한 위험은 없지만 가까운 미래의 위험을 배제할 수 없다고 했어요. 국가 로드맵은 고위험 시스템을 2030년 말까지, 대부분 시스템을 2035년까지 전환하도록 잡고 있어요.",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/germanys-bsi-urges-faster-post-quantum-migration-as-ai-advances/"
+  },
+  {
+   "cat": "market",
+   "title": "비즈니스 인사이더, 직원 약 25% 감원… \"AI 답변에 트래픽 줄어\"",
+   "summary": "CEO 메모에 따르면 검색·소셜 유입이 줄고 AI가 질문에 직접 답하면서 인력을 약 4분의 1 줄여요(로이터 보도). 뉴스룸은 전문 분야 '뎁스'와 속보 중심 '리치'로 나뉘고, 1분기엔 프리미엄 구독을 내놓아요. 2025년 5월에도 21%를 감원했어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/business-insider-cuts-25-percent-staff-ai"
+  },
+  {
+   "cat": "startup",
+   "title": "파산한 Character.AI, 약 3,200만 달러에 매각 합의",
+   "summary": "10월 파산 신청한 Character.AI가 Smirks and Pangs Acquisition에 3,200만 달러 남짓에 팔리기로 했어요. 디즈니 계열사는 일부 IP 라이선스를 2천만 달러에 따냈다고 회사가 밝혔어요. 18세 미만 사용자 계정·데이터는 넘어가지 않는다고 하고, 법원 승인이 남았어요.",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/"
+  },
+  {
+   "cat": "market",
+   "title": "테크마힌드라, 직원 5만 명에 Gemini Enterprise 배치",
+   "summary": "인도 IT 기업 테크마힌드라가 구글 클라우드와 협력을 넓혀 엔지니어링·관리·운영 부문 직원 5만 명에 Gemini Enterprise를 깔아요. 헬프데스크, 직원 셀프서비스, 주문-수금 자동화부터 시작해요(회사 발표 기준). 고객사나 금액, 일정은 공개하지 않았어요.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees"
+  },
+  {
+   "cat": "model",
+   "title": "0G Labs, 메모리 1억 2천만 토큰 쓰는 35B 모델 공개",
+   "summary": "0G Labs가 최대 1억 2천만 토큰의 기억을 꺼내 쓰는 350억 파라미터 모델 0GM-2.0을 내놨어요. 장기 기억 벤치마크 10개 중 7개에서 최신 대형 모델들을 앞섰다고 했는데, 모두 회사 자체 테스트예요.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/03/exclusive-0g-labs-unveils-0gm-2-0-ai-model-with-120-times-the-memory-of-leading-ai-models/"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 16개 · 12/04 09:20 수집",
+  "repos": [
+   {
+    "name": "elementalsouls/Claude-BugHunter",
+    "today": 1422,
+    "total": 34438,
+    "lang": "Python",
+    "skill": true,
+    "desc": "버그 헌팅·레드팀용 Claude Code 스킬 묶음(스킬 85개)"
+   },
+   {
+    "name": "firecrawl/firecrawl",
+    "today": 966,
+    "total": 216242,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "검색·스크래핑·550여 데이터 소스를 API 하나로"
+   },
+   {
+    "name": "obra/superpowers",
+    "today": 904,
+    "total": 332251,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "에이전트 스킬 프레임워크와 개발 방법론"
+   },
+   {
+    "name": "XiaoYouChR/Ghost-Downloader-3",
+    "today": 833,
+    "total": 24256,
+    "lang": "Python",
+    "skill": false,
+    "desc": "여러 방식을 한데 모은 다운로더"
+   },
+   {
+    "name": "cathrynlavery/diagram-design",
+    "today": 759,
+    "total": 78568,
+    "lang": "HTML",
+    "skill": true,
+    "desc": "코딩 에이전트용 다이어그램 디자인 스킬(52종)"
+   },
+   {
+    "name": "zhouxiaoka/autoclip",
+    "today": 694,
+    "total": 21561,
+    "lang": "Python",
+    "skill": false,
+    "desc": "긴 영상을 쇼츠로 자르는 로컬 AI 편집 도구(MCP 서버 포함)"
+   },
+   {
+    "name": "mvanhorn/last30days-skill",
+    "today": 689,
+    "total": 80216,
+    "lang": "Python",
+    "skill": true,
+    "desc": "여러 플랫폼을 조사해 요약하는 에이전트 스킬"
+   },
+   {
+    "name": "HKUDS/CLI-Anything",
+    "today": 585,
+    "total": 70537,
+    "lang": "Python",
+    "skill": false,
+    "desc": "모든 소프트웨어를 CLI로 감싸 에이전트가 쓰게 하는 도구"
+   },
+   {
+    "name": "jingyaogong/minimind",
+    "today": 513,
+    "total": 75275,
+    "lang": "Python",
+    "skill": false,
+    "desc": "2시간 만에 64M 파라미터 LLM을 처음부터 학습"
+   },
+   {
+    "name": "google-labs-code/stitch-skills",
+    "today": 490,
+    "total": 16114,
+    "lang": "TypeScript",
+    "skill": true,
+    "desc": "구글 Stitch 디자인 도구용 에이전트 스킬"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 16개",
+   "items": [
+    {
+     "name": "에이전트 스킬",
+     "count": 6
+    },
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 5
+    },
+    {
+     "name": "기타",
+     "count": 5
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 7
+   },
+   {
+    "name": "TypeScript",
+    "count": 4
+   },
+   {
+    "name": "Shell",
+    "count": 2
+   },
+   {
+    "name": "C",
+    "count": 1
+   },
+   {
+    "name": "C++",
+    "count": 1
+   },
+   {
+    "name": "HTML",
+    "count": 1
+   }
+  ],
+  "insight": "열하루째 같은 16개예요. 1위 Claude-BugHunter는 하루 별 1,422개로 줄었고, 에이전트용 웹 수집 도구 <strong>firecrawl</strong>이 966개로 2위에 올랐어요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 12/04 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Prelude 9B open European model",
+    "title_ko": "Prelude 9B: 유럽산 오픈 모델",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "discuss": "https://news.ycombinator.com/item?id=50749376",
+    "points": 772,
+    "comments": 187
+   },
+   {
+    "source": "hn",
+    "title": "How Far Behind Are Open-Weight Models?",
+    "title_ko": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "discuss": "https://news.ycombinator.com/item?id=50748168",
+    "points": 476,
+    "comments": 405
+   },
+   {
+    "source": "hn",
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "title_ko": "MiniMax-M4: 오픈 웨이트 멀티모달 MoE 모델",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "discuss": "https://news.ycombinator.com/item?id=50747624",
+    "points": 384,
+    "comments": 140
+   },
+   {
+    "source": "hn",
+    "title": "Redmond WA Police secretly implemented AI mass surveillance",
+    "title_ko": "미국 레드먼드 경찰, AI 대량 감시를 몰래 도입",
+    "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+    "discuss": "https://news.ycombinator.com/item?id=50752383",
+    "points": 209,
+    "comments": 178
+   },
+   {
+    "source": "hn",
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "title_ko": "748B DeepSeek-v4.1-Flash를 RTX 4090 한 장에서 그대로 돌리기",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "discuss": "https://news.ycombinator.com/item?id=50751970",
+    "points": 142,
+    "comments": 31
+   },
+   {
+    "source": "gn",
+    "title": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
+    "title_ko": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
+    "url": "https://news.hada.io/topic?id=38169",
+    "discuss": "https://news.hada.io/topic?id=38169",
+    "points": 40,
+    "comments": 0
+   },
+   {
+    "source": "gn",
+    "title": "슬롭 코드 패턴 총정리",
+    "title_ko": "슬롭 코드 패턴 총정리",
+    "url": "https://news.hada.io/topic?id=38212",
+    "discuss": "https://news.hada.io/topic?id=38212",
+    "points": 29,
+    "comments": 5
+   },
+   {
+    "source": "gn",
+    "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+    "title_ko": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+    "url": "https://news.hada.io/topic?id=38258",
+    "discuss": "https://news.hada.io/topic?id=38258",
+    "points": 15,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+    "title_ko": "EmbodiVerse: 열린 세계 로봇의 범용 물리 지능 벤치마크",
+    "url": "https://huggingface.co/papers/2612.04362",
+    "discuss": "https://huggingface.co/papers/2612.04362",
+    "points": 181,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+    "title_ko": "DiffusionPOND: 적은 단계 확산 모델을 위한 온라인 강화학습",
+    "url": "https://huggingface.co/papers/2612.03900",
+    "discuss": "https://huggingface.co/papers/2612.03900",
+    "points": 62,
+    "comments": 2
+   },
+   {
+    "source": "hf",
+    "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+    "title_ko": "WeGen2: 픽셀 공간에서 바로 하는 통합 멀티모달 생성",
+    "url": "https://huggingface.co/papers/2612.01618",
+    "discuss": "https://huggingface.co/papers/2612.01618",
+    "points": 60,
+    "comments": 2
+   },
+   {
+    "source": "dev",
+    "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+    "title_ko": "Gemini Neon으로 영상 제작 파이프라인 전체를 만든 법",
+    "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+    "discuss": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+    "points": 24,
+    "comments": 1
+   },
+   {
+    "source": "dev",
+    "title": "Which companies fix vibe-coded apps?",
+    "title_ko": "바이브 코딩으로 만든 앱은 누가 고쳐 주나?",
+    "url": "https://dev.to/ninoid/which-companies-fix-vibe-coded-apps-a89",
+    "discuss": "https://dev.to/ninoid/which-companies-fix-vibe-coded-apps-a89",
+    "points": 20,
+    "comments": 0
+   },
+   {
+    "source": "dev",
+    "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+    "title_ko": "WebMCP 설명을 잘 쓰면 도구 선택이 나아질까? 통제 실험 만들기",
+    "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai",
+    "discuss": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai",
+    "points": 17,
+    "comments": 10
+   }
+  ]
+ },
+ "todo": [
+  "8개사 공동 성명과 독일 BSI 권고를 비교해 전환 시한이 어떻게 다른지 정리해 보기",
+  "HN 'How Far Behind Are Open-Weight Models?' 글의 결론 한 줄 적어 보기",
+  "dev.to 'Gemini Neon 영상 파이프라인' 글에서 내 영상 제작에 써볼 단계 하나 골라 보기"
+ ],
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/04 09:23 수집",
+  "collected": "12/04 09:23 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "12s3TIigzeI",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "channel": "CODE KUNST - Topic",
+      "subs": 10100,
+      "views": 2183521,
+      "likes": 278842,
+      "published": "2026-12-03T09:02:33Z",
+      "seconds": 198,
+      "ratio": 216.19,
+      "rank": 1
+     },
+     {
+      "id": "k6xDu0E5_aw",
+      "title": "토르가 진짜 미쳤습니다.. ≪어벤져스: 둠스데이≫ 메인 예고편 나노 분석 4탄 & 댓글 떡밥 총정리",
+      "channel": "무비띵크_Movie Think",
+      "subs": 617000,
+      "views": 1019141,
+      "likes": 9053,
+      "published": "2026-12-01T07:05:26Z",
+      "seconds": 887,
+      "ratio": 1.65,
+      "rank": 2
+     },
+     {
+      "id": "CmvZBV1To7w",
+      "title": "감스트 gta6 드디어 자유모드!! 호랑이, 공작 레전드 ㅋㅋ",
+      "channel": "감스트GAMST",
+      "subs": 3080000,
+      "views": 611029,
+      "likes": 3208,
+      "published": "2026-12-03T11:29:23Z",
+      "seconds": 1795,
+      "ratio": 0.2,
+      "rank": 3
+     },
+     {
+      "id": "djeymlHkHEo",
+      "title": "My Wish",
+      "channel": "D.O. - Topic",
+      "subs": 224000,
+      "views": 472334,
+      "likes": 11106,
+      "published": "2026-12-01T09:00:29Z",
+      "seconds": 203,
+      "ratio": 2.11,
+      "rank": 4
+     },
+     {
+      "id": "a_hnt8qi4Bw",
+      "title": "고철 제작소",
+      "channel": "괴물쥐 유튜브",
+      "subs": 1210000,
+      "views": 316391,
+      "likes": 1399,
+      "published": "2026-12-03T13:00:10Z",
+      "seconds": 1038,
+      "ratio": 0.26,
+      "rank": 6
+     },
+     {
+      "id": "l0A0xyOQtro",
+      "title": "Our Season",
+      "channel": "Hebi - Topic",
+      "subs": 2970,
+      "views": 134226,
+      "likes": 2309,
+      "published": "2026-12-02T09:00:08Z",
+      "seconds": 202,
+      "ratio": 45.19,
+      "rank": 7
+     },
+     {
+      "id": "WOASL_0o3gM",
+      "title": "우리가 바라던 포켓몬 실시간 배틀 팬게임 【포켓몬 레조넌스】",
+      "channel": "근가놈",
+      "subs": 316000,
+      "views": 360514,
+      "likes": 2158,
+      "published": "2026-12-03T10:04:48Z",
+      "seconds": 6625,
+      "ratio": 1.14,
+      "rank": 9
+     },
+     {
+      "id": "rhpcH2IwNYg",
+      "title": "The Guest",
+      "channel": "AKMU - Topic",
+      "subs": 3570,
+      "views": 385862,
+      "likes": 4932,
+      "published": "2026-12-01T09:02:11Z",
+      "seconds": 216,
+      "ratio": 108.08,
+      "rank": 10
+     },
+     {
+      "id": "1GfgAJjVeVs",
+      "title": "끝날 때까지 끝난 게 아니다 \"증명의 시간\"｜멸망전 A조 최종전",
+      "channel": "저라뎃 JUSTLIKETHAT",
+      "subs": 732000,
+      "views": 349618,
+      "likes": 913,
+      "published": "2026-12-03T03:00:18Z",
+      "seconds": 5282,
+      "ratio": 0.48,
+      "rank": 12
+     },
+     {
+      "id": "Cre15TmJlo8",
+      "title": "제가 했던 게임중 역대급으로 무섭습니다;;",
+      "channel": "김재원의 즐거운 세상",
+      "subs": 2040000,
+      "views": 344846,
+      "likes": 4841,
+      "published": "2026-12-03T07:00:18Z",
+      "seconds": 961,
+      "ratio": 0.17,
+      "rank": 15
+     }
+    ],
+    "shorts": [
+     {
+      "id": "za6HL_YiM7Y",
+      "title": "[어벤져스: 둠스데이] 마침내 시작된 예매 전쟁",
+      "channel": "MarvelKorea",
+      "subs": 387000,
+      "views": 420116,
+      "likes": 3043,
+      "published": "2026-12-03T07:56:14Z",
+      "seconds": 40,
+      "ratio": 1.09,
+      "rank": 5
+     },
+     {
+      "id": "WsSSjE8uPKo",
+      "title": "마블 아이언맨 | 공식 공개 트레일러",
+      "channel": "ElectronicArtsKorea",
+      "subs": 19500,
+      "views": 162181,
+      "likes": 2260,
+      "published": "2026-12-03T16:06:29Z",
+      "seconds": 179,
+      "ratio": 8.32,
+      "rank": 8
+     },
+     {
+      "id": "csBdXFyENq4",
+      "title": "현혹 | 티저 예고편 | 디즈니+",
+      "channel": "Disney Plus Korea 디즈니 플러스 코리아",
+      "subs": 537000,
+      "views": 1069183,
+      "likes": 5742,
+      "published": "2026-12-02T00:00:03Z",
+      "seconds": 92,
+      "ratio": 1.99,
+      "rank": 11
+     },
+     {
+      "id": "HPJVkdS5Svs",
+      "title": "[MV] TNAGR (티네이저) _ Ballin'",
+      "channel": "1theK (원더케이)",
+      "subs": 25100000,
+      "views": 88286,
+      "likes": 808,
+      "published": "2026-12-02T09:00:17Z",
+      "seconds": 163,
+      "ratio": 0.0,
+      "rank": 13
+     },
+     {
+      "id": "NvcH-t4vtlc",
+      "title": "[영화 서울의 밤 예고] 2026년 12월 3일부터 전국 개봉ㅣThe Seoul Guardians",
+      "channel": "MBC PD수첩",
+      "subs": 1200000,
+      "views": 23815,
+      "likes": 760,
+      "published": "2026-12-03T08:02:31Z",
+      "seconds": 30,
+      "ratio": 0.02,
+      "rank": 14
+     },
+     {
+      "id": "KIvToUOc2Tc",
+      "title": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
+      "channel": "Sơn Tùng M-TP Official",
+      "subs": 11900000,
+      "views": 2756962,
+      "likes": 213166,
+      "published": "2026-12-03T13:00:06Z",
+      "seconds": 173,
+      "ratio": 0.23,
+      "rank": 16
+     },
+     {
+      "id": "rIkWII9A1AU",
+      "title": "[스타워즈: 스타파이터] 티저 예고편",
+      "channel": "Star Wars Korea",
+      "subs": 14900,
+      "views": 649689,
+      "likes": 3336,
+      "published": "2026-12-01T01:25:27Z",
+      "seconds": 95,
+      "ratio": 43.6,
+      "rank": 17
+     },
+     {
+      "id": "NKiFXJAXUQA",
+      "title": "Renegade",
+      "channel": "THE SQUAD - Topic",
+      "subs": 76,
+      "views": 56269,
+      "likes": 308,
+      "published": "2026-12-02T09:01:52Z",
+      "seconds": 161,
+      "ratio": 740.38,
+      "rank": 24
+     },
+     {
+      "id": "PuJRiSCuOnI",
+      "title": "In My Head",
+      "channel": "TAEYEON - Topic",
+      "subs": 228000,
+      "views": 654938,
+      "likes": 6186,
+      "published": "2026-11-30T09:03:40Z",
+      "seconds": 127,
+      "ratio": 2.87,
+      "rank": 26
+     },
+     {
+      "id": "N0b2xxjSAw0",
+      "title": "As a miracle (Vocal HAEUN)",
+      "channel": "Sweden Laundry - Topic",
+      "subs": 2340,
+      "views": 38135,
+      "likes": 145,
+      "published": "2026-12-02T09:02:18Z",
+      "seconds": 164,
+      "ratio": 16.3,
+      "rank": 28
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "3Q5yJAaqvUQ",
+      "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 ✨ Best Holiday Songs",
+      "channel": "Snowlume Christmas Music",
+      "subs": 7160,
+      "views": 280547,
+      "likes": 811,
+      "published": "2026-12-03T07:57:44Z",
+      "seconds": 7388,
+      "ratio": 39.18,
+      "rank": 1
+     },
+     {
+      "id": "qb2ngsLuFd8",
+      "title": "Marvel’s Iron Man | Official Reveal Trailer",
+      "channel": "Marvel Entertainment",
+      "subs": 24400000,
+      "views": 7877037,
+      "likes": 347117,
+      "published": "2026-12-03T16:00:13Z",
+      "seconds": 184,
+      "ratio": 0.32,
+      "rank": 2
+     },
+     {
+      "id": "tTdyWAuHonw",
+      "title": "Suzy Says",
+      "channel": "CoryxKenshin",
+      "subs": 24900000,
+      "views": 4211597,
+      "likes": 309085,
+      "published": "2026-12-02T20:47:11Z",
+      "seconds": 1185,
+      "ratio": 0.17,
+      "rank": 3
+     },
+     {
+      "id": "12s3TIigzeI",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "channel": "CODE KUNST - Topic",
+      "subs": 10100,
+      "views": 2183521,
+      "likes": 278842,
+      "published": "2026-12-03T09:02:33Z",
+      "seconds": 198,
+      "ratio": 216.19,
+      "rank": 4
+     },
+     {
+      "id": "iACl3oAl0_w",
+      "title": "Merry Nightmares…",
+      "channel": "CaseOh",
+      "subs": 11700000,
+      "views": 925005,
+      "likes": 17226,
+      "published": "2026-12-02T23:00:15Z",
+      "seconds": 5682,
+      "ratio": 0.08,
+      "rank": 6
+     },
+     {
+      "id": "kxVG4-kF5lk",
+      "title": "It's Finally Over...",
+      "channel": "Papa Meat",
+      "subs": 3670000,
+      "views": 1449303,
+      "likes": 38025,
+      "published": "2026-12-02T21:00:24Z",
+      "seconds": 1568,
+      "ratio": 0.39,
+      "rank": 9
+     },
+     {
+      "id": "4lbiJey7BDU",
+      "title": "Anuel AA ft De la Rose - SEXO NAMA ( Video Oficial ) | R.H.L.M 2 👹🌹",
+      "channel": "Anuel AA",
+      "subs": 30300000,
+      "views": 1700752,
+      "likes": 155456,
+      "published": "2026-12-03T00:38:32Z",
+      "seconds": 300,
+      "ratio": 0.06,
+      "rank": 10
+     },
+     {
+      "id": "HQPsvi4cnXY",
+      "title": "'Spectre 35' Update Trailer / War Thunder",
+      "channel": "War Thunder. Official channel.",
+      "subs": 1960000,
+      "views": 26445,
+      "likes": 17976,
+      "published": "2026-12-03T21:26:19Z",
+      "seconds": 181,
+      "ratio": 0.01,
+      "rank": 11
+     },
+     {
+      "id": "MRcW6rIjB4I",
+      "title": "Okay... We Might Actually Clean The Moon",
+      "channel": "SMii7Yminus",
+      "subs": 1330000,
+      "views": 456430,
+      "likes": 8848,
+      "published": "2026-12-03T01:00:38Z",
+      "seconds": 13899,
+      "ratio": 0.34,
+      "rank": 12
+     },
+     {
+      "id": "L4zDcvwV7Fk",
+      "title": "We will never get this back..",
+      "channel": "Asmongold TV  ",
+      "subs": 4770000,
+      "views": 715975,
+      "likes": 27683,
+      "published": "2026-12-03T13:00:00Z",
+      "seconds": 5566,
+      "ratio": 0.15,
+      "rank": 15
+     }
+    ],
+    "shorts": [
+     {
+      "id": "hFZrXAc_dJA",
+      "title": "Shot in the Dark | Hudson Hero Trailer | Overwatch",
+      "channel": "PlayOverwatch",
+      "subs": 3040000,
+      "views": 642039,
+      "likes": 43382,
+      "published": "2026-12-03T17:00:10Z",
+      "seconds": 159,
+      "ratio": 0.21,
+      "rank": 5
+     },
+     {
+      "id": "hdpP_cEts5c",
+      "title": "LNMLDM - Hades66 (Official Video)",
+      "channel": "Hades 66",
+      "subs": 1620000,
+      "views": 40677,
+      "likes": 85206,
+      "published": "2026-12-03T22:00:06Z",
+      "seconds": 164,
+      "ratio": 0.03,
+      "rank": 7
+     },
+     {
+      "id": "sUSTvtIm3Tk",
+      "title": "Marvel's Iron Man - Official Reveal Teaser Trailer",
+      "channel": "IGN",
+      "subs": 20100000,
+      "views": 2278078,
+      "likes": 32671,
+      "published": "2026-12-02T17:18:53Z",
+      "seconds": 11,
+      "ratio": 0.11,
+      "rank": 8
+     },
+     {
+      "id": "qsupgsXpQg4",
+      "title": "Meme Tonight",
+      "channel": "Sean Rii - Topic",
+      "subs": 2410,
+      "views": 18877,
+      "likes": 3086,
+      "published": "2026-12-03T10:03:33Z",
+      "seconds": 144,
+      "ratio": 7.83,
+      "rank": 13
+     },
+     {
+      "id": "Dh8wBxUv3Is",
+      "title": "THE ONE PIECE | Official Trailer | Netflix",
+      "channel": "Netflix",
+      "subs": 33900000,
+      "views": 3370136,
+      "likes": 86027,
+      "published": "2026-12-02T15:00:03Z",
+      "seconds": 103,
+      "ratio": 0.1,
+      "rank": 14
+     },
+     {
+      "id": "RqehECHYuRc",
+      "title": "The Chosen Crucifixion Official Trailer",
+      "channel": "The Chosen",
+      "subs": 4020000,
+      "views": 1000684,
+      "likes": 35206,
+      "published": "2026-12-02T16:00:10Z",
+      "seconds": 139,
+      "ratio": 0.25,
+      "rank": 20
+     },
+     {
+      "id": "G2F1cA0cGVk",
+      "title": "Fox BD, YTB Fatt - Toddler Pimpin [Official Music Video]",
+      "channel": "BD628",
+      "subs": 69900,
+      "views": 14439,
+      "likes": 3567,
+      "published": "2026-12-03T21:00:25Z",
+      "seconds": 149,
+      "ratio": 0.21,
+      "rank": 22
+     },
+     {
+      "id": "BHutV8ZDgkU",
+      "title": "AVENGERS: DOOMSDAY \"Deadpool & Wolverine\" Trailer (NEW 2026)",
+      "channel": "ONE Media +",
+      "subs": 1370000,
+      "views": 1290104,
+      "likes": 14394,
+      "published": "2026-12-02T14:41:03Z",
+      "seconds": 97,
+      "ratio": 0.94,
+      "rank": 35
+     },
+     {
+      "id": "-2--8j4JRcI",
+      "title": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
+      "channel": "Star Wars",
+      "subs": 4330000,
+      "views": 20316902,
+      "likes": 306750,
+      "published": "2026-11-30T17:00:00Z",
+      "seconds": 95,
+      "ratio": 4.69,
+      "rank": 38
+     },
+     {
+      "id": "KIvToUOc2Tc",
+      "title": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
+      "channel": "Sơn Tùng M-TP Official",
+      "subs": 11900000,
+      "views": 2756962,
+      "likes": 213166,
+      "published": "2026-12-03T13:00:06Z",
+      "seconds": 173,
+      "ratio": 0.23,
+      "rank": 40
+     }
+    ]
+   }
+  }
+ }
+}
