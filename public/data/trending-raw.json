@@ -1,76 +1,104 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-05 09:20 KST",
+ "fetched": "2026-12-06 09:20 KST",
  "repos": [
   {
+   "name": "Infisical/infisical",
+   "today": 499,
+   "total": 31965,
+   "lang": "TypeScript",
+   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+  },
+  {
+   "name": "jundot/omlx",
+   "today": 81,
+   "total": 24478,
+   "lang": "Python",
+   "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+  },
+  {
+   "name": "unslothai/unsloth",
+   "today": 181,
+   "total": 81205,
+   "lang": "Python",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+  },
+  {
    "name": "mattpocock/skills",
-   "today": 694,
-   "total": 339521,
+   "today": 1125,
+   "total": 340472,
    "lang": "Shell",
    "desc": "Skills for Real Engineers. Straight from my .agents directory."
   },
   {
    "name": "bitcoin/bitcoin",
-   "today": 49,
-   "total": 91022,
+   "today": 307,
+   "total": 91304,
    "lang": "C++",
    "desc": "Bitcoin Core integration/staging tree"
   },
   {
-   "name": "thesysdev/openui",
-   "today": 231,
-   "total": 17177,
-   "lang": "TypeScript",
-   "desc": "The Open Standard for Generative UI"
+   "name": "Niko1221/Strata",
+   "today": 804,
+   "total": 51986,
+   "lang": "C++",
+   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
   },
   {
-   "name": "andrewyng/openworker",
-   "today": 297,
-   "total": 20405,
-   "lang": "Python",
-   "desc": ""
-  },
-  {
-   "name": "Universidade-Livre/ciencia-da-computacao",
-   "today": 59,
-   "total": 21307,
-   "lang": null,
-   "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!"
-  },
-  {
-   "name": "ravindu644/Droidspaces-OSS",
-   "today": 135,
-   "total": 3070,
-   "lang": "Kotlin",
-   "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
-  },
-  {
-   "name": "Infisical/infisical",
-   "today": 66,
-   "total": 31343,
-   "lang": "TypeScript",
-   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+   "name": "ggml-org/llama.cpp",
+   "today": 173,
+   "total": 137632,
+   "lang": "C++",
+   "desc": "LLM inference in C/C++"
   },
   {
    "name": "cursor/plugins",
-   "today": 279,
-   "total": 21648,
+   "today": 274,
+   "total": 21892,
    "lang": "TypeScript",
    "desc": "Cursor plugin specification and official plugins"
   },
   {
+   "name": "thesysdev/openui",
+   "today": 964,
+   "total": 18201,
+   "lang": "TypeScript",
+   "desc": "The Open Standard for Generative UI"
+  },
+  {
+   "name": "Alishahryar1/free-claude-code",
+   "today": 397,
+   "total": 77262,
+   "lang": "Python",
+   "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+  },
+  {
+   "name": "figma/mcp-server-guide",
+   "today": 14,
+   "total": 2391,
+   "lang": "Python",
+   "desc": "A guide on how to use the Figma MCP server"
+  },
+  {
    "name": "ChromeDevTools/chrome-devtools-mcp",
-   "today": 158,
-   "total": 60597,
+   "today": 345,
+   "total": 60976,
    "lang": "TypeScript",
    "desc": "Chrome DevTools for coding agents"
   },
   {
-   "name": "TauricResearch/TradingAgents",
-   "today": 215,
-   "total": 125094,
+   "name": "VoltAgent/awesome-design-md",
+   "today": 1600,
+   "total": 134788,
+   "lang": null,
+   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+  },
+  {
+   "name": "ArnasDon/wacrm",
+   "today": 167,
+   "total": 3265,
    "lang": "TypeScript",
-   "desc": "TradingAgents: Towards Agentic Finance Research"
+   "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
   }
  ]
 }
