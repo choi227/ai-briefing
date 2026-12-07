@@ -1,104 +1,90 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-06 09:20 KST",
+ "fetched": "2026-12-07 09:21 KST",
  "repos": [
   {
-   "name": "Infisical/infisical",
-   "today": 499,
-   "total": 31965,
-   "lang": "TypeScript",
-   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
-  },
-  {
-   "name": "jundot/omlx",
-   "today": 81,
-   "total": 24478,
-   "lang": "Python",
-   "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
-  },
-  {
-   "name": "unslothai/unsloth",
-   "today": 181,
-   "total": 81205,
-   "lang": "Python",
-   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
-  },
-  {
-   "name": "mattpocock/skills",
-   "today": 1125,
-   "total": 340472,
-   "lang": "Shell",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory."
-  },
-  {
-   "name": "bitcoin/bitcoin",
-   "today": 307,
-   "total": 91304,
-   "lang": "C++",
-   "desc": "Bitcoin Core integration/staging tree"
-  },
-  {
    "name": "Niko1221/Strata",
-   "today": 804,
-   "total": 51986,
+   "today": 1170,
+   "total": 53802,
    "lang": "C++",
    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
   },
   {
-   "name": "ggml-org/llama.cpp",
-   "today": 173,
-   "total": 137632,
+   "name": "bitcoin/bitcoin",
+   "today": 276,
+   "total": 91685,
    "lang": "C++",
-   "desc": "LLM inference in C/C++"
+   "desc": "Bitcoin Core integration/staging tree"
   },
   {
-   "name": "cursor/plugins",
-   "today": 274,
-   "total": 21892,
-   "lang": "TypeScript",
-   "desc": "Cursor plugin specification and official plugins"
-  },
-  {
-   "name": "thesysdev/openui",
-   "today": 964,
-   "total": 18201,
-   "lang": "TypeScript",
-   "desc": "The Open Standard for Generative UI"
-  },
-  {
-   "name": "Alishahryar1/free-claude-code",
-   "today": 397,
-   "total": 77262,
+   "name": "andrewyng/openworker",
+   "today": 427,
+   "total": 21351,
    "lang": "Python",
-   "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+   "desc": ""
   },
   {
-   "name": "figma/mcp-server-guide",
-   "today": 14,
-   "total": 2391,
+   "name": "jundot/omlx",
+   "today": 306,
+   "total": 24753,
    "lang": "Python",
-   "desc": "A guide on how to use the Figma MCP server"
+   "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+  },
+  {
+   "name": "jesdga95/basalt",
+   "today": 304,
+   "total": 3397,
+   "lang": "C++",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell"
+  },
+  {
+   "name": "Infisical/infisical",
+   "today": 702,
+   "total": 32575,
+   "lang": "TypeScript",
+   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
   },
   {
    "name": "ChromeDevTools/chrome-devtools-mcp",
-   "today": 345,
-   "total": 60976,
+   "today": 405,
+   "total": 61335,
    "lang": "TypeScript",
    "desc": "Chrome DevTools for coding agents"
   },
   {
-   "name": "VoltAgent/awesome-design-md",
-   "today": 1600,
-   "total": 134788,
-   "lang": null,
-   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+   "name": "RinDig/icm-architect",
+   "today": 2723,
+   "total": 7279,
+   "lang": "Python",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+  },
+  {
+   "name": "unslothai/unsloth",
+   "today": 476,
+   "total": 81655,
+   "lang": "Python",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+  },
+  {
+   "name": "thesysdev/openui",
+   "today": 1056,
+   "total": 19273,
+   "lang": "TypeScript",
+   "desc": "The Open Standard for Generative UI"
   },
   {
    "name": "ArnasDon/wacrm",
-   "today": 167,
-   "total": 3265,
+   "today": 357,
+   "total": 3572,
    "lang": "TypeScript",
    "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+  },
+  {
+   "name": "BitterSecurity/Decepticon",
+   "today": 73,
+   "total": 7801,
+   "lang": "Python",
+   "desc": "Autonomous Hacking Agent for Red Team"
   }
  ]
 }
