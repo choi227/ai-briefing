@@ -1,153 +1,90 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-09 09:20 KST",
+ "fetched": "2026-12-10 09:20 KST",
  "repos": [
   {
-   "name": "ChromeDevTools/chrome-devtools-mcp",
-   "today": 398,
-   "total": 62226,
-   "lang": "TypeScript",
-   "desc": "Chrome DevTools for coding agents"
-  },
-  {
-   "name": "helm/helm",
-   "today": 23,
-   "total": 30722,
-   "lang": "Go",
-   "desc": "The Kubernetes Package Manager"
-  },
-  {
-   "name": "RinDig/icm-architect",
-   "today": 1709,
-   "total": 10021,
-   "lang": "Python",
-   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
-  },
-  {
-   "name": "ruvnet/ruflo",
-   "today": 129,
-   "total": 83394,
-   "lang": "TypeScript",
-   "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated"
-  },
-  {
-   "name": "prettier/prettier",
-   "today": 19,
-   "total": 52658,
-   "lang": "JavaScript",
-   "desc": "Prettier is an opinionated code formatter."
-  },
-  {
-   "name": "fluxcd/flux2",
-   "today": 13,
-   "total": 8691,
-   "lang": "Go",
-   "desc": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit."
-  },
-  {
-   "name": "rohitg00/ai-engineering-from-scratch",
-   "today": 219,
-   "total": 82373,
-   "lang": "Python",
-   "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others."
-  },
-  {
-   "name": "thesysdev/openui",
-   "today": 1187,
-   "total": 21529,
-   "lang": "TypeScript",
-   "desc": "The Open Standard for Generative UI"
-  },
-  {
-   "name": "elastic/elasticsearch",
-   "today": 18,
-   "total": 79086,
-   "lang": "Java",
-   "desc": "Free and Open Source, Distributed, RESTful Search Engine"
-  },
-  {
-   "name": "nodejs/node",
-   "today": 45,
-   "total": 123742,
-   "lang": "JavaScript",
-   "desc": "Node.js JavaScript runtime ✨🐢🚀✨"
-  },
-  {
    "name": "magnitudedev/magnitude",
-   "today": 1409,
-   "total": 13042,
+   "today": 1598,
+   "total": 14779,
    "lang": "Rust",
    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
   },
   {
    "name": "BitterSecurity/Decepticon",
-   "today": 714,
-   "total": 9199,
+   "today": 601,
+   "total": 9935,
    "lang": "Python",
    "desc": "Autonomous Hacking Agent for Red Team"
   },
   {
    "name": "unslothai/unsloth",
-   "today": 465,
-   "total": 82531,
+   "today": 344,
+   "total": 82860,
    "lang": "Python",
    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
   },
   {
+   "name": "hindsightai/hindsight",
+   "today": 1573,
+   "total": 68338,
+   "lang": "Python",
+   "desc": "Hindsight: Agent Memory That Learns"
+  },
+  {
+   "name": "ruvnet/ruflo",
+   "today": 465,
+   "total": 83799,
+   "lang": "TypeScript",
+   "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated"
+  },
+  {
+   "name": "mksglu/context-mode",
+   "today": 114,
+   "total": 35379,
+   "lang": "JavaScript",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+  },
+  {
+   "name": "PurpleDoubleD/locally-uncensored",
+   "today": 504,
+   "total": 6308,
+   "lang": "TypeScript",
+   "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
+  },
+  {
+   "name": "langbot-app/LangBot",
+   "today": 265,
+   "total": 20599,
+   "lang": "Python",
+   "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow"
+  },
+  {
+   "name": "ethanplusai/sellbird",
+   "today": 264,
+   "total": 9790,
+   "lang": "Python",
+   "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies."
+  },
+  {
    "name": "rancher/rancher",
-   "today": 14,
-   "total": 26208,
+   "today": 169,
+   "total": 26367,
    "lang": "Go",
    "desc": "Complete container management platform"
   },
   {
-   "name": "goharbor/harbor",
-   "today": 24,
-   "total": 30027,
-   "lang": "Go",
-   "desc": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing."
+   "name": "XiaomingX/ai-money-maker-handbook",
+   "today": 232,
+   "total": 9681,
+   "lang": "CSS",
+   "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
   },
   {
-   "name": "zeux/meshoptimizer",
-   "today": 27,
-   "total": 9308,
-   "lang": "C++",
-   "desc": "Mesh optimization library that makes meshes smaller and faster to render"
-  },
-  {
-   "name": "jesdga95/basalt",
-   "today": 618,
-   "total": 4585,
-   "lang": "C++",
-   "desc": "Local inference engine optimized for NVIDIA Blackwell"
-  },
-  {
-   "name": "prometheus/prometheus",
-   "today": 43,
-   "total": 68396,
-   "lang": "Go",
-   "desc": "The Prometheus monitoring system and time series database."
-  },
-  {
-   "name": "grafana/loki",
-   "today": 29,
-   "total": 29518,
-   "lang": "Go",
-   "desc": "Like Prometheus, but for logs."
-  },
-  {
-   "name": "jackwener/OpenCLI",
-   "today": 575,
-   "total": 32762,
-   "lang": "JavaScript",
-   "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives."
-  },
-  {
-   "name": "andrewyng/openworker",
-   "today": 247,
-   "total": 22169,
-   "lang": "Python",
-   "desc": ""
+   "name": "elastic/elasticsearch",
+   "today": 202,
+   "total": 79219,
+   "lang": "Java",
+   "desc": "Free and Open Source, Distributed, RESTful Search Engine"
   }
  ]
 }
