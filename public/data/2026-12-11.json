@@ -1,0 +1,946 @@
+{
+ "date": "2026-12-11",
+ "issue": 23,
+ "weekday": "금",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 시장",
+  "title": "뉴욕 증시 급락… 다우 1,587포인트(-3.13%), 나스닥 -3.03%",
+  "body": "12/10 다우는 1,586.58포인트(3.13%) 내린 49,148.59, S&P 500은 2.91% 내린 7,046.57, 나스닥은 3.03% 내린 23,334.34로 마감했어요. 11월 소비자물가(CPI)는 전월보다 0.1% 내렸지만 연간 3.7%로 높게 남았고, 금리 인상 직후라 분위기가 더 무거웠어요. 런던 기반 Nscale이 웨스트버지니아 데이터센터 사업을 자금 문제로 단계적 축소에 들어가면서 Anthropic의 약 450억 달러 약정이 흔들린다는 블룸버그 보도도 AI 투자 우려를 키웠어요.",
+  "figures": [
+   {
+    "value": "-3.13%",
+    "label": "다우 (49,148.59)"
+   },
+   {
+    "value": "-2.91%",
+    "label": "S&P 500 (7,046.57)"
+   },
+   {
+    "value": "3.7%",
+    "label": "11월 CPI 연간 상승률"
+   }
+  ],
+  "source": {
+   "name": "VistaP Global",
+   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/10 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": -3.03
+   },
+   {
+    "name": "S&P 500",
+    "change": -2.91
+   },
+   {
+    "name": "다우",
+    "change": -3.13
+   }
+  ],
+  "note": "코어위브·네비우스 등 AI 클라우드주와 캐터필러가 떨어졌어요. 엔비디아는 지연됐던 분기 보고서(10-Q)를 냈고, 젠슨 황의 이탈을 위험 요인으로 적고 SEC·법무부 조사를 공개한 뒤 크게 내렸어요. Anthropic은 1.92% 내린 116.20달러였어요.",
+  "source": {
+   "name": "VistaP Global",
+   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+  }
+ },
+ "oneline": {
+  "text": "끈적한 물가와 AI 데이터센터 자금 우려가 겹쳐 증시가 크게 무너진 날, AI 공격은 미국 실업수당 시스템까지 멈춰 세웠어요.",
+  "tags": [
+   "#증시급락",
+   "#AI데이터센터",
+   "#AI공격",
+   "#DeepSeek상장"
+  ]
+ },
+ "news": [
+  {
+   "cat": "policy",
+   "featured": true,
+   "title": "AI 동원한 공격에 미국 17개 주 실업수당 시스템 피해… 7곳 접수 중단",
+   "summary": "워싱턴포스트 보도에 따르면 최소 17개 주의 실업수당 시스템이 공격을 받았고 최소 7곳이 신청 창구를 닫았어요. 한 관계자는 AP에 공격에 AI가 쓰였고 12월 4일 시작돼 사망자 명의 신청이 급증했다고 말했어요. 미 노동부는 형사 수사에 들어갔어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline"
+  },
+  {
+   "cat": "policy",
+   "featured": true,
+   "title": "영국 항소법원 \"Stable Diffusion은 게티 저작권 침해 아니다\"",
+   "summary": "런던 항소법원은 게티이미지의 항소를 기각했어요. 작품의 복사본을 저장하지 않는 AI 모델은 '침해 복제물'이 될 수 없고, Stable Diffusion은 게티 사진을 하나도 저장하지 않는다고 판단했어요. 2025년 11월 고등법원 판결을 그대로 유지한 거예요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion"
+  },
+  {
+   "cat": "invest",
+   "title": "로이터 \"DeepSeek, 상하이 상장서 기업가치 2,500억 달러 노려\"",
+   "summary": "소식통에 따르면 DeepSeek은 내년 2월 초까지 상장 서류를 내고 2027년 중반 과학혁신판(스타마켓) 데뷔를 목표로 해요. 10월 투자 유치 때 평가액(약 900억 달러)의 거의 3배예요.",
+   "source": "SCMP (로이터)",
+   "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo"
+  },
+  {
+   "cat": "startup",
+   "title": "블랙 포레스트 랩스, 로봇 손 스타트업 Mimic 인수",
+   "summary": "FLUX 이미지·영상 모델로 알려진 독일 AI 기업이 ETH 취리히 출신 Mimic Robotics를 '9자리 금액'에 사들였다고 밝혔어요. 60명 넘는 팀이 합류해 Black Forest Labs Robotics로 운영돼요. 로빈 롬바흐 CEO는 'FLUX 3 Action이 로봇 제어로 그대로 옮겨갈 수 있음을 보여 줬다'고 했어요.",
+   "source": "Tech.eu",
+   "url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 12개 · 12/11 09:20 수집",
+  "repos": [
+   {
+    "name": "hindsightai/hindsight",
+    "today": 2235,
+    "total": 69645,
+    "lang": "Python",
+    "skill": false,
+    "desc": "쓰면서 배우는 AI 에이전트 메모리"
+   },
+   {
+    "name": "magnitudedev/magnitude",
+    "today": 1741,
+    "total": 16438,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "모델을 GPU·RAM·SSD에 나눠 올려 일반 PC·맥에서 돌리는 추론 엔진"
+   },
+   {
+    "name": "XiaomingX/ai-money-maker-handbook",
+    "today": 1184,
+    "total": 10957,
+    "lang": "CSS",
+    "skill": false,
+    "desc": "AI로 부업 수익 내는 방법 모음"
+   },
+   {
+    "name": "PurpleDoubleD/locally-uncensored",
+    "today": 1102,
+    "total": 7369,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "채팅·이미지·영상 생성·코딩 에이전트를 한데 묶은 로컬 AI 데스크톱 앱"
+   },
+   {
+    "name": "zed-industries/gpui",
+    "today": 948,
+    "total": 4516,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "Zed 편집기를 만든 GPU 가속 Rust UI 프레임워크"
+   },
+   {
+    "name": "langbot-app/LangBot",
+    "today": 832,
+    "total": 21734,
+    "lang": "Python",
+    "skill": false,
+    "desc": "슬랙·텔레그램·위챗 등 메신저용 에이전트 봇 개발 플랫폼"
+   },
+   {
+    "name": "mksglu/context-mode",
+    "today": 438,
+    "total": 35845,
+    "lang": "JavaScript",
+    "skill": false,
+    "desc": "도구 출력을 코딩 에이전트 컨텍스트 밖에 두는 로컬 플러그인"
+   },
+   {
+    "name": "NousResearch/hermes-agent",
+    "today": 384,
+    "total": 270211,
+    "lang": "Python",
+    "skill": false,
+    "desc": "쓸수록 사용자에게 맞춰 자라는 에이전트"
+   },
+   {
+    "name": "koala73/worldmonitor",
+    "today": 239,
+    "total": 92270,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "지정학·분쟁·해운·시장 위험을 실시간으로 보는 대시보드(API·MCP 포함)"
+   },
+   {
+    "name": "elastic/elasticsearch",
+    "today": 238,
+    "total": 79425,
+    "lang": "Java",
+    "skill": false,
+    "desc": "오픈소스 분산 검색 엔진"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 12개",
+   "items": [
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 6
+    },
+    {
+     "name": "로컬 LLM 실행",
+     "count": 2
+    },
+    {
+     "name": "기타",
+     "count": 4
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 4
+   },
+   {
+    "name": "TypeScript",
+    "count": 3
+   },
+   {
+    "name": "Rust",
+    "count": 2
+   },
+   {
+    "name": "JavaScript",
+    "count": 1
+   },
+   {
+    "name": "CSS",
+    "count": 1
+   },
+   {
+    "name": "Java",
+    "count": 1
+   }
+  ],
+  "insight": "배우는 에이전트 메모리 <strong>hindsight</strong>가 하루 별 2,235개로 1위에 올랐어요. AI 부업 가이드(1,184)가 3위로 뛰었고, Zed의 GPU UI 프레임워크 gpui와 MiniMax Code가 새로 들어왔어요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 12/11 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Qwen-SVG",
+    "title_ko": "Qwen-SVG: 알리바바 Qwen의 SVG 생성 모델",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "discuss": "https://news.ycombinator.com/item?id=50837516",
+    "points": 627,
+    "comments": 88
+   },
+   {
+    "source": "hn",
+    "title": "Gemini Transcribe 1",
+    "title_ko": "Gemini Transcribe 1: 구글의 음성 받아쓰기 모델",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "discuss": "https://news.ycombinator.com/item?id=50841026",
+    "points": 396,
+    "comments": 222
+   },
+   {
+    "source": "hn",
+    "title": "GitLab pushes a prompt injection to every instance",
+    "title_ko": "GitLab이 모든 인스턴스에 프롬프트 인젝션을 밀어 넣었다",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "discuss": "https://news.ycombinator.com/item?id=50843712",
+    "points": 342,
+    "comments": 199
+   },
+   {
+    "source": "hn",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "title_ko": "AlphaFold Kinome: 세포 내부 배선도 그리기",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "discuss": "https://news.ycombinator.com/item?id=50838361",
+    "points": 263,
+    "comments": 41
+   },
+   {
+    "source": "gn",
+    "title": "메타, 개인 AI 에이전트 '뮤즈(Muse)' 한국 출시",
+    "title_ko": "메타, 개인 AI 에이전트 '뮤즈(Muse)' 한국 출시",
+    "url": "https://news.hada.io/topic?id=38710",
+    "discuss": "https://news.hada.io/topic?id=38710",
+    "points": 5,
+    "comments": 0
+   },
+   {
+    "source": "gn",
+    "title": "글항아리 출판사, AI로 번역한 책에 가짜 번역자 표기한 뒤 2번에 걸쳐 공식 사과",
+    "title_ko": "글항아리 출판사, AI로 번역한 책에 가짜 번역자 표기한 뒤 2번에 걸쳐 공식 사과",
+    "url": "https://news.hada.io/topic?id=38706",
+    "discuss": "https://news.hada.io/topic?id=38706",
+    "points": 3,
+    "comments": 2
+   },
+   {
+    "source": "gn",
+    "title": "존 카맥: AI에 반대하는 동기가 궁금하다",
+    "title_ko": "존 카맥: AI에 반대하는 동기가 궁금하다",
+    "url": "https://news.hada.io/topic?id=38669",
+    "discuss": "https://news.hada.io/topic?id=38669",
+    "points": 8,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+    "title_ko": "CausalViT: 100만 토큰 규모의 인과적 비전 인코더",
+    "url": "https://huggingface.co/papers/2612.11463",
+    "discuss": "https://huggingface.co/papers/2612.11463",
+    "points": 153,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+    "title_ko": "WeMM-Embedding-Omni: 모달리티를 넘나드는 임베딩",
+    "url": "https://huggingface.co/papers/2612.15097",
+    "discuss": "https://huggingface.co/papers/2612.15097",
+    "points": 52,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+    "title_ko": "Spec2Repo: 동작 명세만 주고 저장소를 만드는 코딩 에이전트 벤치마크",
+    "url": "https://huggingface.co/papers/2612.13254",
+    "discuss": "https://huggingface.co/papers/2612.13254",
+    "points": 34,
+    "comments": 3
+   },
+   {
+    "source": "dev",
+    "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+    "title_ko": "테스트는 늘었는데 확신은 줄었다: AI 시대의 단위 테스트",
+    "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+    "discuss": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+    "points": 65,
+    "comments": 51
+   },
+   {
+    "source": "dev",
+    "title": "You don't have to want to be a developer to build something anymore",
+    "title_ko": "이제 개발자가 되고 싶지 않아도 뭔가 만들 수 있다",
+    "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+    "discuss": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+    "points": 29,
+    "comments": 2
+   },
+   {
+    "source": "dev",
+    "title": "Your Agent Has Too Many Tools. Anthropic's Own Guidance Agrees.",
+    "title_ko": "에이전트에 도구가 너무 많다, Anthropic 가이드도 같은 말",
+    "url": "https://dev.to/debashish_ghosal/your-agent-has-too-many-tools-anthropics-own-guidance-agrees-3b6k",
+    "discuss": "https://dev.to/debashish_ghosal/your-agent-has-too-many-tools-anthropics-own-guidance-agrees-3b6k",
+    "points": 14,
+    "comments": 0
+   }
+  ]
+ },
+ "todo": [
+  "증시 급락 원인(물가·금리·AI 데이터센터 자금)을 내 말로 세 줄 정리해 보기",
+  "GeekNews '메타 뮤즈 한국 출시' 글을 읽고 Gemini 미니·ChatGPT Dots와 비교해 보기",
+  "dev.to '에이전트에 도구가 너무 많다' 글 보고 내 Claude Code 도구·MCP 정리해 보기"
+ ],
+ "searchtrend": {
+  "label": "AI 서비스 검색 관심도 · 구글 트렌드 한국 · 최근 7일",
+  "dates": [
+   "12/04",
+   "12/05",
+   "12/06",
+   "12/07",
+   "12/08",
+   "12/09",
+   "12/10",
+   "12/11"
+  ],
+  "keywords": [
+   {
+    "name": "Gemini",
+    "series": [
+     59.5,
+     49.1,
+     52.5,
+     67.5,
+     65.3,
+     67.2,
+     58.8,
+     75.0
+    ],
+    "avg": 61.9
+   },
+   {
+    "name": "Claude",
+    "series": [
+     47.5,
+     35.3,
+     38.9,
+     55.6,
+     54.2,
+     52.2,
+     47.4,
+     82.0
+    ],
+    "avg": 51.6
+   },
+   {
+    "name": "ChatGPT",
+    "series": [
+     44.4,
+     38.2,
+     40.5,
+     49.0,
+     47.5,
+     45.8,
+     43.9,
+     55.0
+    ],
+    "avg": 45.5
+   },
+   {
+    "name": "Grok",
+    "series": [
+     5.1,
+     5.2,
+     5.0,
+     6.6,
+     5.9,
+     5.3,
+     4.9,
+     0.0
+    ],
+    "avg": 4.8
+   },
+   {
+    "name": "Perplexity",
+    "series": [
+     1.1,
+     0.4,
+     0.5,
+     1.3,
+     0.9,
+     1.1,
+     0.8,
+     0.0
+    ],
+    "avg": 0.8
+   }
+  ],
+  "rising": [
+   {
+    "query": "의료 인공 지능 학회",
+    "value": 100
+   },
+   {
+    "query": "인공 지능 팩토리",
+    "value": 50
+   },
+   {
+    "query": "금융 분야 인공 지능 가이드 라인",
+    "value": 40
+   }
+  ]
+ },
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/11 09:23 수집",
+  "collected": "12/11 09:23 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "JKtfFMmOsFc",
+      "title": "GO WITH THE FLOW (Feat. BewhY)",
+      "channel": "Sik-K - Topic",
+      "subs": 3560,
+      "views": 84673,
+      "likes": 1099,
+      "published": "2026-12-10T09:03:42Z",
+      "seconds": 184,
+      "ratio": 23.78,
+      "rank": 1
+     },
+     {
+      "id": "QcBnYpk1VRk",
+      "title": "와.. 스파이더맨 어셈블ㄷㄷㄷ ≪스파이더맨: 비욘드 더 유니버스≫ 공식 예고편 모든 떡밥 분석 총정리",
+      "channel": "무비띵크_Movie Think",
+      "subs": 626000,
+      "views": 389298,
+      "likes": 2841,
+      "published": "2026-12-09T10:09:00Z",
+      "seconds": 714,
+      "ratio": 0.62,
+      "rank": 2
+     },
+     {
+      "id": "WkC8iRph1pA",
+      "title": "교아가를 품어버린 톰버지｜SLL EP.03",
+      "channel": "튜브김민교",
+      "subs": 817000,
+      "views": 559428,
+      "likes": 1935,
+      "published": "2026-12-10T10:23:56Z",
+      "seconds": 2616,
+      "ratio": 0.68,
+      "rank": 3
+     },
+     {
+      "id": "AdY4Py_RwtM",
+      "title": "머무르 - 꿈꾸던 어른이 되었나요? 원곡자 등장?! 노래 한 소절에 난리 난 주변 반응ㄷㄷ",
+      "channel": "빡다혜dahye",
+      "subs": 652000,
+      "views": 162131,
+      "likes": 1506,
+      "published": "2026-12-10T08:23:09Z",
+      "seconds": 191,
+      "ratio": 0.25,
+      "rank": 4
+     },
+     {
+      "id": "_OX8rfM6KNk",
+      "title": "《고질라 X 콩: 슈퍼노바》 영화 떴다ㄷㄷ🔥 마블 \"어벤져스: 둠스데이\"를 소꿉놀이로 만드는, 초대형 우주 몬스터버스 괴수 전쟁 🔥예고편 최초공개🔥",
+      "channel": "엘플릭스 [LPLIX]",
+      "subs": 261000,
+      "views": 745477,
+      "likes": 1612,
+      "published": "2026-12-09T10:30:27Z",
+      "seconds": 745,
+      "ratio": 2.86,
+      "rank": 5
+     },
+     {
+      "id": "3b_q-Z_CNxM",
+      "title": "또 한 번 찾아온 진심으로 가득찬 그 시간.. \"내가 하는 건 다 싫어하는 거 같아\"  | 2026 SLL WINTER EP.07",
+      "channel": "스맵",
+      "subs": 270000,
+      "views": 401592,
+      "likes": 1481,
+      "published": "2026-12-10T08:10:40Z",
+      "seconds": 3934,
+      "ratio": 1.49,
+      "rank": 6
+     },
+     {
+      "id": "o_iqqiJFSyY",
+      "title": "Pastel",
+      "channel": "LEE MU JIN - Topic",
+      "subs": 16800,
+      "views": 239235,
+      "likes": 1643,
+      "published": "2026-12-08T09:04:51Z",
+      "seconds": 199,
+      "ratio": 14.24,
+      "rank": 7
+     },
+     {
+      "id": "PDjDgYwaJgs",
+      "title": "GTA6로 운전 배우면 안 되는 이유",
+      "channel": "EPIK HIGH",
+      "subs": 1980000,
+      "views": 482882,
+      "likes": 4988,
+      "published": "2026-12-10T10:30:10Z",
+      "seconds": 2374,
+      "ratio": 0.24,
+      "rank": 9
+     },
+     {
+      "id": "FA8ZAvXGKEM",
+      "title": "\"전 SLL 우승했으니까 제 말이 맞죠\" 합숙 첫날부터 애디식 운영에 멘탈이 터진 리헨즈..?  【2026 SLL Winter Ep.01】",
+      "channel": "이상호",
+      "subs": 1010000,
+      "views": 584637,
+      "likes": 1832,
+      "published": "2026-12-09T19:51:47Z",
+      "seconds": 2074,
+      "ratio": 0.58,
+      "rank": 12
+     },
+     {
+      "id": "uvhT8DPOopI",
+      "title": "사악한 티모",
+      "channel": "PAKA",
+      "subs": 786000,
+      "views": 401611,
+      "likes": 1429,
+      "published": "2026-12-10T08:30:30Z",
+      "seconds": 1272,
+      "ratio": 0.51,
+      "rank": 15
+     }
+    ],
+    "shorts": [
+     {
+      "id": "Eu3KGyIGICc",
+      "title": "[침향] 겨울 특별편 예고 | Holiday Special Official Teaser Trailer  | AI BL [CHIMHYANG: Scent of the Needle]",
+      "channel": "Late Blue Night",
+      "subs": 73500,
+      "views": 53597,
+      "likes": 1856,
+      "published": "2026-12-10T14:58:35Z",
+      "seconds": 66,
+      "ratio": 0.73,
+      "rank": 8
+     },
+     {
+      "id": "kW6aIIJI5O0",
+      "title": "현서 (HYUN SEO) - 사랑했잖아 (Feat. 장예찬 (YECHAN))",
+      "channel": "현서인데요",
+      "subs": 17200,
+      "views": 177046,
+      "likes": 427,
+      "published": "2026-12-04T09:00:07Z",
+      "seconds": 151,
+      "ratio": 10.29,
+      "rank": 10
+     },
+     {
+      "id": "dqxmkJU2FA8",
+      "title": "[고질라 X 콩: 슈퍼노바] 1차 예고편",
+      "channel": "Warner Bros. Korea",
+      "subs": 137000,
+      "views": 1567006,
+      "likes": 3085,
+      "published": "2026-12-08T17:00:01Z",
+      "seconds": 176,
+      "ratio": 11.44,
+      "rank": 11
+     },
+     {
+      "id": "E39Tr204EcE",
+      "title": "TAEYEON 태연 'In My Head' Live Clip",
+      "channel": "TAEYEON Official",
+      "subs": 954000,
+      "views": 397676,
+      "likes": 9967,
+      "published": "2026-12-10T10:00:03Z",
+      "seconds": 139,
+      "ratio": 0.42,
+      "rank": 13
+     },
+     {
+      "id": "4bGeW5ellD4",
+      "title": "[국제시장2] 티저 예고편",
+      "channel": "CJ ENM Movie",
+      "subs": 139000,
+      "views": 777907,
+      "likes": 906,
+      "published": "2026-12-09T23:00:14Z",
+      "seconds": 68,
+      "ratio": 5.6,
+      "rank": 14
+     },
+     {
+      "id": "ZW6yxa1uVLw",
+      "title": "[스파이더맨: 비욘드 더 유니버스] 티저 예고편",
+      "channel": "소니픽쳐스코리아",
+      "subs": 81200,
+      "views": 1392017,
+      "likes": 11546,
+      "published": "2026-12-07T08:30:59Z",
+      "seconds": 165,
+      "ratio": 17.14,
+      "rank": 20
+     },
+     {
+      "id": "75F0Bk2SDsw",
+      "title": "[드래곤 길들이기 2] 1차 예고편",
+      "channel": "유니버설 픽쳐스",
+      "subs": 149000,
+      "views": 125440,
+      "likes": 1771,
+      "published": "2026-12-10T16:16:53Z",
+      "seconds": 143,
+      "ratio": 0.84,
+      "rank": 23
+     },
+     {
+      "id": "v3n_U61i72c",
+      "title": "2026 Gameplay Teaser | DokeV",
+      "channel": "DokeV",
+      "subs": 71300,
+      "views": 431940,
+      "likes": 6025,
+      "published": "2026-12-09T15:22:02Z",
+      "seconds": 41,
+      "ratio": 6.06,
+      "rank": 30
+     },
+     {
+      "id": "N3ab4bG6aAY",
+      "title": "꿈꾸던 어른이 되었나요? – 머무르 │ 주니엘 (JUNIEL) Cover",
+      "channel": "JUNIEL OFFICIAL",
+      "subs": 179000,
+      "views": 47998,
+      "likes": 344,
+      "published": "2026-12-09T09:02:16Z",
+      "seconds": 126,
+      "ratio": 0.27,
+      "rank": 45
+     },
+     {
+      "id": "oiztXmNbXEA",
+      "title": "Ionic Spark - SPARKLE | Cover by QWER",
+      "channel": "QWER",
+      "subs": 1350000,
+      "views": 185617,
+      "likes": 6097,
+      "published": "2026-12-10T02:00:14Z",
+      "seconds": 148,
+      "ratio": 0.14,
+      "rank": 55
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "5JzQstOY9vo",
+      "title": "We Played Hide and Seek… in Ghillie Suits",
+      "channel": "SMii7Yplus",
+      "subs": 4620000,
+      "views": 399552,
+      "likes": 24390,
+      "published": "2026-12-10T20:13:25Z",
+      "seconds": 1695,
+      "ratio": 0.09,
+      "rank": 3
+     },
+     {
+      "id": "hzDc_gRm9X8",
+      "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎅🏼 Merry Christmas Songs",
+      "channel": "Timeless Music",
+      "subs": 1190000,
+      "views": 343668,
+      "likes": 1089,
+      "published": "2026-12-08T13:00:09Z",
+      "seconds": 11354,
+      "ratio": 0.29,
+      "rank": 4
+     },
+     {
+      "id": "IoOAvFw0JMY",
+      "title": "Chess: SINDAROV v. GUKESH! Must Win Or It's Over! Salesforce FIDE World Championship 2026 Game 13",
+      "channel": "Chess.com",
+      "subs": 3090000,
+      "views": 2770096,
+      "likes": 18850,
+      "published": "2026-12-10T20:43:07Z",
+      "seconds": 24371,
+      "ratio": 0.9,
+      "rank": 6
+     },
+     {
+      "id": "dfd7eeivxLE",
+      "title": "JYT - Which One (Official Music Video)",
+      "channel": "JYTVEVO",
+      "subs": 1960,
+      "views": 110129,
+      "likes": 17624,
+      "published": "2026-12-10T21:00:25Z",
+      "seconds": 199,
+      "ratio": 56.19,
+      "rank": 7
+     },
+     {
+      "id": "lbnbHkpQRPw",
+      "title": "Sonic the Hedgehog 4 | Official Trailer (2027 movie)",
+      "channel": "Paramount Pictures",
+      "subs": 4520000,
+      "views": 13465374,
+      "likes": 457166,
+      "published": "2026-12-09T14:00:04Z",
+      "seconds": 192,
+      "ratio": 2.98,
+      "rank": 8
+     },
+     {
+      "id": "BG6G1pl7OVM",
+      "title": "What's ACTUALLY Illegal in GTA 6?",
+      "channel": "Any Austin",
+      "subs": 1680000,
+      "views": 2307941,
+      "likes": 56158,
+      "published": "2026-12-09T19:29:03Z",
+      "seconds": 1505,
+      "ratio": 1.37,
+      "rank": 9
+     },
+     {
+      "id": "NQTjogdUI18",
+      "title": "Top 50 Christmas Songs of All Time 🎄 Best Christmas Songs Playlist 2027 🎅",
+      "channel": "Christmas Songs and Carols - Love to Sing",
+      "subs": 3120000,
+      "views": 191472,
+      "likes": 653,
+      "published": "2026-12-08T12:30:01Z",
+      "seconds": 8842,
+      "ratio": 0.06,
+      "rank": 10
+     },
+     {
+      "id": "cIemY4b_-Yk",
+      "title": "🔴LIVE | AGE OF EMPIRES 2 | 1v2 ME VS KONA & JOHN | #BUNGULATE",
+      "channel": "TheBurntPeanut",
+      "subs": 2230000,
+      "views": 1196903,
+      "likes": 10714,
+      "published": "2026-12-10T07:29:14Z",
+      "seconds": 24564,
+      "ratio": 0.54,
+      "rank": 12
+     },
+     {
+      "id": "FPzg8y1oR3c",
+      "title": "\"In This Town\" Live!!! #roblox",
+      "channel": "Zenoblox12",
+      "subs": 10900,
+      "views": 7089580,
+      "likes": null,
+      "published": "2026-12-10T17:23:06Z",
+      "seconds": 9796,
+      "ratio": 650.42,
+      "rank": 15
+     },
+     {
+      "id": "Y-S2JwDM4qA",
+      "title": "SMii7Y and Kryoz Fight To The Death",
+      "channel": "SMii7Y",
+      "subs": 9150000,
+      "views": 1502893,
+      "likes": 43254,
+      "published": "2026-12-09T20:13:03Z",
+      "seconds": 1488,
+      "ratio": 0.16,
+      "rank": 18
+     }
+    ],
+    "shorts": [
+     {
+      "id": "qsupgsXpQg4",
+      "title": "Meme Tonight",
+      "channel": "Sean Rii - Topic",
+      "subs": 2410,
+      "views": 349722,
+      "likes": 9535,
+      "published": "2026-12-03T10:03:33Z",
+      "seconds": 144,
+      "ratio": 145.11,
+      "rank": 1
+     },
+     {
+      "id": "FO7n-DOtRaQ",
+      "title": "A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max",
+      "channel": "HBO Max",
+      "subs": 3230000,
+      "views": 3177909,
+      "likes": 76039,
+      "published": "2026-12-10T16:00:10Z",
+      "seconds": 87,
+      "ratio": 0.98,
+      "rank": 2
+     },
+     {
+      "id": "M34P44nuRRc",
+      "title": "How To Train Your Dragon 2 | Official Trailer",
+      "channel": "Universal Pictures",
+      "subs": 11200000,
+      "views": 3278009,
+      "likes": 88425,
+      "published": "2026-12-10T16:02:15Z",
+      "seconds": 143,
+      "ratio": 0.29,
+      "rank": 5
+     },
+     {
+      "id": "ykEF7XkoZUY",
+      "title": "Spaceballs: The New One | Teaser Trailer",
+      "channel": "Amazon MGM Studios",
+      "subs": 1870000,
+      "views": 8404336,
+      "likes": 77052,
+      "published": "2026-12-09T17:45:28Z",
+      "seconds": 108,
+      "ratio": 4.49,
+      "rank": 11
+     },
+     {
+      "id": "xJgeqSUdEkg",
+      "title": "Suzuki",
+      "channel": "Fuerza Regida - Topic",
+      "subs": 136000,
+      "views": 2836677,
+      "likes": 16380,
+      "published": "2026-11-19T10:03:27Z",
+      "seconds": 114,
+      "ratio": 20.86,
+      "rank": 13
+     },
+     {
+      "id": "imHr2syRYNY",
+      "title": "Star Wars Knights of the Old Republic Remake Reveal Trailer",
+      "channel": "GamersPrey",
+      "subs": 251000,
+      "views": 587504,
+      "likes": 12517,
+      "published": "2026-12-10T14:39:27Z",
+      "seconds": 132,
+      "ratio": 2.34,
+      "rank": 14
+     },
+     {
+      "id": "hIYZwUkBeG8",
+      "title": "BAILE - BRAULIO FOGON X ALOFOKE MUSIC X CEKY VICINY X CHIKI EL DE LA VAINA",
+      "channel": "AlofokeMusicSounds",
+      "subs": 1080000,
+      "views": 175873,
+      "likes": 51715,
+      "published": "2026-12-10T18:46:35Z",
+      "seconds": 168,
+      "ratio": 0.16,
+      "rank": 16
+     },
+     {
+      "id": "6wlj4Per8Jc",
+      "title": "Star Wars Knights Of The Old Republic Remake - Reveal Trailer (4K)",
+      "channel": "Punish",
+      "subs": 200000,
+      "views": 593195,
+      "likes": 14535,
+      "published": "2026-12-10T17:00:54Z",
+      "seconds": 155,
+      "ratio": 2.97,
+      "rank": 17
+     },
+     {
+      "id": "aW2UGe7GFe0",
+      "title": "SPACEBALLS 2: THE NEW ONE Official Trailer (2027) Mel Brooks",
+      "channel": "KinoCheck.com",
+      "subs": 5010000,
+      "views": 1438748,
+      "likes": 21581,
+      "published": "2026-12-09T17:50:36Z",
+      "seconds": 126,
+      "ratio": 0.29,
+      "rank": 20
+     },
+     {
+      "id": "7-H5jiGZeTM",
+      "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
+      "channel": "Warner Bros.",
+      "subs": 12900000,
+      "views": 21262320,
+      "likes": 261284,
+      "published": "2026-12-08T16:59:10Z",
+      "seconds": 176,
+      "ratio": 1.65,
+      "rank": 25
+     }
+    ]
+   }
+  }
+ }
+}
