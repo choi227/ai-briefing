@@ -1,90 +1,111 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-11 09:20 KST",
+ "fetched": "2026-12-12 09:20 KST",
  "repos": [
   {
-   "name": "langbot-app/LangBot",
-   "today": 832,
-   "total": 21734,
-   "lang": "Python",
-   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
-  },
-  {
-   "name": "magnitudedev/magnitude",
-   "today": 1741,
-   "total": 16438,
-   "lang": "Rust",
-   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
-  },
-  {
    "name": "mksglu/context-mode",
-   "today": 438,
-   "total": 35845,
+   "today": 468,
+   "total": 36799,
    "lang": "JavaScript",
    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
   },
   {
-   "name": "forcedotcom/sf-skills",
-   "today": 6,
-   "total": 1342,
-   "lang": "Python",
-   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+   "name": "cloudflare/security-audit-skill",
+   "today": 462,
+   "total": 85200,
+   "lang": "JavaScript",
+   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
   },
   {
-   "name": "NousResearch/hermes-agent",
-   "today": 384,
-   "total": 270211,
+   "name": "langbot-app/LangBot",
+   "today": 1556,
+   "total": 23029,
    "lang": "Python",
-   "desc": "The agent that grows with you"
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+  },
+  {
+   "name": "koala73/worldmonitor",
+   "today": 675,
+   "total": 92922,
+   "lang": "TypeScript",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+  },
+  {
+   "name": "KKKKhazix/khazix-skills",
+   "today": 178,
+   "total": 23454,
+   "lang": "Python",
+   "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
   },
   {
    "name": "hindsightai/hindsight",
-   "today": 2235,
-   "total": 69645,
+   "today": 1279,
+   "total": 70800,
    "lang": "Python",
    "desc": "Hindsight: Agent Memory That Learns"
   },
   {
+   "name": "forcedotcom/sf-skills",
+   "today": 213,
+   "total": 1508,
+   "lang": "Python",
+   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+  },
+  {
+   "name": "MiniMax-AI/minimax-code",
+   "today": 413,
+   "total": 3326,
+   "lang": "TypeScript",
+   "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
+  },
+  {
+   "name": "MervinPraison/PraisonAI",
+   "today": 24,
+   "total": 10042,
+   "lang": "Python",
+   "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+  },
+  {
+   "name": "DietrichGebert/ponytail",
+   "today": 643,
+   "total": 209382,
+   "lang": "JavaScript",
+   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+  },
+  {
+   "name": "weave-os/router",
+   "today": 33,
+   "total": 6022,
+   "lang": "Go",
+   "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+  },
+  {
+   "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "today": 17,
+   "total": 2095,
+   "lang": "Lua",
+   "desc": ""
+  },
+  {
    "name": "XiaomingX/ai-money-maker-handbook",
-   "today": 1184,
-   "total": 10957,
+   "today": 1312,
+   "total": 12109,
    "lang": "CSS",
    "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
   },
   {
    "name": "zed-industries/gpui",
-   "today": 948,
-   "total": 4516,
+   "today": 1080,
+   "total": 5394,
    "lang": "Rust",
    "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
   },
   {
-   "name": "koala73/worldmonitor",
-   "today": 239,
-   "total": 92270,
-   "lang": "TypeScript",
-   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
-  },
-  {
-   "name": "MiniMax-AI/minimax-code",
-   "today": 201,
-   "total": 2985,
-   "lang": "TypeScript",
-   "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
-  },
-  {
-   "name": "elastic/elasticsearch",
-   "today": 238,
-   "total": 79425,
-   "lang": "Java",
-   "desc": "Free and Open Source, Distributed, RESTful Search Engine"
-  },
-  {
-   "name": "PurpleDoubleD/locally-uncensored",
-   "today": 1102,
-   "total": 7369,
-   "lang": "TypeScript",
-   "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
+   "name": "xtool-org/xtool",
+   "today": 530,
+   "total": 17468,
+   "lang": "Swift",
+   "desc": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
   }
  ]
 }
