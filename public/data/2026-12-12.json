@@ -1,0 +1,855 @@
+{
+ "date": "2026-12-12",
+ "issue": 24,
+ "weekday": "토",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 모델",
+  "title": "OpenAI 'GPT-6.3 Astra' 출시… 지능 지수 2위, 작업당 비용은 Fable 5.2의 약 4분의 1",
+  "body": "OpenAI가 새 주력 모델 GPT-6.3 Astra를 내놨어요. 오디오·영상을 바로 이해하고 Codex와 API에 '지속 모드'가 생겼어요. OpenAI는 Terminal-Bench 4.1에서 67.3%로 Claude Fable 5.2(65.8%)를 앞섰다고 밝혔어요. Artificial Analysis 지능 지수에선 64점으로 Fable 5.2(65)에 이어 2위였고, 지수 과제당 비용은 6.13달러로 Fable 5.2(26.54달러)보다 훨씬 쌌어요. API 가격은 GPT-6.2 Astra와 같아요.",
+  "figures": [
+   {
+    "value": "64점",
+    "label": "AA 지능 지수 (2위)"
+   },
+   {
+    "value": "$6.13",
+    "label": "지수 과제당 비용 (Fable 5.2 $26.54)"
+   },
+   {
+    "value": "$8 / $40",
+    "label": "입력·출력 100만 토큰당"
+   }
+  ],
+  "source": {
+   "name": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/11 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": 1.09
+   },
+   {
+    "name": "S&P 500",
+    "change": 0.27
+   },
+   {
+    "name": "다우",
+    "change": -0.31
+   }
+  ],
+  "note": "AI 칩 판매 전망이 좋게 나온 브로드컴이 8.72% 오르며 반도체·AI주가 반등했어요. 유가 급락에 셰브론(-5.53%) 등 에너지주가 약해 다우는 내렸어요.",
+  "source": {
+   "name": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+  }
+ },
+ "oneline": {
+  "text": "OpenAI가 '싸고 거의 최고'인 모델로 반격한 날, 증시는 브로드컴 덕에 숨을 돌렸고 엔비디아 젠슨 황은 사퇴 요구까지 받았어요.",
+  "tags": [
+   "#GPT63Astra",
+   "#브로드컴",
+   "#엔비디아",
+   "#Nscale"
+  ]
+ },
+ "news": [
+  {
+   "cat": "chip",
+   "featured": true,
+   "title": "하원 정보위 비공개 청문회 뒤 \"젠슨 황, CEO 그만둬야\"",
+   "summary": "공화당 팻 팰런 의원은 청문회 뒤 '그가 CEO여선 안 된다'며 그의 답변에 '슬펐다'고 했어요. 민주당 조시 고트하이머 의원은 황이 '나라보다 돈'에 집중했다고 했고, 짐 하임스 의원은 미국 칩 공급망이 '구멍투성이'라고 했어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/jensen-huang-step-down-house-intelligence-fallon-gottheimer"
+  },
+  {
+   "cat": "invest",
+   "featured": true,
+   "title": "FT \"Nscale 이사회, Anthropic 데이터센터 부지 매각까지 검토\"",
+   "summary": "FT에 따르면 Nscale 이사회가 450억 달러 규모 Anthropic 계약이 걸린 웨스트버지니아 부지 매각을 포함해 급히 돈을 마련할 방법을 따지고 있어요. Nscale은 '부지를 팔지 않는다'며 부인했어요. 2월까지 자금을 다 확보해야 하고, 수요일엔 건설을 멈췄어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/nscale-monarch-site-sale-board-financing-ft"
+  },
+  {
+   "cat": "startup",
+   "title": "애플 HomeView 27.3, ChatGPT·Claude·Gemini 대화 앱 지원",
+   "summary": "애플이 299달러 스마트 디스플레이 HomeView의 첫 기능 업데이트를 냈어요. iOS 27.3 이상 아이폰과 연결하면 지원되는 외부 음성 대화 앱이 자동으로 떠요. 애플은 앱 이름을 밝히지 않았지만 9to5Mac은 ChatGPT·Claude·Gemini가 포함된다고 보도했어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/apple-homeview-27-3-chatgpt-claude-gemini-apps"
+  },
+  {
+   "cat": "policy",
+   "title": "OpenAI, 중국 본토에 첫 법인… \"공급망 업무용\"",
+   "summary": "차이징이 인용한 등록 기록에 따르면 OpenAI가 10월 12일 상하이 자유무역구에 Aolian(상하이) 공급망관리를 세웠어요. 대변인은 로이터에 '공급망 운영 지원용'이라고 했어요. ChatGPT와 OpenAI 모델은 여전히 중국 본토에서 공식적으로 쓸 수 없어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/openai-first-mainland-china-subsidiary"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 15개 · 12/12 09:20 수집",
+  "repos": [
+   {
+    "name": "langbot-app/LangBot",
+    "today": 1556,
+    "total": 23029,
+    "lang": "Python",
+    "skill": false,
+    "desc": "슬랙·텔레그램·위챗 등 메신저용 에이전트 봇 개발 플랫폼"
+   },
+   {
+    "name": "XiaomingX/ai-money-maker-handbook",
+    "today": 1312,
+    "total": 12109,
+    "lang": "CSS",
+    "skill": false,
+    "desc": "AI로 부업 수익 내는 방법 모음"
+   },
+   {
+    "name": "hindsightai/hindsight",
+    "today": 1279,
+    "total": 70800,
+    "lang": "Python",
+    "skill": false,
+    "desc": "쓰면서 배우는 AI 에이전트 메모리"
+   },
+   {
+    "name": "zed-industries/gpui",
+    "today": 1080,
+    "total": 5394,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "Zed 편집기를 만든 GPU 가속 Rust UI 프레임워크"
+   },
+   {
+    "name": "koala73/worldmonitor",
+    "today": 675,
+    "total": 92922,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "지정학·분쟁·해운·시장 위험을 실시간으로 보는 대시보드(API·MCP 포함)"
+   },
+   {
+    "name": "DietrichGebert/ponytail",
+    "today": 643,
+    "total": 209382,
+    "lang": "JavaScript",
+    "skill": true,
+    "desc": "에이전트가 가장 게으른 시니어 개발자처럼 생각하게 하는 스킬(안 짜도 되는 코드는 안 짠다)"
+   },
+   {
+    "name": "xtool-org/xtool",
+    "today": 530,
+    "total": 17468,
+    "lang": "Swift",
+    "skill": false,
+    "desc": "리눅스·윈도우에서도 iOS 앱을 빌드하는 Xcode 대체 도구"
+   },
+   {
+    "name": "mksglu/context-mode",
+    "today": 468,
+    "total": 36799,
+    "lang": "JavaScript",
+    "skill": false,
+    "desc": "도구 출력을 코딩 에이전트 컨텍스트 밖에 두는 로컬 플러그인"
+   },
+   {
+    "name": "cloudflare/security-audit-skill",
+    "today": 462,
+    "total": 85200,
+    "lang": "JavaScript",
+    "skill": true,
+    "desc": "여러 단계로 보안 감사를 하고 결과를 따로 검증하는 클라우드플레어 코딩 에이전트 스킬"
+   },
+   {
+    "name": "MiniMax-AI/minimax-code",
+    "today": 413,
+    "total": 3326,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "비용·집중도 제약 속에서 일하는 MiniMax 코딩 에이전트"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 15개",
+   "items": [
+    {
+     "name": "에이전트 스킬",
+     "count": 4
+    },
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 5
+    },
+    {
+     "name": "기타",
+     "count": 6
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 5
+   },
+   {
+    "name": "JavaScript",
+    "count": 3
+   },
+   {
+    "name": "TypeScript",
+    "count": 2
+   },
+   {
+    "name": "Go",
+    "count": 1
+   },
+   {
+    "name": "Lua",
+    "count": 1
+   },
+   {
+    "name": "CSS",
+    "count": 1
+   },
+   {
+    "name": "Rust",
+    "count": 1
+   },
+   {
+    "name": "Swift",
+    "count": 1
+   }
+  ],
+  "insight": "메신저 에이전트 봇 플랫폼 <strong>LangBot</strong>이 하루 별 1,556개로 1위예요. 클라우드플레어의 보안 감사 스킬, 세일즈포스 스킬 모음, '게으른 시니어처럼 생각하라'는 ponytail까지 에이전트 스킬이 4개 새로 들어왔어요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 12/12 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "title_ko": "다리오 아모데이가 TRACE 법으로 오픈 LLM을 없애려 한다?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "discuss": "https://news.ycombinator.com/item?id=50852005",
+    "points": 1777,
+    "comments": 873
+   },
+   {
+    "source": "hn",
+    "title": "GPT-6.3 Astra",
+    "title_ko": "GPT-6.3 Astra 공개",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "discuss": "https://news.ycombinator.com/item?id=50857431",
+    "points": 1010,
+    "comments": 562
+   },
+   {
+    "source": "hn",
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "title_ko": "OpenFace: 오픈소스 AI 모델 영구 보관소",
+    "url": "https://openface.co/",
+    "discuss": "https://news.ycombinator.com/item?id=50850418",
+    "points": 854,
+    "comments": 174
+   },
+   {
+    "source": "hn",
+    "title": "Crush v1.0",
+    "title_ko": "Crush v1.0: 터미널 코딩 에이전트 정식 버전",
+    "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+    "discuss": "https://news.ycombinator.com/item?id=50856699",
+    "points": 162,
+    "comments": 112
+   },
+   {
+    "source": "gn",
+    "title": "Anthropic, Claude 아티팩트 앱 스토어 Explore 발표",
+    "title_ko": "Anthropic, Claude 아티팩트 앱 스토어 Explore 발표",
+    "url": "https://news.hada.io/topic?id=38757",
+    "discuss": "https://news.hada.io/topic?id=38757",
+    "points": 4,
+    "comments": 1
+   },
+   {
+    "source": "gn",
+    "title": "AI 2027 연구진, 지능 폭발이 2027년에 시작될 것으로 전망",
+    "title_ko": "AI 2027 연구진, 지능 폭발이 2027년에 시작될 것으로 전망",
+    "url": "https://news.hada.io/topic?id=38731",
+    "discuss": "https://news.hada.io/topic?id=38731",
+    "points": 6,
+    "comments": 1
+   },
+   {
+    "source": "gn",
+    "title": "작게 잡은 목표가 에이전트의 병목이다",
+    "title_ko": "작게 잡은 목표가 에이전트의 병목이다",
+    "url": "https://news.hada.io/topic?id=38781",
+    "discuss": "https://news.hada.io/topic?id=38781",
+    "points": 6,
+    "comments": 0
+   },
+   {
+    "source": "hf",
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "title_ko": "3D 코딩: 기초·표현·방법·벤치마크 총정리",
+    "url": "https://huggingface.co/papers/2612.17181",
+    "discuss": "https://huggingface.co/papers/2612.17181",
+    "points": 116,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "title_ko": "Object Anchor: 물체 중심 생성형 영상 렌더링 확장",
+    "url": "https://huggingface.co/papers/2612.14777",
+    "discuss": "https://huggingface.co/papers/2612.14777",
+    "points": 86,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "title_ko": "대형 파운데이션 모델 속 잠재 지식 이해하고 활용하기",
+    "url": "https://huggingface.co/papers/2612.17246",
+    "discuss": "https://huggingface.co/papers/2612.17246",
+    "points": 83,
+    "comments": 1
+   },
+   {
+    "source": "dev",
+    "title": "Losing a Hackathon Is Cheap: Study the Winners",
+    "title_ko": "해커톤에서 지는 건 싸다, 우승작을 공부하라",
+    "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+    "discuss": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+    "points": 42,
+    "comments": 19
+   },
+   {
+    "source": "dev",
+    "title": "The Duplication Tax Is Eating Your AI Budget",
+    "title_ko": "중복 비용이 AI 예산을 갉아먹는다",
+    "url": "https://dev.to/debashish_ghosal/the-duplication-tax-is-eating-your-ai-budget-3kn3",
+    "discuss": "https://dev.to/debashish_ghosal/the-duplication-tax-is-eating-your-ai-budget-3kn3",
+    "points": 14,
+    "comments": 4
+   },
+   {
+    "source": "dev",
+    "title": "Which Parts of a WebMCP Tool Schema Reach Gemini?",
+    "title_ko": "WebMCP 도구 스키마 중 Gemini에 실제로 닿는 부분은?",
+    "url": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i",
+    "discuss": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i",
+    "points": 12,
+    "comments": 5
+   }
+  ]
+ },
+ "todo": [
+  "GPT-6.3 Astra와 Claude Fable 5.2의 점수·비용 차이를 표로 정리해 보기",
+  "GeekNews 'Claude 아티팩트 앱 스토어 Explore' 글을 읽고 내 브리핑 사이트를 올릴 수 있을지 생각해 보기",
+  "트렌딩 security-audit-skill로 브리핑 저장소 보안 점검 한 번 돌려 보기"
+ ],
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/12 09:22 수집",
+  "collected": "12/12 09:22 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "whrfEucMB9I",
+      "title": "김민교의 갈리오를 처음 보고 놀란 감독님｜SLL EP.04",
+      "channel": "튜브김민교",
+      "subs": 817000,
+      "views": 647014,
+      "likes": 2150,
+      "published": "2026-12-11T03:00:03Z",
+      "seconds": 2403,
+      "ratio": 0.79,
+      "rank": 3
+     },
+     {
+      "id": "AdY4Py_RwtM",
+      "title": "머무르 - 꿈꾸던 어른이 되었나요? 원곡자 등장?! 노래 한 소절에 난리 난 주변 반응ㄷㄷ",
+      "channel": "빡다혜dahye",
+      "subs": 654000,
+      "views": 569588,
+      "likes": 3573,
+      "published": "2026-12-10T08:23:09Z",
+      "seconds": 191,
+      "ratio": 0.87,
+      "rank": 4
+     },
+     {
+      "id": "swHAtzZxaSA",
+      "title": "위쳐 4: 벼랑 끝에 선 세계 - 첫 공개 트레일러",
+      "channel": "시온",
+      "subs": 162000,
+      "views": 369379,
+      "likes": 2333,
+      "published": "2026-12-11T02:20:38Z",
+      "seconds": 445,
+      "ratio": 2.28,
+      "rank": 5
+     },
+     {
+      "id": "zAmInLf-6aE",
+      "title": "\"야 조용히 해봐\", 참아왔던 말을 꺼내는 스맵  | 2026 SLL WINTER EP.09",
+      "channel": "스맵",
+      "subs": 272000,
+      "views": 552915,
+      "likes": 2198,
+      "published": "2026-12-11T05:31:00Z",
+      "seconds": 2592,
+      "ratio": 2.03,
+      "rank": 6
+     },
+     {
+      "id": "zS-SjbX_GZs",
+      "title": "그때 우린",
+      "channel": "JI JIN SEOK - Topic",
+      "subs": 6720,
+      "views": 112170,
+      "likes": 3228,
+      "published": "2026-12-09T03:05:10Z",
+      "seconds": 235,
+      "ratio": 16.69,
+      "rank": 7
+     },
+     {
+      "id": "KKBWnyfY9kQ",
+      "title": "BIOHAZARD RE:Veronica - 2nd Trailer",
+      "channel": "캡콤아시아",
+      "subs": 31500,
+      "views": 98339,
+      "likes": 995,
+      "published": "2026-12-11T04:46:48Z",
+      "seconds": 182,
+      "ratio": 3.12,
+      "rank": 8
+     },
+     {
+      "id": "90vHFy1nSLc",
+      "title": "알 깨기 장인",
+      "channel": "이도원",
+      "subs": 540000,
+      "views": 289925,
+      "likes": 4958,
+      "published": "2026-12-11T08:00:16Z",
+      "seconds": 2150,
+      "ratio": 0.54,
+      "rank": 9
+     },
+     {
+      "id": "N2_OREaLjyE",
+      "title": "E:COZ - Grown (Band Version) (feat. Caitlin) (Official Lyric Video)",
+      "channel": "E:COZ 에코즈",
+      "subs": 2390,
+      "views": 31694,
+      "likes": 96,
+      "published": "2026-12-06T03:00:07Z",
+      "seconds": 211,
+      "ratio": 13.26,
+      "rank": 10
+     },
+     {
+      "id": "5bEQ92vUynA",
+      "title": "\"그냥 내 말 들어요!!\"  애디 오더를 들어야 하는 에이밍&리헨즈 듀오..! 참다 못한 에은영의 결단!  【2026 SLL Winter Ep.02】",
+      "channel": "이상호",
+      "subs": 1010000,
+      "views": 448900,
+      "likes": 1391,
+      "published": "2026-12-10T18:41:56Z",
+      "seconds": 3021,
+      "ratio": 0.44,
+      "rank": 12
+     },
+     {
+      "id": "kQNDncWqq3M",
+      "title": "Farewell",
+      "channel": "Jung Seung Hwan - Topic",
+      "subs": 47900,
+      "views": 22778,
+      "likes": 483,
+      "published": "2026-12-11T09:04:29Z",
+      "seconds": 237,
+      "ratio": 0.48,
+      "rank": 13
+     }
+    ],
+    "shorts": [
+     {
+      "id": "TQLVa3iVtTw",
+      "title": "OK OK OK (Feat. ZICO)",
+      "channel": "Sik-K - Topic",
+      "subs": 3560,
+      "views": 194170,
+      "likes": 3214,
+      "published": "2026-12-10T09:02:38Z",
+      "seconds": 178,
+      "ratio": 54.54,
+      "rank": 1
+     },
+     {
+      "id": "mw0y2yOx6Jc",
+      "title": "[어벤져스: 둠스데이] 코리아 스페셜 예고편",
+      "channel": "MarvelKorea",
+      "subs": 389000,
+      "views": 1141264,
+      "likes": 8326,
+      "published": "2026-12-10T23:00:08Z",
+      "seconds": 115,
+      "ratio": 2.93,
+      "rank": 2
+     },
+     {
+      "id": "75F0Bk2SDsw",
+      "title": "[드래곤 길들이기 2] 1차 예고편",
+      "channel": "유니버설 픽쳐스",
+      "subs": 149000,
+      "views": 642265,
+      "likes": 4150,
+      "published": "2026-12-10T16:16:53Z",
+      "seconds": 143,
+      "ratio": 4.31,
+      "rank": 11
+     },
+     {
+      "id": "4bGeW5ellD4",
+      "title": "[국제시장2] 티저 예고편",
+      "channel": "CJ ENM Movie",
+      "subs": 139000,
+      "views": 2124024,
+      "likes": 1860,
+      "published": "2026-12-09T23:00:14Z",
+      "seconds": 68,
+      "ratio": 15.28,
+      "rank": 20
+     },
+     {
+      "id": "Eu3KGyIGICc",
+      "title": "[침향] 겨울 특별편 예고 | Holiday Special Official Teaser Trailer  | AI BL [CHIMHYANG: Scent of the Needle]",
+      "channel": "Late Blue Night",
+      "subs": 73700,
+      "views": 97512,
+      "likes": 2410,
+      "published": "2026-12-10T14:58:35Z",
+      "seconds": 66,
+      "ratio": 1.32,
+      "rank": 23
+     },
+     {
+      "id": "s2UD2FJn6fs",
+      "title": "TGA 2026 트레일러 | 낙원: LAST PARADISE",
+      "channel": "낙원: LAST PARADISE",
+      "subs": 5030,
+      "views": 86372,
+      "likes": 536,
+      "published": "2026-12-11T03:07:44Z",
+      "seconds": 92,
+      "ratio": 17.17,
+      "rank": 26
+     },
+     {
+      "id": "kW6aIIJI5O0",
+      "title": "현서 (HYUN SEO) - 사랑했잖아 (Feat. 장예찬 (YECHAN))",
+      "channel": "현서인데요",
+      "subs": 17300,
+      "views": 230889,
+      "likes": 495,
+      "published": "2026-12-04T09:00:07Z",
+      "seconds": 151,
+      "ratio": 13.35,
+      "rank": 28
+     },
+     {
+      "id": "9RK8vEKfmCg",
+      "title": "엘든링 개발사 신작 '아머드 코어 프리즈너스 비질' 최초 공개 트레일러 4K",
+      "channel": "집마 홀릭",
+      "subs": 415000,
+      "views": 99178,
+      "likes": 572,
+      "published": "2026-12-11T04:35:54Z",
+      "seconds": 180,
+      "ratio": 0.24,
+      "rank": 29
+     },
+     {
+      "id": "E39Tr204EcE",
+      "title": "TAEYEON 태연 'In My Head' Live Clip",
+      "channel": "TAEYEON Official",
+      "subs": 955000,
+      "views": 537742,
+      "likes": 12428,
+      "published": "2026-12-10T10:00:03Z",
+      "seconds": 139,
+      "ratio": 0.56,
+      "rank": 31
+     },
+     {
+      "id": "dqxmkJU2FA8",
+      "title": "[고질라 X 콩: 슈퍼노바] 1차 예고편",
+      "channel": "Warner Bros. Korea",
+      "subs": 137000,
+      "views": 2245577,
+      "likes": 3189,
+      "published": "2026-12-08T17:00:01Z",
+      "seconds": 176,
+      "ratio": 16.39,
+      "rank": 32
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "kqNJ79SBLic",
+      "title": "Last Thing You Need",
+      "channel": "Morgan Wallen - Topic",
+      "subs": 35900,
+      "views": 222430,
+      "likes": 4603,
+      "published": "2026-12-10T21:58:38Z",
+      "seconds": 196,
+      "ratio": 6.2,
+      "rank": 1
+     },
+     {
+      "id": "JwnIia1VOjw",
+      "title": "Official ASL Feed: The Game Awards 2026",
+      "channel": "thegameawards",
+      "subs": 12600000,
+      "views": 5400492,
+      "likes": 62529,
+      "published": "2026-12-11T04:34:17Z",
+      "seconds": 16061,
+      "ratio": 0.43,
+      "rank": 3
+     },
+     {
+      "id": "FZcTjE_PdBU",
+      "title": "10,000 Minecraft Player War: END vs NETHER",
+      "channel": "Spoke",
+      "subs": 3040000,
+      "views": 1229614,
+      "likes": 77314,
+      "published": "2026-12-11T18:15:49Z",
+      "seconds": 14399,
+      "ratio": 0.4,
+      "rank": 6
+     },
+     {
+      "id": "OtEpPJTBTVQ",
+      "title": "The Best Game Awards 2026 Trailers",
+      "channel": "GameSpot",
+      "subs": 5720000,
+      "views": 1567109,
+      "likes": 14250,
+      "published": "2026-12-11T04:52:22Z",
+      "seconds": 3046,
+      "ratio": 0.27,
+      "rank": 8
+     },
+     {
+      "id": "R_DbzVz_1bo",
+      "title": "New Gotham Chess Bot (It's Terrifying)",
+      "channel": "GothamChess",
+      "subs": 9410000,
+      "views": 1298550,
+      "likes": 56340,
+      "published": "2026-12-11T18:35:39Z",
+      "seconds": 1782,
+      "ratio": 0.14,
+      "rank": 9
+     },
+     {
+      "id": "eGEHubiSgXg",
+      "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
+      "channel": "Justice - Topic",
+      "subs": 4470,
+      "views": 648172,
+      "likes": 10061,
+      "published": "2026-12-10T21:58:39Z",
+      "seconds": 222,
+      "ratio": 145.0,
+      "rank": 10
+     },
+     {
+      "id": "Y_H6mFDThCk",
+      "title": "Final Life: Episode 7 - THE SIEGE!",
+      "channel": "Grian",
+      "subs": 8930000,
+      "views": 480778,
+      "likes": 28006,
+      "published": "2026-12-11T17:15:14Z",
+      "seconds": 2613,
+      "ratio": 0.05,
+      "rank": 12
+     },
+     {
+      "id": "oKuVBXBGpkw",
+      "title": "Got Dat",
+      "channel": "Pooh Shiesty - Topic",
+      "subs": 77800,
+      "views": 61973,
+      "likes": 2244,
+      "published": "2026-12-10T21:58:38Z",
+      "seconds": 191,
+      "ratio": 0.8,
+      "rank": 13
+     },
+     {
+      "id": "qaqgEjj077U",
+      "title": "Burn This Shit Down",
+      "channel": "Travis Scott - Topic",
+      "subs": 84300,
+      "views": 231479,
+      "likes": 4850,
+      "published": "2026-12-10T21:58:39Z",
+      "seconds": 260,
+      "ratio": 2.75,
+      "rank": 16
+     },
+     {
+      "id": "5JzQstOY9vo",
+      "title": "We Played Hide and Seek… in Ghillie Suits",
+      "channel": "SMii7Yplus",
+      "subs": 4620000,
+      "views": 2055282,
+      "likes": 64394,
+      "published": "2026-12-10T20:13:25Z",
+      "seconds": 1695,
+      "ratio": 0.44,
+      "rank": 18
+     }
+    ],
+    "shorts": [
+     {
+      "id": "upEs-kMkWqA",
+      "title": "Injustice 3 - Official Reveal Trailer | The Game Awards 2026",
+      "channel": "IGN",
+      "subs": 20100000,
+      "views": 2666082,
+      "likes": 54333,
+      "published": "2026-12-11T03:54:02Z",
+      "seconds": 166,
+      "ratio": 0.13,
+      "rank": 2
+     },
+     {
+      "id": "mV-jCLgpqHA",
+      "title": "Suzuki",
+      "channel": "Fuerza Regida - Topic",
+      "subs": 136000,
+      "views": 1256812,
+      "likes": 18924,
+      "published": "2026-12-10T21:58:38Z",
+      "seconds": 114,
+      "ratio": 9.24,
+      "rank": 4
+     },
+     {
+      "id": "NmhPnuzCcqk",
+      "title": "Knights of the Old Republic Remake™ | Announcement Trailer",
+      "channel": "Star Wars",
+      "subs": 4330000,
+      "views": 1468148,
+      "likes": 69314,
+      "published": "2026-12-11T04:02:31Z",
+      "seconds": 132,
+      "ratio": 0.34,
+      "rank": 5
+     },
+     {
+      "id": "qsupgsXpQg4",
+      "title": "Meme Tonight",
+      "channel": "Sean Rii - Topic",
+      "subs": 2410,
+      "views": 383691,
+      "likes": 9941,
+      "published": "2026-12-03T10:03:33Z",
+      "seconds": 144,
+      "ratio": 159.21,
+      "rank": 7
+     },
+     {
+      "id": "FBlKkt0Vj3Y",
+      "title": "KINGDOM HEARTS IV - TGA 2026 Trailer",
+      "channel": "KINGDOM HEARTS",
+      "subs": 401000,
+      "views": 774397,
+      "likes": 29679,
+      "published": "2026-12-11T01:44:23Z",
+      "seconds": 87,
+      "ratio": 1.93,
+      "rank": 11
+     },
+     {
+      "id": "wtjGNj3tBtg",
+      "title": "God of War Laufey - Story Trailer | PS5 Games",
+      "channel": "PlayStation",
+      "subs": 17300000,
+      "views": 1043882,
+      "likes": 47061,
+      "published": "2026-12-11T02:19:48Z",
+      "seconds": 157,
+      "ratio": 0.06,
+      "rank": 14
+     },
+     {
+      "id": "MY6Kkd5XR3Q",
+      "title": "BioShock Memento Mori - Official Reveal Teaser",
+      "channel": "BioShock",
+      "subs": 17100,
+      "views": 1188936,
+      "likes": 35885,
+      "published": "2026-12-11T01:15:15Z",
+      "seconds": 125,
+      "ratio": 69.53,
+      "rank": 15
+     },
+     {
+      "id": "FO7n-DOtRaQ",
+      "title": "A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max",
+      "channel": "HBO Max",
+      "subs": 3230000,
+      "views": 6664256,
+      "likes": 116867,
+      "published": "2026-12-10T16:00:10Z",
+      "seconds": 87,
+      "ratio": 2.06,
+      "rank": 17
+     },
+     {
+      "id": "M34P44nuRRc",
+      "title": "How To Train Your Dragon 2 | Official Trailer",
+      "channel": "Universal Pictures",
+      "subs": 11200000,
+      "views": 9699018,
+      "likes": 136111,
+      "published": "2026-12-10T16:02:15Z",
+      "seconds": 143,
+      "ratio": 0.87,
+      "rank": 20
+     },
+     {
+      "id": "F5d_0lerlL8",
+      "title": "ARMORED CORE PRISONER'S VIGIL | Announcement Trailer",
+      "channel": "Bandai Namco Entertainment America",
+      "subs": 1530000,
+      "views": 668003,
+      "likes": 37473,
+      "published": "2026-12-11T03:23:50Z",
+      "seconds": 180,
+      "ratio": 0.44,
+      "rank": 23
+     }
+    ]
+   }
+  }
+ }
+}
