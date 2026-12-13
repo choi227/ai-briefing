@@ -1,111 +1,90 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-12 09:20 KST",
+ "fetched": "2026-12-13 09:20 KST",
  "repos": [
   {
    "name": "mksglu/context-mode",
-   "today": 468,
-   "total": 36799,
+   "today": 1274,
+   "total": 37899,
    "lang": "JavaScript",
    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
   },
   {
+   "name": "zed-industries/gpui",
+   "today": 649,
+   "total": 6003,
+   "lang": "Rust",
+   "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+  },
+  {
+   "name": "langbot-app/LangBot",
+   "today": 927,
+   "total": 23903,
+   "lang": "Python",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+  },
+  {
+   "name": "BaaRai/ARTEX",
+   "today": 1090,
+   "total": 39200,
+   "lang": "Go",
+   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+  },
+  {
+   "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "today": 108,
+   "total": 2194,
+   "lang": "Lua",
+   "desc": ""
+  },
+  {
    "name": "cloudflare/security-audit-skill",
-   "today": 462,
-   "total": 85200,
+   "today": 1416,
+   "total": 86295,
    "lang": "JavaScript",
    "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
   },
   {
-   "name": "langbot-app/LangBot",
-   "today": 1556,
-   "total": 23029,
-   "lang": "Python",
-   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
-  },
-  {
    "name": "koala73/worldmonitor",
-   "today": 675,
-   "total": 92922,
+   "today": 607,
+   "total": 93523,
    "lang": "TypeScript",
    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
   },
   {
-   "name": "KKKKhazix/khazix-skills",
-   "today": 178,
-   "total": 23454,
-   "lang": "Python",
-   "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
-  },
-  {
-   "name": "hindsightai/hindsight",
-   "today": 1279,
-   "total": 70800,
-   "lang": "Python",
-   "desc": "Hindsight: Agent Memory That Learns"
-  },
-  {
-   "name": "forcedotcom/sf-skills",
-   "today": 213,
-   "total": 1508,
-   "lang": "Python",
-   "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
-  },
-  {
-   "name": "MiniMax-AI/minimax-code",
-   "today": 413,
-   "total": 3326,
+   "name": "CopilotKit/OpenBot",
+   "today": 229,
+   "total": 15527,
    "lang": "TypeScript",
-   "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
+   "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
   },
   {
-   "name": "MervinPraison/PraisonAI",
-   "today": 24,
-   "total": 10042,
+   "name": "NousResearch/hermes-agent",
+   "today": 342,
+   "total": 271131,
    "lang": "Python",
-   "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+   "desc": "The agent that grows with you"
   },
   {
    "name": "DietrichGebert/ponytail",
-   "today": 643,
-   "total": 209382,
+   "today": 1109,
+   "total": 210598,
    "lang": "JavaScript",
    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
   },
   {
    "name": "weave-os/router",
-   "today": 33,
-   "total": 6022,
+   "today": 293,
+   "total": 6295,
    "lang": "Go",
    "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
   },
   {
-   "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-   "today": 17,
-   "total": 2095,
-   "lang": "Lua",
-   "desc": ""
-  },
-  {
-   "name": "XiaomingX/ai-money-maker-handbook",
-   "today": 1312,
-   "total": 12109,
-   "lang": "CSS",
-   "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
-  },
-  {
-   "name": "zed-industries/gpui",
-   "today": 1080,
-   "total": 5394,
-   "lang": "Rust",
-   "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
-  },
-  {
-   "name": "xtool-org/xtool",
-   "today": 530,
-   "total": 17468,
-   "lang": "Swift",
-   "desc": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
+   "name": "twobirdsfly/Hentai-Park",
+   "today": 1618,
+   "total": 9805,
+   "lang": "TypeScript",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
   }
  ]
 }
