@@ -1,90 +1,90 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-13 09:20 KST",
+ "fetched": "2026-12-14 09:20 KST",
  "repos": [
   {
    "name": "mksglu/context-mode",
-   "today": 1274,
-   "total": 37899,
+   "today": 1059,
+   "total": 39038,
    "lang": "JavaScript",
    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
   },
   {
-   "name": "zed-industries/gpui",
-   "today": 649,
-   "total": 6003,
-   "lang": "Rust",
-   "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
-  },
-  {
-   "name": "langbot-app/LangBot",
-   "today": 927,
-   "total": 23903,
-   "lang": "Python",
-   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
-  },
-  {
-   "name": "BaaRai/ARTEX",
-   "today": 1090,
-   "total": 39200,
-   "lang": "Go",
-   "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
-  },
-  {
-   "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-   "today": 108,
-   "total": 2194,
-   "lang": "Lua",
-   "desc": ""
-  },
-  {
-   "name": "cloudflare/security-audit-skill",
-   "today": 1416,
-   "total": 86295,
-   "lang": "JavaScript",
-   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-  },
-  {
-   "name": "koala73/worldmonitor",
-   "today": 607,
-   "total": 93523,
-   "lang": "TypeScript",
-   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
-  },
-  {
-   "name": "CopilotKit/OpenBot",
-   "today": 229,
-   "total": 15527,
-   "lang": "TypeScript",
-   "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
-  },
-  {
-   "name": "NousResearch/hermes-agent",
-   "today": 342,
-   "total": 271131,
-   "lang": "Python",
-   "desc": "The agent that grows with you"
-  },
-  {
    "name": "DietrichGebert/ponytail",
-   "today": 1109,
-   "total": 210598,
+   "today": 1316,
+   "total": 211933,
    "lang": "JavaScript",
    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
   },
   {
-   "name": "weave-os/router",
-   "today": 293,
-   "total": 6295,
-   "lang": "Go",
-   "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+   "name": "cloudflare/security-audit-skill",
+   "today": 820,
+   "total": 87022,
+   "lang": "JavaScript",
+   "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
   },
   {
    "name": "twobirdsfly/Hentai-Park",
-   "today": 1618,
-   "total": 9805,
+   "today": 1646,
+   "total": 11608,
    "lang": "TypeScript",
    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+  },
+  {
+   "name": "koala73/worldmonitor",
+   "today": 604,
+   "total": 94147,
+   "lang": "TypeScript",
+   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+  },
+  {
+   "name": "KeygraphHQ/shannon",
+   "today": 83,
+   "total": 53387,
+   "lang": "TypeScript",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+  },
+  {
+   "name": "AlexsJones/llmfit",
+   "today": 202,
+   "total": 40175,
+   "lang": "Rust",
+   "desc": "Hundreds of models & providers. One command to find what runs on your hardware."
+  },
+  {
+   "name": "NousResearch/hermes-agent",
+   "today": 576,
+   "total": 271656,
+   "lang": "Python",
+   "desc": "The agent that grows with you"
+  },
+  {
+   "name": "shiyu-coder/Kronos",
+   "today": 67,
+   "total": 49059,
+   "lang": "Python",
+   "desc": "Kronos: A Foundation Model for the Language of Financial Markets"
+  },
+  {
+   "name": "MervinPraison/PraisonAI",
+   "today": 31,
+   "total": 10281,
+   "lang": "Python",
+   "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+  },
+  {
+   "name": "antoniaci/blackbird",
+   "today": 67,
+   "total": 10849,
+   "lang": "Python",
+   "desc": "An OSINT tool to search for accounts by username and email in social networks."
+  },
+  {
+   "name": "abhinavxd/libredesk",
+   "today": 134,
+   "total": 4187,
+   "lang": "Go",
+   "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
   }
  ]
 }
