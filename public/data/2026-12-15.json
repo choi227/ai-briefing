@@ -1,0 +1,859 @@
+{
+ "date": "2026-12-15",
+ "issue": 27,
+ "weekday": "화",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 한국",
+  "title": "정부 AI 에이전트 서비스 'AI for All' 오늘 시작… 전화·문자·카카오톡으로 기차표 예매까지",
+  "body": "과학기술정보통신부가 12월 14일 공개한 국민용 AI 에이전트 서비스가 오늘(15일)부터 열려요. 앱을 따로 깔지 않고 전화·문자·모바일 앱·카카오톡·TV로 쓸 수 있고, 기차표 예매, 정부 증명서 발급, 공공시설 예약, 복지 혜택 찾기와 신청을 대신해 줘요. SK텔레콤·카카오·KT와 퓨리오사AI·리벨리온·업스테이지 등 51개 회사가 참여하고, 국민에게는 무료예요. 정부는 2030년까지 컴퓨팅 자원과 재정을 지원해요.",
+  "figures": [
+   {
+    "value": "약 5,200만 명",
+    "label": "서비스 대상 국민"
+   },
+   {
+    "value": "51개사",
+    "label": "참여 기업"
+   },
+   {
+    "value": "2030년",
+    "label": "정부 지원 기한"
+   }
+  ],
+  "source": {
+   "name": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/south-korea-rolls-out-nationwide-agentic-ai-service-for-citizens"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/14 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": -1.18
+   },
+   {
+    "name": "S&P 500",
+    "change": -1.15
+   },
+   {
+    "name": "다우",
+    "change": -1.01
+   }
+  ],
+  "note": "장 초반 상승분을 내주고 세 지수 모두 1% 넘게 내렸어요. 연준 인사들이 추가 금리 인상 쪽에 기울어 있고, 선물 시장은 1월 0.25%p 인상 가능성을 약 85%로 봐요. 기술주와 은행주가 약했고, 오라클은 장 마감 뒤 실적 발표 후 약 4% 올랐어요.",
+  "source": {
+   "name": "Vistap Global",
+   "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+  }
+ },
+ "oneline": {
+  "text": "AI가 대신 일하는 '에이전트'가 한꺼번에 쏟아진 날이에요. 정부 서비스, 구글 Gemini 에이전트, OpenAI의 맥 조작 Skydive까지 나왔어요.",
+  "tags": [
+   "#AIforAll",
+   "#Skydive",
+   "#Gemini에이전트",
+   "#딥시크"
+  ]
+ },
+ "news": [
+  {
+   "cat": "model",
+   "featured": true,
+   "title": "OpenAI 'Skydive' 공개… ChatGPT가 내 맥을 실시간으로 조작",
+   "summary": "말이나 글로 지시하면 ChatGPT 맥 앱이 화면을 보고 직접 조작해요. 기존 컴퓨터 사용 기능보다 10배 넘게 빠르고, OSWorld 2.1 과제를 11분 대신 약 2분에 비슷한 정확도로 끝낸다고 해요(회사 발표 기준). 유럽경제지역·영국·스위스를 뺀 Pro 사용자와 전 세계 Business Premium 사용자에게 배포 중이고, 윈도우는 '곧' 나와요.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive/"
+  },
+  {
+   "cat": "model",
+   "featured": true,
+   "title": "구글 'Gemini 에이전트' 출시… 한국 포함 4개국에서 무료",
+   "summary": "한 대화창에서 질문·계획·백그라운드 작업을 함께 처리하는 비서예요. Gmail·캘린더로 아침 브리핑을 만들고, 메일 답장 초안과 가격 비교 같은 여러 단계 일을 해 줘요. 메시지 전송·예약·결제 전에는 사용자 확인을 받아요. 미국·캐나다·호주·한국의 만 18세 이상 개인 계정에 배포 중이에요.",
+   "source": "Google",
+   "url": "https://gemini.google/overview/agent/"
+  },
+  {
+   "cat": "model",
+   "title": "딥시크 V4.1-Flash-1214, 화웨이 어센드와 엔비디아 칩으로 학습",
+   "summary": "딥시크가 V4.1-Flash 개선판을 MIT 라이선스로 무료 공개했어요. 화웨이 Ascend 950DT와 이름을 밝히지 않은 엔비디아 GPU로 학습했다고 해요. Terminal-Bench 4.1 점수는 61.1로 10월 버전(39.2)보다 크게 올랐어요(회사 발표 기준). 가격은 이전과 같아요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"
+  },
+  {
+   "cat": "startup",
+   "title": "Anthropic, Claude Enterprise에 모델 자동 선택 'Auto' 베타",
+   "summary": "새 대화의 첫 메시지를 읽고 Haiku 5.5·Sonnet 5.5·Opus 5.5 가운데 모델과 추론 강도를 골라 줘요. 라우터 자체는 무료이고 고른 모델 요금이 붙어요. Anthropic 테스트에선 전체 비용이 '대체로 비슷'했다고 해요(회사 발표 기준).",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/anthropic-auto-model-router-claude-enterprise"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 12개(성인물 1개 제외) · 12/15 09:20 수집",
+  "repos": [
+   {
+    "name": "mksglu/context-mode",
+    "today": 1527,
+    "total": 40308,
+    "lang": "JavaScript",
+    "skill": false,
+    "desc": "도구 출력을 코딩 에이전트 컨텍스트 밖에 두는 로컬 플러그인"
+   },
+   {
+    "name": "heygen-com/hyperframes",
+    "today": 1514,
+    "total": 104130,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "내 영상을 편집하거나 새 영상을 만드는 헤이젠의 오픈소스 AI 영상 편집기"
+   },
+   {
+    "name": "abhinavxd/libredesk",
+    "today": 768,
+    "total": 4958,
+    "lang": "Go",
+    "skill": false,
+    "desc": "바이너리 하나로 직접 띄우는 오픈소스 고객지원 데스크"
+   },
+   {
+    "name": "KeygraphHQ/shannon",
+    "today": 673,
+    "total": 54057,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "소스 코드를 분석해 웹앱·API를 공격해 보는 AI 침투 테스터"
+   },
+   {
+    "name": "NousResearch/hermes-agent",
+    "today": 671,
+    "total": 272286,
+    "lang": "Python",
+    "skill": false,
+    "desc": "쓸수록 사용자에게 맞춰 자라는 에이전트"
+   },
+   {
+    "name": "AlexsJones/llmfit",
+    "today": 547,
+    "total": 40741,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "명령 하나로 내 컴퓨터에서 돌아가는 모델을 찾아 주는 도구"
+   },
+   {
+    "name": "Alishahryar1/free-claude-code",
+    "today": 496,
+    "total": 80006,
+    "lang": "Python",
+    "skill": false,
+    "desc": "Claude Code·Codex 등 여러 코딩 도구를 무료 토큰으로 쓰게 해 준다는 프로젝트"
+   },
+   {
+    "name": "Genymobile/scrcpy",
+    "today": 174,
+    "total": 157779,
+    "lang": "C",
+    "skill": false,
+    "desc": "PC에서 안드로이드 화면을 보고 조작하는 도구"
+   },
+   {
+    "name": "openai/skills",
+    "today": 95,
+    "total": 29849,
+    "lang": "Python",
+    "skill": true,
+    "desc": "OpenAI가 공개한 Codex용 스킬 카탈로그"
+   },
+   {
+    "name": "horizon-rust/horizon",
+    "today": 85,
+    "total": 12876,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "마인크래프트 26.3을 Rust로 다시 만든 프로젝트"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 12개",
+   "items": [
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 5
+    },
+    {
+     "name": "AI 앱·예제",
+     "count": 2
+    },
+    {
+     "name": "에이전트 스킬",
+     "count": 1
+    },
+    {
+     "name": "기타",
+     "count": 4
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 3
+   },
+   {
+    "name": "TypeScript",
+    "count": 2
+   },
+   {
+    "name": "Rust",
+    "count": 2
+   },
+   {
+    "name": "JavaScript",
+    "count": 1
+   },
+   {
+    "name": "Go",
+    "count": 1
+   },
+   {
+    "name": "C++",
+    "count": 1
+   },
+   {
+    "name": "Jupyter Notebook",
+    "count": 1
+   },
+   {
+    "name": "C",
+    "count": 1
+   }
+  ],
+  "insight": "도구 출력을 컨텍스트 밖에 두는 <strong>context-mode</strong>가 하루 별 1,527개로 1위예요. 헤이젠의 오픈소스 AI 영상 편집기 hyperframes가 1,514개로 바짝 따라왔고, OpenAI의 Codex용 스킬 카탈로그 openai/skills도 새로 들어왔어요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 12/15 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "title_ko": "딥시크 V4.1-Flash-1214 공개",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "discuss": "https://news.ycombinator.com/item?id=50889013",
+    "points": 1821,
+    "comments": 790
+   },
+   {
+    "source": "hn",
+    "title": "Skydive",
+    "title_ko": "OpenAI Skydive: ChatGPT가 맥을 조작",
+    "url": "https://openai.com/index/meet-skydive/",
+    "discuss": "https://news.ycombinator.com/item?id=50895017",
+    "points": 946,
+    "comments": 896
+   },
+   {
+    "source": "hn",
+    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+    "title_ko": "구글 Antigravity CLI, 25MB 로그에 3.5시간 동안 287GB 기록",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+    "discuss": "https://news.ycombinator.com/item?id=50888073",
+    "points": 480,
+    "comments": 203
+   },
+   {
+    "source": "hn",
+    "title": "Gemini Agent",
+    "title_ko": "구글 Gemini 에이전트",
+    "url": "https://gemini.google/overview/agent/",
+    "discuss": "https://news.ycombinator.com/item?id=50893169",
+    "points": 376,
+    "comments": 201
+   },
+   {
+    "source": "gn",
+    "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
+    "title_ko": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
+    "url": "https://news.hada.io/topic?id=38955",
+    "discuss": "https://news.hada.io/topic?id=38955",
+    "points": 14,
+    "comments": 0
+   },
+   {
+    "source": "gn",
+    "title": "RSCode - AI 에이전트가 Rust로 재구현한 VS Code",
+    "title_ko": "RSCode - AI 에이전트가 Rust로 재구현한 VS Code",
+    "url": "https://news.hada.io/topic?id=38917",
+    "discuss": "https://news.hada.io/topic?id=38917",
+    "points": 10,
+    "comments": 5
+   },
+   {
+    "source": "gn",
+    "title": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
+    "title_ko": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
+    "url": "https://news.hada.io/topic?id=38952",
+    "discuss": "https://news.hada.io/topic?id=38952",
+    "points": 9,
+    "comments": 0
+   },
+   {
+    "source": "hf",
+    "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "title_ko": "LingSante-3.1-flash: 의료 AI의 한계를 넓히다",
+    "url": "https://huggingface.co/papers/2612.16318",
+    "discuss": "https://huggingface.co/papers/2612.16318",
+    "points": 127,
+    "comments": 3
+   },
+   {
+    "source": "hf",
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "title_ko": "내 로봇의 경험을 다른 로봇에게 옮기는 스킬로",
+    "url": "https://huggingface.co/papers/2612.17072",
+    "discuss": "https://huggingface.co/papers/2612.17072",
+    "points": 65,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "title_ko": "Lento 1.0: 최소 인터페이스로 실시간 범용 로봇 에이전트",
+    "url": "https://huggingface.co/papers/2612.18627",
+    "discuss": "https://huggingface.co/papers/2612.18627",
+    "points": 51,
+    "comments": 1
+   },
+   {
+    "source": "dev",
+    "title": "I Just Wanted a Browser Translator That Felt Right",
+    "title_ko": "마음에 드는 브라우저 번역기가 갖고 싶었을 뿐",
+    "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+    "discuss": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+    "points": 84,
+    "comments": 33
+   },
+   {
+    "source": "dev",
+    "title": "The 8 Claude Code mods I'm using right now",
+    "title_ko": "요즘 쓰는 Claude Code 모드 8가지",
+    "url": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+    "discuss": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+    "points": 13,
+    "comments": 5
+   },
+   {
+    "source": "dev",
+    "title": "Four things that look like proof a tool call succeeded. Only one of them is.",
+    "title_ko": "도구 호출 성공처럼 보이는 네 가지, 진짜는 하나뿐",
+    "url": "https://dev.to/galagent/four-things-that-look-like-proof-a-tool-call-succeeded-only-one-of-them-is-fk0",
+    "discuss": "https://dev.to/galagent/four-things-that-look-like-proof-a-tool-call-succeeded-only-one-of-them-is-fk0",
+    "points": 12,
+    "comments": 25
+   }
+  ]
+ },
+ "todo": [
+  "오늘 열린 정부 AI 에이전트 서비스로 기차표 예매나 증명서 발급을 한 번 시도해 보기",
+  "Gemini 에이전트의 아침 브리핑과 내 AI 모닝 브리핑을 비교해 보기",
+  "dev.to 'Claude Code 모드 8가지' 글에서 써 볼 만한 것 하나 골라 보기"
+ ],
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/15 09:22 수집",
+  "collected": "12/15 09:22 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "rIYlA2j5WBI",
+      "title": "Unprepared Breakup",
+      "channel": "John Park - Topic",
+      "subs": 6130,
+      "views": 187799,
+      "likes": 1151,
+      "published": "2026-12-12T09:02:32Z",
+      "seconds": 276,
+      "ratio": 30.64,
+      "rank": 1
+     },
+     {
+      "id": "5WzRN0yysGw",
+      "title": "대회 앞두고 처음으로 회초리를 든 감독님｜SLL EP.09",
+      "channel": "튜브김민교",
+      "subs": 819000,
+      "views": 604509,
+      "likes": 1865,
+      "published": "2026-12-14T02:03:00Z",
+      "seconds": 3307,
+      "ratio": 0.74,
+      "rank": 3
+     },
+     {
+      "id": "8bYeqF9EqN8",
+      "title": "After A Long Time",
+      "channel": "Jung Seung Hwan - Topic",
+      "subs": 47900,
+      "views": 61185,
+      "likes": 496,
+      "published": "2026-12-12T09:05:08Z",
+      "seconds": 264,
+      "ratio": 1.28,
+      "rank": 4
+     },
+     {
+      "id": "Zej8JJnlNKs",
+      "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+      "channel": "매드무비 : MadMovie",
+      "subs": 188000,
+      "views": 786614,
+      "likes": 1521,
+      "published": "2026-12-14T07:05:00Z",
+      "seconds": 627,
+      "ratio": 4.18,
+      "rank": 5
+     },
+     {
+      "id": "DzF_L3I_BTE",
+      "title": "얼음장같던 녀석의 여린 속내.. \"내 문제인가봐, 내가 범인이야\"  | 2026 SLL WINTER EP.14",
+      "channel": "스맵",
+      "subs": 275000,
+      "views": 450317,
+      "likes": 1383,
+      "published": "2026-12-14T06:08:45Z",
+      "seconds": 3153,
+      "ratio": 1.64,
+      "rank": 6
+     },
+     {
+      "id": "feFu8JlE9kc",
+      "title": "Through the Seasons",
+      "channel": "Im Ga Young - Topic",
+      "subs": 1210,
+      "views": 708507,
+      "likes": 2523,
+      "published": "2026-12-12T03:04:59Z",
+      "seconds": 248,
+      "ratio": 585.54,
+      "rank": 7
+     },
+     {
+      "id": "sfYm79YcDBI",
+      "title": "레전드 재조합기 발생",
+      "channel": "괴물쥐 유튜브",
+      "subs": 1210000,
+      "views": 402468,
+      "likes": 1329,
+      "published": "2026-12-14T13:00:04Z",
+      "seconds": 1536,
+      "ratio": 0.33,
+      "rank": 9
+     },
+     {
+      "id": "bCDiytEKOPs",
+      "title": "Harugatomori - When Spring Glows",
+      "channel": "Kenshi Yonezu - Topic",
+      "subs": 43100,
+      "views": 244818,
+      "likes": 9243,
+      "published": "2026-12-13T10:00:01Z",
+      "seconds": 205,
+      "ratio": 5.68,
+      "rank": 10
+     },
+     {
+      "id": "LSmu5xci6UM",
+      "title": "리뷰 100개중 99개가 극찬입니다..≪혼자 10000개의 못 박는 게임≫",
+      "channel": "혜안",
+      "subs": 3150000,
+      "views": 881346,
+      "likes": 12234,
+      "published": "2026-12-13T10:12:13Z",
+      "seconds": 1936,
+      "ratio": 0.28,
+      "rank": 12
+     },
+     {
+      "id": "Cl_YRAD4ZxY",
+      "title": "Our Separate Ways",
+      "channel": "YOOK SUNGJAE - Topic",
+      "subs": 32900,
+      "views": 44964,
+      "likes": 785,
+      "published": "2026-12-13T09:02:46Z",
+      "seconds": 240,
+      "ratio": 1.37,
+      "rank": 13
+     }
+    ],
+    "shorts": [
+     {
+      "id": "7pJ9KTuWvpE",
+      "title": "[범죄도시5] 2027년 개봉 확정! 런칭 예고편 1 공개",
+      "channel": "ABOentertainment",
+      "subs": 24500,
+      "views": 455247,
+      "likes": 2295,
+      "published": "2026-12-13T23:00:18Z",
+      "seconds": 31,
+      "ratio": 18.58,
+      "rank": 2
+     },
+     {
+      "id": "Xd3euvJgCPU",
+      "title": "천천히 강렬하게 | 파트 2 예고편 | 넷플릭스",
+      "channel": "Netflix Korea 넷플릭스 코리아",
+      "subs": 3210000,
+      "views": 498973,
+      "likes": 1871,
+      "published": "2026-12-14T00:00:01Z",
+      "seconds": 101,
+      "ratio": 0.16,
+      "rank": 8
+     },
+     {
+      "id": "6aXfyTDQIno",
+      "title": "IU ‘stranger’ Trailer",
+      "channel": "이지금 [IU Official]",
+      "subs": 10400000,
+      "views": 718551,
+      "likes": 32793,
+      "published": "2026-12-13T15:00:03Z",
+      "seconds": 116,
+      "ratio": 0.07,
+      "rank": 11
+     },
+     {
+      "id": "70SH2SkM5Ss",
+      "title": "‘괴물형사’ 마동석 VS ‘5세대 빌런’ 김재영👊 [범죄도시5] 라이트 버전 & 헤비 버전 런칭 예고편 2종 공개 ※2027년 개봉 확정 THE ROUNDUP 5",
+      "channel": "KoreaFilm 코리아필름",
+      "subs": 105000,
+      "views": 95800,
+      "likes": 244,
+      "published": "2026-12-13T23:10:39Z",
+      "seconds": 61,
+      "ratio": 0.91,
+      "rank": 14
+     },
+     {
+      "id": "tfPPEh8To1o",
+      "title": "[반지의 제왕: 골룸 사냥] 티저 예고편",
+      "channel": "Warner Bros. Korea",
+      "subs": 137000,
+      "views": 186112,
+      "likes": 2518,
+      "published": "2026-12-14T17:00:31Z",
+      "seconds": 86,
+      "ratio": 1.36,
+      "rank": 17
+     },
+     {
+      "id": "mw0y2yOx6Jc",
+      "title": "[어벤져스: 둠스데이] 코리아 스페셜 예고편",
+      "channel": "MarvelKorea",
+      "subs": 389000,
+      "views": 1687847,
+      "likes": 9888,
+      "published": "2026-12-10T23:00:08Z",
+      "seconds": 115,
+      "ratio": 4.34,
+      "rank": 20
+     },
+     {
+      "id": "FVTGhxY0kJw",
+      "title": "3년 만에 마석도가 돌아왔다! '범죄도시5' 예고편 공개 / JTBC 사건반장",
+      "channel": "JTBC News",
+      "subs": 4930000,
+      "views": 10605,
+      "likes": 29,
+      "published": "2026-12-14T20:30:24Z",
+      "seconds": 135,
+      "ratio": 0.0,
+      "rank": 23
+     },
+     {
+      "id": "hBdk1_PuC5w",
+      "title": "Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
+      "channel": "TrailerSpot",
+      "subs": 3120000,
+      "views": 2028266,
+      "likes": 16355,
+      "published": "2026-12-13T19:04:50Z",
+      "seconds": 178,
+      "ratio": 0.65,
+      "rank": 29
+     },
+     {
+      "id": "9p9Z_tfDMc4",
+      "title": "Frozen",
+      "channel": "homezone - Topic",
+      "subs": 1390,
+      "views": 19821,
+      "likes": 195,
+      "published": "2026-12-13T09:00:20Z",
+      "seconds": 158,
+      "ratio": 14.26,
+      "rank": 31
+     },
+     {
+      "id": "TQLVa3iVtTw",
+      "title": "OK OK OK (Feat. ZICO)",
+      "channel": "Sik-K - Topic",
+      "subs": 3560,
+      "views": 469065,
+      "likes": 5413,
+      "published": "2026-12-10T09:02:38Z",
+      "seconds": 178,
+      "ratio": 131.76,
+      "rank": 37
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "pLSl81fH4ZU",
+      "title": "Top 50 Christmas Songs of All Time 🎄 Best Christmas Songs Playlist 2027",
+      "channel": "Christmas Songs and Carols - Love to Sing",
+      "subs": 3130000,
+      "views": 461797,
+      "likes": 1193,
+      "published": "2026-12-12T14:15:38Z",
+      "seconds": 8553,
+      "ratio": 0.15,
+      "rank": 1
+     },
+     {
+      "id": "SBy92myYJMg",
+      "title": "This Game WILL Destroy Friendships",
+      "channel": "SMii7Y",
+      "subs": 9160000,
+      "views": 3036871,
+      "likes": 85685,
+      "published": "2026-12-13T20:13:38Z",
+      "seconds": 1999,
+      "ratio": 0.33,
+      "rank": 3
+     },
+     {
+      "id": "OMRwo4zW4bc",
+      "title": "WITTYALIEN vs GOTHAM CHESS BATTLE",
+      "channel": "GothamChess",
+      "subs": 9610000,
+      "views": 1273066,
+      "likes": 37548,
+      "published": "2026-12-14T17:40:08Z",
+      "seconds": 1797,
+      "ratio": 0.13,
+      "rank": 6
+     },
+     {
+      "id": "kSWGPxFDCuk",
+      "title": "Fly Away Pt. 2",
+      "channel": "Wale - Topic",
+      "subs": 32,
+      "views": 72136,
+      "likes": 2840,
+      "published": "2026-12-10T10:04:53Z",
+      "seconds": 224,
+      "ratio": 2254.25,
+      "rank": 7
+     },
+     {
+      "id": "MultE6Yiybg",
+      "title": "THE TREES ARE CHASING ME [Trees Hate You]",
+      "channel": "Joe Bart Games",
+      "subs": 2930000,
+      "views": 250695,
+      "likes": 5557,
+      "published": "2026-12-14T15:07:42Z",
+      "seconds": 4213,
+      "ratio": 0.09,
+      "rank": 9
+     },
+     {
+      "id": "lcEBm74g4Sc",
+      "title": "Doctor Doom Destroys The Marvel Universe | Avengers Doomsday",
+      "channel": "Emergency Awesome",
+      "subs": 4800000,
+      "views": 726939,
+      "likes": 8561,
+      "published": "2026-12-13T22:35:54Z",
+      "seconds": 829,
+      "ratio": 0.15,
+      "rank": 11
+     },
+     {
+      "id": "IlrImD_apoE",
+      "title": "I SAVED a TRANSFORMER GIRL in Minecraft!",
+      "channel": "Cash",
+      "subs": 11900000,
+      "views": 364784,
+      "likes": 3436,
+      "published": "2026-12-14T15:00:14Z",
+      "seconds": 1077,
+      "ratio": 0.03,
+      "rank": 12
+     },
+     {
+      "id": "sjFzNk_wbEM",
+      "title": "Character Trailer - \"Anastasya: Dawnbreak\" | Genshin Impact #Anastasya #TeyvatVSPhanes",
+      "channel": "Genshin Impact",
+      "subs": 8370000,
+      "views": 973652,
+      "likes": 76060,
+      "published": "2026-12-14T04:00:35Z",
+      "seconds": 249,
+      "ratio": 0.12,
+      "rank": 14
+     },
+     {
+      "id": "kUFDpI1Aey4",
+      "title": "At School On Christmas Break…",
+      "channel": "CaseOh",
+      "subs": 11800000,
+      "views": 704389,
+      "likes": 13813,
+      "published": "2026-12-13T23:00:19Z",
+      "seconds": 2851,
+      "ratio": 0.06,
+      "rank": 15
+     },
+     {
+      "id": "GmHDQBUt_J8",
+      "title": "Bruno Mars - Just the Way You Are (Lyrics)",
+      "channel": "Musica Milagrosa",
+      "subs": 362000,
+      "views": 628339,
+      "likes": 2120,
+      "published": "2026-12-13T14:00:09Z",
+      "seconds": 221,
+      "ratio": 1.74,
+      "rank": 16
+     }
+    ],
+    "shorts": [
+     {
+      "id": "xzusELQ8lJU",
+      "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
+      "channel": "Warner Bros.",
+      "subs": 12900000,
+      "views": 6252474,
+      "likes": 201768,
+      "published": "2026-12-14T17:00:32Z",
+      "seconds": 90,
+      "ratio": 0.48,
+      "rank": 2
+     },
+     {
+      "id": "qsupgsXpQg4",
+      "title": "Meme Tonight",
+      "channel": "Sean Rii - Topic",
+      "subs": 2410,
+      "views": 469526,
+      "likes": 10764,
+      "published": "2026-12-03T10:03:33Z",
+      "seconds": 144,
+      "ratio": 194.82,
+      "rank": 4
+     },
+     {
+      "id": "vRq5f75XuyU",
+      "title": "Marvel Animation's Your Friendly Neighborhood Spider-Man Season 2 | Official Trailer",
+      "channel": "Marvel Entertainment",
+      "subs": 24600000,
+      "views": 2719550,
+      "likes": 77427,
+      "published": "2026-12-14T15:00:17Z",
+      "seconds": 120,
+      "ratio": 0.11,
+      "rank": 5
+     },
+     {
+      "id": "3W4r9k3NP6k",
+      "title": "Doomsday x Fortnite Reload | Trailer",
+      "channel": "Fortnite",
+      "subs": 13900000,
+      "views": 771171,
+      "likes": 19360,
+      "published": "2026-12-14T14:05:50Z",
+      "seconds": 40,
+      "ratio": 0.06,
+      "rank": 8
+     },
+     {
+      "id": "XHpCq6bL0GU",
+      "title": "Wake Up!",
+      "channel": "Weeping Grease - Topic",
+      "subs": 7510,
+      "views": 160411,
+      "likes": 3575,
+      "published": "2026-12-10T10:03:58Z",
+      "seconds": 171,
+      "ratio": 21.36,
+      "rank": 10
+     },
+     {
+      "id": "A5m6naJdDWU",
+      "title": "did you miss me (HER)",
+      "channel": "Release - Topic",
+      "subs": 40,
+      "views": 22038,
+      "likes": 1484,
+      "published": "2026-12-14T05:38:59Z",
+      "seconds": 167,
+      "ratio": 550.95,
+      "rank": 13
+     },
+     {
+      "id": "64AM11ktRDc",
+      "title": "THE LORD OF THE RINGS: The Hunt for Gollum Official Teaser Trailer (2027)",
+      "channel": "KinoCheck.com",
+      "subs": 5010000,
+      "views": 92543,
+      "likes": 1412,
+      "published": "2026-12-14T17:08:02Z",
+      "seconds": 102,
+      "ratio": 0.02,
+      "rank": 17
+     },
+     {
+      "id": "aXaxQKDbyRM",
+      "title": "AL MILLÓN - Código FN, El Rabbanito (Video Oficial)",
+      "channel": "CÓDIGO FN",
+      "subs": 594000,
+      "views": 264172,
+      "likes": 3315,
+      "published": "2026-12-11T05:00:08Z",
+      "seconds": 176,
+      "ratio": 0.44,
+      "rank": 19
+     },
+     {
+      "id": "hBdk1_PuC5w",
+      "title": "Doom Vs Magneto - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
+      "channel": "TrailerSpot",
+      "subs": 3120000,
+      "views": 2028266,
+      "likes": 16355,
+      "published": "2026-12-13T19:04:50Z",
+      "seconds": 178,
+      "ratio": 0.65,
+      "rank": 23
+     },
+     {
+      "id": "V-r3dF9LlhU",
+      "title": "Avengers: Doomsday – Steve and Thor vs Doom | Doomsday Trailer",
+      "channel": "timeory",
+      "subs": 203000,
+      "views": 433692,
+      "likes": 7510,
+      "published": "2026-12-14T20:18:25Z",
+      "seconds": 162,
+      "ratio": 2.14,
+      "rank": 26
+     }
+    ]
+   }
+  }
+ }
+}
