@@ -1,0 +1,954 @@
+{
+ "date": "2026-12-16",
+ "issue": 28,
+ "weekday": "수",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 인프라",
+  "title": "클라우드플레어, 이름 비공개 AI 회사와 86억 달러 7년 계약… GPU 아닌 CPU",
+  "body": "클라우드플레어가 미국의 한 대형 AI 회사와 7년간 86억 달러가 넘는 계약을 맺었어요. CPU 컴퓨팅 인프라 79억 달러와 7억 5,000만 달러 넘는 클라우드 서비스로 이뤄졌고, 한 고객에게 하드웨어 용량을 전담 배정하는 건 처음이에요. 클라우드플레어는 AI 에이전트가 이런 범용 컴퓨팅에서 돈다고 보고, 5년 안에 온라인에서 에이전트가 사람보다 1,000배 많아질 거라고 내다봤어요. 용량의 약 45%는 2027년 6월 말까지 넘겨요.",
+  "figures": [
+   {
+    "value": "86억 달러+",
+    "label": "7년 계약 총액"
+   },
+   {
+    "value": "약 40%",
+    "label": "연평균 금액 ÷ 올해 예상 매출"
+   },
+   {
+    "value": "23억 달러",
+    "label": "추가 설비 투자 예상"
+   }
+  ],
+  "source": {
+   "name": "TNW",
+   "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/15 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": -0.9
+   },
+   {
+    "name": "S&P 500",
+    "change": -1.3
+   },
+   {
+    "name": "다우",
+    "change": -1.6
+   }
+  ],
+  "note": "AI 수익성, 물가, 금리 걱정에 이틀 연속 하락했어요. 엔비디아·애플·마이크로소프트 등 대형 기술주가 지수를 끌어내렸고, 오라클은 실적 발표 뒤 올랐어요. 11월 도매물가가 조금 식으면서 국채 금리는 내렸어요.",
+  "source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+  }
+ },
+ "oneline": {
+  "text": "AI 에이전트를 위한 CPU에 86억 달러가 걸렸고, 메타는 왓츠앱에서 남의 에이전트를 빼려다 영국 규제에 막혔어요.",
+  "tags": [
+   "#클라우드플레어",
+   "#퍼플렉시티",
+   "#왓츠앱",
+   "#GeminiDecision2"
+  ]
+ },
+ "news": [
+  {
+   "cat": "invest",
+   "featured": true,
+   "title": "퍼플렉시티, 기업가치 350억 달러 투자 유치… 엔비디아 참여",
+   "summary": "아라빈드 스리니바스 CEO가 링크드인에 밝힌 내용이에요. 2025년 9월 200억 달러에서 크게 올랐고, 투자 규모는 공개하지 않았어요. 매출의 48%가 기업 고객에서 나오고, 올해 처리한 토큰은 1,000조 개가 넘으며 그중 74%가 에이전트 작업이라고 해요(회사 발표 기준).",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+  },
+  {
+   "cat": "policy",
+   "featured": true,
+   "title": "영국 CMA, 메타에 \"왓츠앱의 경쟁 AI 에이전트 유지하라\" 임시 명령",
+   "summary": "영국 경쟁시장청이 12월 9일 조사를 시작한 지 닷새 만에, 조사 전 조건대로 다른 회사 AI 에이전트가 왓츠앱에서 계속 돌아가게 하라고 명령했어요. 같은 날 메타는 대부분 국가에서 Instinct 같은 개인 AI 비서를 왓츠앱에서 빼기 시작했어요. 메타는 CMA의 판단에 반대하고 있어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+  },
+  {
+   "cat": "model",
+   "title": "구글 'Gemini Decision 2' 공개… 출력 토큰 무료, 응답 0.12~0.17초",
+   "summary": "판단·분류용 모델의 새 버전이에요. Artificial Analysis Decision Index에서 79점으로 공동 1위(13점 상승)라고 해요. 입력 100만 토큰당 0.10달러, 출력은 0달러이고, 최대 256K 토큰과 텍스트·이미지·음성·영상·PDF를 받아요. 지금 Google AI Studio에서 쓸 수 있어요.",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  },
+  {
+   "cat": "startup",
+   "title": "애플, 대화 듣는 워치 AI 기능 'Siri Recap'·'Live Rewind' 무기한 연기",
+   "summary": "블룸버그에 따르면 개인정보 우려 속에 watchOS 27.3에 넣으려던 두 기능의 정식 출시를 미뤘어요. 대화를 요점으로 요약하고 직전 15초를 받아 적는 기능이에요. 애플은 '다듬고 피드백을 반영하겠다'고 했고, 베타 버전에선 계속 쓸 수 있어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/apple-delays-siri-recap-live-rewind-watch-ai"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 10개(성인물 1개 제외) · 12/16 09:21 수집",
+  "repos": [
+   {
+    "name": "heygen-com/hyperframes",
+    "today": 3193,
+    "total": 106700,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "내 영상을 편집하거나 새 영상을 만드는 헤이젠의 오픈소스 AI 영상 편집기"
+   },
+   {
+    "name": "BitterSecurity/Decepticon",
+    "today": 1685,
+    "total": 16003,
+    "lang": "Python",
+    "skill": false,
+    "desc": "레드팀용 자율 해킹 에이전트"
+   },
+   {
+    "name": "horizon-rust/horizon",
+    "today": 1216,
+    "total": 13972,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "마인크래프트 26.3을 Rust로 다시 만든 프로젝트"
+   },
+   {
+    "name": "mksglu/context-mode",
+    "today": 968,
+    "total": 41166,
+    "lang": "JavaScript",
+    "skill": false,
+    "desc": "도구 출력을 코딩 에이전트 컨텍스트 밖에 두는 로컬 플러그인"
+   },
+   {
+    "name": "mattpocock/skills",
+    "today": 953,
+    "total": 348263,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "코딩 에이전트용 엔지니어링 스킬 모음(TDD·버그 진단 등)"
+   },
+   {
+    "name": "NousResearch/hermes-agent",
+    "today": 672,
+    "total": 273015,
+    "lang": "Python",
+    "skill": false,
+    "desc": "쓸수록 사용자에게 맞춰 자라는 에이전트"
+   },
+   {
+    "name": "danieldaeschle/rusty-teams",
+    "today": 621,
+    "total": 1854,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "Rust로 만든 빠른 네이티브 마이크로소프트 팀즈 채팅 클라이언트"
+   },
+   {
+    "name": "obra/superpowers",
+    "today": 588,
+    "total": 338501,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "에이전트 스킬 프레임워크이자 소프트웨어 개발 방법론"
+   },
+   {
+    "name": "openai/plugins",
+    "today": 106,
+    "total": 9189,
+    "lang": "JavaScript",
+    "skill": false,
+    "desc": "OpenAI가 공개한 플러그인 모음"
+   },
+   {
+    "name": "shiyu-coder/Kronos",
+    "today": 76,
+    "total": 49448,
+    "lang": "Python",
+    "skill": false,
+    "desc": "금융 시장 데이터를 언어처럼 학습한 파운데이션 모델"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 10개",
+   "items": [
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 4
+    },
+    {
+     "name": "에이전트 스킬",
+     "count": 2
+    },
+    {
+     "name": "AI 앱·모델",
+     "count": 2
+    },
+    {
+     "name": "기타",
+     "count": 2
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 3
+   },
+   {
+    "name": "Rust",
+    "count": 2
+   },
+   {
+    "name": "Shell",
+    "count": 2
+   },
+   {
+    "name": "JavaScript",
+    "count": 2
+   },
+   {
+    "name": "TypeScript",
+    "count": 1
+   }
+  ],
+  "insight": "헤이젠의 오픈소스 AI 영상 편집기 <strong>hyperframes</strong>가 하루 별 3,193개로 1위예요. 레드팀용 자율 해킹 에이전트 Decepticon, Rust로 다시 만든 마인크래프트 horizon이 뒤를 이었고, 스킬 프레임워크 superpowers와 mattpocock/skills도 다시 올라왔어요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 12/16 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Principles of Loop Engineering",
+    "title_ko": "루프 엔지니어링의 원칙",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
+    "discuss": "https://news.ycombinator.com/item?id=50903585",
+    "points": 512,
+    "comments": 332
+   },
+   {
+    "source": "hn",
+    "title": "Go Contributions in the LLM Era",
+    "title_ko": "LLM 시대의 Go 기여 정책",
+    "url": "https://go.dev/blog/llm-era",
+    "discuss": "https://news.ycombinator.com/item?id=50905666",
+    "points": 297,
+    "comments": 97
+   },
+   {
+    "source": "hn",
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "title_ko": "Anthropic·OpenAI SDK 때문에 Go 바이너리가 75MB 커졌다",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "discuss": "https://news.ycombinator.com/item?id=50906767",
+    "points": 158,
+    "comments": 96
+   },
+   {
+    "source": "hn",
+    "title": "Browser in the Agent API",
+    "title_ko": "퍼플렉시티 Agent API에 브라우저 추가",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "discuss": "https://news.ycombinator.com/item?id=50905922",
+    "points": 88,
+    "comments": 53
+   },
+   {
+    "source": "gn",
+    "title": "AI 시대, 스타트업이 채용하는 두 유형의 인재와 사라지는 중간층",
+    "title_ko": "AI 시대, 스타트업이 채용하는 두 유형의 인재와 사라지는 중간층",
+    "url": "https://news.hada.io/topic?id=39018",
+    "discuss": "https://news.hada.io/topic?id=39018",
+    "points": 19,
+    "comments": 0
+   },
+   {
+    "source": "gn",
+    "title": "Show GN: SNAP-STT - GPU 없이 PC·스마트폰·소형 기기에서 동작하는 경량 한국어 음성인식 엔진",
+    "title_ko": "Show GN: SNAP-STT - GPU 없이 PC·스마트폰·소형 기기에서 동작하는 경량 한국어 음성인식 엔진",
+    "url": "https://news.hada.io/topic?id=39017",
+    "discuss": "https://news.hada.io/topic?id=39017",
+    "points": 8,
+    "comments": 1
+   },
+   {
+    "source": "gn",
+    "title": "Baidu Unlimited-SVG - 이미지를 편집 가능한 SVG 코드로 변환하는 AI 모델",
+    "title_ko": "Baidu Unlimited-SVG - 이미지를 편집 가능한 SVG 코드로 변환하는 AI 모델",
+    "url": "https://news.hada.io/topic?id=39015",
+    "discuss": "https://news.hada.io/topic?id=39015",
+    "points": 7,
+    "comments": 0
+   },
+   {
+    "source": "hf",
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "title_ko": "OpenPhysics-Bench: 물리학 최전선에서 AI 자율 연구 측정",
+    "url": "https://huggingface.co/papers/2612.18501",
+    "discuss": "https://huggingface.co/papers/2612.18501",
+    "points": 104,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "title_ko": "ArcheOne-3D: 실제 환경의 어떤 3D 물체든 찾아내기",
+    "url": "https://huggingface.co/papers/2612.19038",
+    "discuss": "https://huggingface.co/papers/2612.19038",
+    "points": 70,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+    "title_ko": "실패 고마워: 틀린 시도로 더 나은 추론 시 탐색",
+    "url": "https://huggingface.co/papers/2612.21487",
+    "discuss": "https://huggingface.co/papers/2612.21487",
+    "points": 43,
+    "comments": 3
+   },
+   {
+    "source": "dev",
+    "title": "The Third Cup: My AI Fixed the Test by Skipping It",
+    "title_ko": "내 AI는 테스트를 건너뛰는 걸로 '고쳤다'",
+    "url": "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5",
+    "discuss": "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5",
+    "points": 61,
+    "comments": 55
+   },
+   {
+    "source": "dev",
+    "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+    "title_ko": "AWS AI SRE에 프롬프트 인젝션 40개를 시험했더니 12개가 통했다",
+    "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+    "discuss": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+    "points": 23,
+    "comments": 24
+   },
+   {
+    "source": "dev",
+    "title": "Building a Software Factory: Full Tutorial",
+    "title_ko": "소프트웨어 공장 만들기 전체 튜토리얼",
+    "url": "https://dev.to/studio1hq/building-a-software-factory-full-tutorial-36kd",
+    "discuss": "https://dev.to/studio1hq/building-a-software-factory-full-tutorial-36kd",
+    "points": 22,
+    "comments": 3
+   }
+  ]
+ },
+ "todo": [
+  "HN '루프 엔지니어링의 원칙'을 읽고 내 Claude 작업 루프에 쓸 만한 원칙 하나 골라 보기",
+  "dev.to 'AI가 테스트를 건너뛰었다' 글을 보고 내 에이전트 지시문에 금지 규칙이 있는지 확인해 보기",
+  "트렌딩 hyperframes로 브리핑 요약 짧은 영상을 만들 수 있을지 README 살펴보기"
+ ],
+ "searchtrend": {
+  "label": "AI 서비스 검색 관심도 · 구글 트렌드 한국 · 최근 7일",
+  "dates": [
+   "12/09",
+   "12/10",
+   "12/11",
+   "12/12",
+   "12/13",
+   "12/14",
+   "12/15",
+   "12/16"
+  ],
+  "keywords": [
+   {
+    "name": "Gemini",
+    "series": [
+     62.5,
+     61.3,
+     55.0,
+     45.0,
+     47.8,
+     59.6,
+     53.8,
+     80.0
+    ],
+    "avg": 58.1
+   },
+   {
+    "name": "Claude",
+    "series": [
+     48.5,
+     49.3,
+     50.8,
+     33.9,
+     35.7,
+     48.3,
+     42.5,
+     66.0
+    ],
+    "avg": 46.9
+   },
+   {
+    "name": "ChatGPT",
+    "series": [
+     43.1,
+     45.5,
+     39.2,
+     34.5,
+     38.0,
+     45.8,
+     43.9,
+     59.0
+    ],
+    "avg": 43.6
+   },
+   {
+    "name": "Grok",
+    "series": [
+     4.5,
+     5.6,
+     4.9,
+     3.5,
+     3.5,
+     4.2,
+     3.8,
+     0.0
+    ],
+    "avg": 3.8
+   },
+   {
+    "name": "Perplexity",
+    "series": [
+     1.2,
+     0.7,
+     0.8,
+     0.2,
+     0.2,
+     0.8,
+     0.8,
+     0.0
+    ],
+    "avg": 0.6
+   }
+  ],
+  "rising": [
+   {
+    "query": "광주 인공 지능 사관학교",
+    "value": 600
+   },
+   {
+    "query": "세종대 인공 지능 데이터 사이언스 학과",
+    "value": 190
+   },
+   {
+    "query": "금융 분야 인공 지능 가이드 라인",
+    "value": 180
+   },
+   {
+    "query": "인공 지능 종류",
+    "value": 100
+   },
+   {
+    "query": "인공 지능 수학",
+    "value": 100
+   }
+  ]
+ },
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/16 09:22 수집",
+  "collected": "12/16 09:22 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "EjcP7B2FyXU",
+      "title": "hayawn day (Prod. hayawn)",
+      "channel": "E.ul - Topic",
+      "subs": 985,
+      "views": 71214,
+      "likes": 3347,
+      "published": "2026-12-13T03:02:38Z",
+      "seconds": 210,
+      "ratio": 72.3,
+      "rank": 1
+     },
+     {
+      "id": "3RZ7cFvPED4",
+      "title": "선수들 참교육 하려고 팀 만들어서 상대로 나온 감독님ㅋㅋ｜SLL EP.11",
+      "channel": "튜브김민교",
+      "subs": 819000,
+      "views": 483727,
+      "likes": 1421,
+      "published": "2026-12-15T04:10:19Z",
+      "seconds": 2631,
+      "ratio": 0.59,
+      "rank": 3
+     },
+     {
+      "id": "8bYeqF9EqN8",
+      "title": "After A Long Time",
+      "channel": "Jung Seung Hwan - Topic",
+      "subs": 47900,
+      "views": 126404,
+      "likes": 773,
+      "published": "2026-12-12T09:05:08Z",
+      "seconds": 264,
+      "ratio": 2.64,
+      "rank": 4
+     },
+     {
+      "id": "d2mNPOkwwdU",
+      "title": "다른 곳에서 이것 좀 올리지 마세요 : 비행타입 하트골드【포켓몬 모든타입 깨기】#5",
+      "channel": "근가놈",
+      "subs": 317000,
+      "views": 351506,
+      "likes": 2565,
+      "published": "2026-12-15T09:00:03Z",
+      "seconds": 2007,
+      "ratio": 1.11,
+      "rank": 6
+     },
+     {
+      "id": "rIYlA2j5WBI",
+      "title": "Unprepared Breakup",
+      "channel": "John Park - Topic",
+      "subs": 6130,
+      "views": 327683,
+      "likes": 1708,
+      "published": "2026-12-12T09:02:32Z",
+      "seconds": 276,
+      "ratio": 53.46,
+      "rank": 7
+     },
+     {
+      "id": "LTMsNzdBwMY",
+      "title": "\"룰러 클라우드가 스크림을 뛴다고?!\" LCK급 멤버 스크림ㄷㄷ｜2026 SLL EP.13",
+      "channel": "저라뎃 JUSTLIKETHAT",
+      "subs": 734000,
+      "views": 312891,
+      "likes": 895,
+      "published": "2026-12-15T06:12:46Z",
+      "seconds": 3318,
+      "ratio": 0.43,
+      "rank": 9
+     },
+     {
+      "id": "tVMc1KoI31k",
+      "title": "Snowball",
+      "channel": "N.Flying - Topic",
+      "subs": 459,
+      "views": 80886,
+      "likes": 1084,
+      "published": "2026-12-14T09:00:24Z",
+      "seconds": 199,
+      "ratio": 176.22,
+      "rank": 10
+     },
+     {
+      "id": "9k7ZLL8J9eM",
+      "title": "상대팀 멘헤라 오게 하는 밴픽 전술, \"BLG식 원딜러\" | 2026 SLL WINTER EP.16",
+      "channel": "스맵",
+      "subs": 275000,
+      "views": 270238,
+      "likes": 789,
+      "published": "2026-12-15T09:02:41Z",
+      "seconds": 2914,
+      "ratio": 0.98,
+      "rank": 12
+     },
+     {
+      "id": "N9GLYpWjN78",
+      "title": "TO MY STAR",
+      "channel": "SKOSHISM - Topic",
+      "subs": 3310,
+      "views": 31503,
+      "likes": 3784,
+      "published": "2026-12-15T09:03:57Z",
+      "seconds": 198,
+      "ratio": 9.52,
+      "rank": 13
+     },
+     {
+      "id": "Zej8JJnlNKs",
+      "title": "🔥이제 3, 4편은 잊어버려라..🔥 \"역대 최악의 범죄자\"로 돌아온다는 다크한 분위기의 시리즈물 《범죄도시 5》 최초 예고편 분석ㄷㄷ (+ 국제시장 2)",
+      "channel": "매드무비 : MadMovie",
+      "subs": 189000,
+      "views": 1745169,
+      "likes": 2508,
+      "published": "2026-12-14T07:05:00Z",
+      "seconds": 627,
+      "ratio": 9.23,
+      "rank": 14
+     }
+    ],
+    "shorts": [
+     {
+      "id": "7pJ9KTuWvpE",
+      "title": "[범죄도시5] 2027년 개봉 확정! 런칭 예고편 1 공개",
+      "channel": "ABOentertainment",
+      "subs": 24600,
+      "views": 556451,
+      "likes": 2656,
+      "published": "2026-12-13T23:00:18Z",
+      "seconds": 31,
+      "ratio": 22.62,
+      "rank": 2
+     },
+     {
+      "id": "tfPPEh8To1o",
+      "title": "[반지의 제왕: 골룸 사냥] 티저 예고편",
+      "channel": "Warner Bros. Korea",
+      "subs": 137000,
+      "views": 1201331,
+      "likes": 7472,
+      "published": "2026-12-14T17:00:31Z",
+      "seconds": 86,
+      "ratio": 8.77,
+      "rank": 5
+     },
+     {
+      "id": "8OKj5R-9u_c",
+      "title": "현혹 | 메인 예고편 | 디즈니+",
+      "channel": "Disney Plus Korea 디즈니 플러스 코리아",
+      "subs": 539000,
+      "views": 555520,
+      "likes": 3681,
+      "published": "2026-12-15T00:00:08Z",
+      "seconds": 119,
+      "ratio": 1.03,
+      "rank": 8
+     },
+     {
+      "id": "Xd3euvJgCPU",
+      "title": "천천히 강렬하게 | 파트 2 예고편 | 넷플릭스",
+      "channel": "Netflix Korea 넷플릭스 코리아",
+      "subs": 3210000,
+      "views": 672979,
+      "likes": 2214,
+      "published": "2026-12-14T00:00:01Z",
+      "seconds": 101,
+      "ratio": 0.21,
+      "rank": 11
+     },
+     {
+      "id": "6aXfyTDQIno",
+      "title": "IU ‘stranger’ Trailer",
+      "channel": "이지금 [IU Official]",
+      "subs": 10400000,
+      "views": 829049,
+      "likes": 35403,
+      "published": "2026-12-13T15:00:03Z",
+      "seconds": 116,
+      "ratio": 0.08,
+      "rank": 17
+     },
+     {
+      "id": "70SH2SkM5Ss",
+      "title": "‘괴물형사’ 마동석 VS ‘5세대 빌런’ 김재영👊 [범죄도시5] 라이트 버전 & 헤비 버전 런칭 예고편 2종 공개 ※2027년 개봉 확정 THE ROUNDUP 5",
+      "channel": "KoreaFilm 코리아필름",
+      "subs": 105000,
+      "views": 133839,
+      "likes": 297,
+      "published": "2026-12-13T23:10:39Z",
+      "seconds": 61,
+      "ratio": 1.27,
+      "rank": 20
+     },
+     {
+      "id": "FVTGhxY0kJw",
+      "title": "3년 만에 마석도가 돌아왔다! '범죄도시5' 예고편 공개 / JTBC 사건반장",
+      "channel": "JTBC News",
+      "subs": 4930000,
+      "views": 40046,
+      "likes": 68,
+      "published": "2026-12-14T20:30:24Z",
+      "seconds": 135,
+      "ratio": 0.01,
+      "rank": 26
+     },
+     {
+      "id": "V-r3dF9LlhU",
+      "title": "Avengers: Doomsday – Thor and Steve vs Doom Fight Scene | Doomsday Trailer",
+      "channel": "timeory",
+      "subs": 205000,
+      "views": 3932872,
+      "likes": 37261,
+      "published": "2026-12-14T20:18:25Z",
+      "seconds": 162,
+      "ratio": 19.18,
+      "rank": 32
+     },
+     {
+      "id": "mw0y2yOx6Jc",
+      "title": "[어벤져스: 둠스데이] 코리아 스페셜 예고편",
+      "channel": "MarvelKorea",
+      "subs": 389000,
+      "views": 1769962,
+      "likes": 10081,
+      "published": "2026-12-10T23:00:08Z",
+      "seconds": 115,
+      "ratio": 4.55,
+      "rank": 35
+     },
+     {
+      "id": "8bdMa1xSPqo",
+      "title": "Ghost Train",
+      "channel": "TRAP CHICK - Topic",
+      "subs": 48,
+      "views": 415860,
+      "likes": 10984,
+      "published": "2026-12-05T10:00:31Z",
+      "seconds": 154,
+      "ratio": 8663.75,
+      "rank": 55
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "mSeXTKI8Dzs",
+      "title": "YoungBoy Never Broke Again - Exit [Official Video]",
+      "channel": "YoungBoy Never Broke Again",
+      "subs": 15900000,
+      "views": 2104238,
+      "likes": 160263,
+      "published": "2026-12-14T22:33:34Z",
+      "seconds": 216,
+      "ratio": 0.13,
+      "rank": 1
+     },
+     {
+      "id": "b3DKeTvPNro",
+      "title": "🔴LIVE | MONDAY Party Games! | Among Us | w/ Cloakzy x John x Winnie x Kona + MORE | #BUNGULATE",
+      "channel": "TheBurntPeanut",
+      "subs": 2240000,
+      "views": 1402869,
+      "likes": 11238,
+      "published": "2026-12-15T07:31:26Z",
+      "seconds": 25893,
+      "ratio": 0.63,
+      "rank": 3
+     },
+     {
+      "id": "uUoSTJjml7c",
+      "title": "GRANDMASTER GOTHAM CHESS.",
+      "channel": "GothamChess",
+      "subs": 9660000,
+      "views": 1270656,
+      "likes": 39553,
+      "published": "2026-12-15T18:01:33Z",
+      "seconds": 2010,
+      "ratio": 0.13,
+      "rank": 6
+     },
+     {
+      "id": "yictJ7koMwM",
+      "title": "PREGÚNTALE",
+      "channel": "Edgar Barrera - Topic",
+      "subs": 52,
+      "views": 237340,
+      "likes": 4856,
+      "published": "2026-12-15T00:05:05Z",
+      "seconds": 214,
+      "ratio": 4564.23,
+      "rank": 7
+     },
+     {
+      "id": "ICA0FzFn1eE",
+      "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+      "channel": "Red Chillies Entertainment",
+      "subs": 14300000,
+      "views": 64274617,
+      "likes": 605240,
+      "published": "2026-12-15T06:45:15Z",
+      "seconds": 225,
+      "ratio": 4.49,
+      "rank": 8
+     },
+     {
+      "id": "-QWacGg1TQ4",
+      "title": "That’s Not My Dad… (FULL GAME)",
+      "channel": "CaseOh",
+      "subs": 11800000,
+      "views": 877106,
+      "likes": 15959,
+      "published": "2026-12-14T23:00:06Z",
+      "seconds": 4155,
+      "ratio": 0.07,
+      "rank": 9
+     },
+     {
+      "id": "IlcmrcOOw0k",
+      "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027",
+      "channel": "Christmas Songs and Carols - Love to Sing",
+      "subs": 3140000,
+      "views": 552221,
+      "likes": 1480,
+      "published": "2026-12-14T12:45:18Z",
+      "seconds": 8495,
+      "ratio": 0.18,
+      "rank": 10
+     },
+     {
+      "id": "aG158cco5Pg",
+      "title": "The Hunt For Gollum - Now You Have My Attention!",
+      "channel": "The Critical Drinker",
+      "subs": 2510000,
+      "views": 1239916,
+      "likes": 41561,
+      "published": "2026-12-15T16:00:38Z",
+      "seconds": 375,
+      "ratio": 0.49,
+      "rank": 11
+     },
+     {
+      "id": "zWbahUuzMvU",
+      "title": "I MADE MY OWN GAME WITH AI..",
+      "channel": "Asmongold TV  ",
+      "subs": 4790000,
+      "views": 1090701,
+      "likes": 53058,
+      "published": "2026-12-15T13:00:39Z",
+      "seconds": 4045,
+      "ratio": 0.23,
+      "rank": 12
+     },
+     {
+      "id": "u-TzjtCCrOU",
+      "title": "Tee Grizzley - Merry Christmas [Official Music Video]",
+      "channel": "Tee Grizzley",
+      "subs": 2890000,
+      "views": 78135,
+      "likes": 5596,
+      "published": "2026-12-15T19:00:10Z",
+      "seconds": 261,
+      "ratio": 0.03,
+      "rank": 13
+     }
+    ],
+    "shorts": [
+     {
+      "id": "xzusELQ8lJU",
+      "title": "The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer",
+      "channel": "Warner Bros.",
+      "subs": 13000000,
+      "views": 13498613,
+      "likes": 305603,
+      "published": "2026-12-14T17:00:32Z",
+      "seconds": 90,
+      "ratio": 1.04,
+      "rank": 2
+     },
+     {
+      "id": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "channel": "Sean Rii",
+      "subs": 376000,
+      "views": 164726,
+      "likes": 5210,
+      "published": "2026-12-11T07:00:11Z",
+      "seconds": 157,
+      "ratio": 0.44,
+      "rank": 4
+     },
+     {
+      "id": "rUDxKRL2MPU",
+      "title": "NARNIA: THE MAGICIAN’S NEPHEW | Official New Trailer | Only in Theaters",
+      "channel": "Netflix",
+      "subs": 34000000,
+      "views": 7903695,
+      "likes": 12218,
+      "published": "2026-12-15T13:00:00Z",
+      "seconds": 160,
+      "ratio": 0.23,
+      "rank": 5
+     },
+     {
+      "id": "v09xsw2LVCg",
+      "title": "The Lord of the Rings: The Hunt for Gollum - Teaser Trailer - Warner Bros. UK & Ireland",
+      "channel": "Warner Bros. UK & Ireland",
+      "subs": 1750000,
+      "views": 534321,
+      "likes": 9130,
+      "published": "2026-12-14T17:00:01Z",
+      "seconds": 103,
+      "ratio": 0.31,
+      "rank": 14
+     },
+     {
+      "id": "RzAFkNLSbg8",
+      "title": "OFF THE GROUND",
+      "channel": "Loe Shimmy - Topic",
+      "subs": 3710,
+      "views": 55543,
+      "likes": 2035,
+      "published": "2026-12-13T10:00:12Z",
+      "seconds": 118,
+      "ratio": 14.97,
+      "rank": 16
+     },
+     {
+      "id": "vRq5f75XuyU",
+      "title": "Marvel Animation's Your Friendly Neighborhood Spider-Man Season 2 | Official Trailer",
+      "channel": "Marvel Entertainment",
+      "subs": 24600000,
+      "views": 4020638,
+      "likes": 91624,
+      "published": "2026-12-14T15:00:17Z",
+      "seconds": 120,
+      "ratio": 0.16,
+      "rank": 17
+     },
+     {
+      "id": "3fv-ICIOc3U",
+      "title": "Narnia: The Magician's Nephew - Official Trailer #2 (2027) Daniel Craig, Meryl Streep, Emma Mackey",
+      "channel": "IGN",
+      "subs": 20100000,
+      "views": 164061,
+      "likes": 1677,
+      "published": "2026-12-15T14:31:46Z",
+      "seconds": 146,
+      "ratio": 0.01,
+      "rank": 23
+     },
+     {
+      "id": "DH3KVpOz_tw",
+      "title": "Mayor of Kingstown | Season 5 Official Trailer | Paramount+",
+      "channel": "Paramount Plus",
+      "subs": 2430000,
+      "views": 558470,
+      "likes": 1405,
+      "published": "2026-12-15T16:00:06Z",
+      "seconds": 86,
+      "ratio": 0.23,
+      "rank": 25
+     },
+     {
+      "id": "AI__QiOQ3l0",
+      "title": "AZ Chike - Lamb Truck Keys (Official Music Video)",
+      "channel": "AZ Chike",
+      "subs": 215000,
+      "views": 31337,
+      "likes": 5294,
+      "published": "2026-12-15T20:00:06Z",
+      "seconds": 164,
+      "ratio": 0.15,
+      "rank": 27
+     },
+     {
+      "id": "y3yvTcrusBo",
+      "title": "The Young People - Teaser Trailer - In Theaters August 20",
+      "channel": "NEON",
+      "subs": 289000,
+      "views": 144801,
+      "likes": 3006,
+      "published": "2026-12-15T17:00:06Z",
+      "seconds": 57,
+      "ratio": 0.5,
+      "rank": 28
+     }
+    ]
+   }
+  }
+ }
+}
