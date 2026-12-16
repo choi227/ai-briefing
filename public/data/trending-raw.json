@@ -1,97 +1,83 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-15 09:20 KST",
+ "fetched": "2026-12-16 09:21 KST",
  "repos": [
   {
+   "name": "BitterSecurity/Decepticon",
+   "today": 1685,
+   "total": 16003,
+   "lang": "Python",
+   "desc": "Autonomous Hacking Agent for Red Team"
+  },
+  {
    "name": "heygen-com/hyperframes",
-   "today": 1514,
-   "total": 104130,
+   "today": 3193,
+   "total": 106700,
    "lang": "TypeScript",
    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
   },
   {
-   "name": "mksglu/context-mode",
-   "today": 1527,
-   "total": 40308,
-   "lang": "JavaScript",
-   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
-  },
-  {
-   "name": "abhinavxd/libredesk",
-   "today": 768,
-   "total": 4958,
-   "lang": "Go",
-   "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
-  },
-  {
-   "name": "horizon-rust/horizon",
-   "today": 85,
-   "total": 12876,
-   "lang": "Rust",
-   "desc": "Minecraft 26.3 rewritten in Rust."
-  },
-  {
-   "name": "openai/skills",
-   "today": 95,
-   "total": 29849,
-   "lang": "Python",
-   "desc": "Skills Catalog for Codex"
-  },
-  {
-   "name": "Alishahryar1/free-claude-code",
-   "today": 496,
-   "total": 80006,
-   "lang": "Python",
-   "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
-  },
-  {
-   "name": "twobirdsfly/Hentai-Park",
-   "today": 3377,
-   "total": 14909,
-   "lang": "TypeScript",
-   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
-  },
-  {
-   "name": "AlexsJones/llmfit",
-   "today": 547,
-   "total": 40741,
-   "lang": "Rust",
-   "desc": "Hundreds of models & providers. One command to find what runs on your hardware."
-  },
-  {
-   "name": "KeygraphHQ/shannon",
-   "today": 673,
-   "total": 54057,
-   "lang": "TypeScript",
-   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
-  },
-  {
    "name": "NousResearch/hermes-agent",
-   "today": 671,
-   "total": 272286,
+   "today": 672,
+   "total": 273015,
    "lang": "Python",
    "desc": "The agent that grows with you"
   },
   {
-   "name": "qbittorrent/qBittorrent",
-   "today": 45,
-   "total": 42597,
-   "lang": "C++",
-   "desc": "qBittorrent BitTorrent client"
+   "name": "horizon-rust/horizon",
+   "today": 1216,
+   "total": 13972,
+   "lang": "Rust",
+   "desc": "Minecraft 26.3 rewritten in Rust."
   },
   {
-   "name": "openai/openai-cookbook",
-   "today": 61,
-   "total": 78116,
-   "lang": "Jupyter Notebook",
-   "desc": "Examples and guides for using the OpenAI API"
+   "name": "twobirdsfly/Hentai-Park",
+   "today": 2654,
+   "total": 17283,
+   "lang": "TypeScript",
+   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
   },
   {
-   "name": "Genymobile/scrcpy",
-   "today": 174,
-   "total": 157779,
-   "lang": "C",
-   "desc": "Display and control your Android device"
+   "name": "obra/superpowers",
+   "today": 588,
+   "total": 338501,
+   "lang": "Shell",
+   "desc": "An agentic skills framework & software development methodology that works."
+  },
+  {
+   "name": "mksglu/context-mode",
+   "today": 968,
+   "total": 41166,
+   "lang": "JavaScript",
+   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+  },
+  {
+   "name": "shiyu-coder/Kronos",
+   "today": 76,
+   "total": 49448,
+   "lang": "Python",
+   "desc": "Kronos: A Foundation Model for the Language of Financial Markets"
+  },
+  {
+   "name": "mattpocock/skills",
+   "today": 953,
+   "total": 348263,
+   "lang": "Shell",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory."
+  },
+  {
+   "name": "danieldaeschle/rusty-teams",
+   "today": 621,
+   "total": 1854,
+   "lang": "Rust",
+   "desc": "A fast, native Microsoft Teams chat client."
+  },
+  {
+   "name": "openai/plugins",
+   "today": 106,
+   "total": 9189,
+   "lang": "JavaScript",
+   "desc": "OpenAI Plugins"
   }
  ]
 }
