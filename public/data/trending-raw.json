@@ -1,83 +1,90 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-16 09:21 KST",
+ "fetched": "2026-12-17 09:20 KST",
  "repos": [
   {
-   "name": "BitterSecurity/Decepticon",
-   "today": 1685,
-   "total": 16003,
-   "lang": "Python",
-   "desc": "Autonomous Hacking Agent for Red Team"
-  },
-  {
-   "name": "heygen-com/hyperframes",
-   "today": 3193,
-   "total": 106700,
-   "lang": "TypeScript",
-   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-  },
-  {
-   "name": "NousResearch/hermes-agent",
-   "today": 672,
-   "total": 273015,
-   "lang": "Python",
-   "desc": "The agent that grows with you"
-  },
-  {
-   "name": "horizon-rust/horizon",
-   "today": 1216,
-   "total": 13972,
-   "lang": "Rust",
-   "desc": "Minecraft 26.3 rewritten in Rust."
-  },
-  {
-   "name": "twobirdsfly/Hentai-Park",
-   "today": 2654,
-   "total": 17283,
-   "lang": "TypeScript",
-   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
-  },
-  {
-   "name": "obra/superpowers",
-   "today": 588,
-   "total": 338501,
-   "lang": "Shell",
-   "desc": "An agentic skills framework & software development methodology that works."
-  },
-  {
-   "name": "mksglu/context-mode",
-   "today": 968,
-   "total": 41166,
+   "name": "openai/plugins",
+   "today": 620,
+   "total": 10077,
    "lang": "JavaScript",
-   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
-  },
-  {
-   "name": "shiyu-coder/Kronos",
-   "today": 76,
-   "total": 49448,
-   "lang": "Python",
-   "desc": "Kronos: A Foundation Model for the Language of Financial Markets"
-  },
-  {
-   "name": "mattpocock/skills",
-   "today": 953,
-   "total": 348263,
-   "lang": "Shell",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   "desc": "OpenAI Plugins"
   },
   {
    "name": "danieldaeschle/rusty-teams",
-   "today": 621,
-   "total": 1854,
+   "today": 825,
+   "total": 2604,
    "lang": "Rust",
    "desc": "A fast, native Microsoft Teams chat client."
   },
   {
-   "name": "openai/plugins",
-   "today": 106,
-   "total": 9189,
-   "lang": "JavaScript",
-   "desc": "OpenAI Plugins"
+   "name": "heygen-com/hyperframes",
+   "today": 2118,
+   "total": 108543,
+   "lang": "TypeScript",
+   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+  },
+  {
+   "name": "shanraisshan/claude-code-best-practice",
+   "today": 753,
+   "total": 71267,
+   "lang": "HTML",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect"
+  },
+  {
+   "name": "mattpocock/skills",
+   "today": 1313,
+   "total": 349572,
+   "lang": "Shell",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory."
+  },
+  {
+   "name": "BitterSecurity/Decepticon",
+   "today": 2614,
+   "total": 17910,
+   "lang": "Python",
+   "desc": "Autonomous Hacking Agent for Red Team"
+  },
+  {
+   "name": "Zaneris/passenger",
+   "today": 523,
+   "total": 1886,
+   "lang": "C#",
+   "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+  },
+  {
+   "name": "horizon-rust/horizon",
+   "today": 1040,
+   "total": 14807,
+   "lang": "Rust",
+   "desc": "Minecraft 26.3 rewritten in Rust."
+  },
+  {
+   "name": "jamwithai/production-agentic-rag-course",
+   "today": 173,
+   "total": 10887,
+   "lang": "Python",
+   "desc": ""
+  },
+  {
+   "name": "vllm-project/vllm-ascend",
+   "today": 6,
+   "total": 3358,
+   "lang": "Python",
+   "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend"
+  },
+  {
+   "name": "aquasecurity/trivy",
+   "today": 48,
+   "total": 40479,
+   "lang": "Go",
+   "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+  },
+  {
+   "name": "gofiber/fiber",
+   "today": 33,
+   "total": 40670,
+   "lang": "Go",
+   "desc": "⚡️ Express inspired web framework written in Go"
   }
  ]
 }
