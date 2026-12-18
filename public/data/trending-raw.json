@@ -1,90 +1,83 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-17 09:20 KST",
+ "fetched": "2026-12-18 09:21 KST",
  "repos": [
   {
    "name": "openai/plugins",
-   "today": 620,
-   "total": 10077,
+   "today": 1248,
+   "total": 11223,
    "lang": "JavaScript",
    "desc": "OpenAI Plugins"
   },
   {
-   "name": "danieldaeschle/rusty-teams",
-   "today": 825,
-   "total": 2604,
-   "lang": "Rust",
-   "desc": "A fast, native Microsoft Teams chat client."
-  },
-  {
-   "name": "heygen-com/hyperframes",
-   "today": 2118,
-   "total": 108543,
-   "lang": "TypeScript",
-   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-  },
-  {
-   "name": "shanraisshan/claude-code-best-practice",
-   "today": 753,
-   "total": 71267,
-   "lang": "HTML",
-   "desc": "from vibe coding to agentic engineering - practice makes claude perfect"
-  },
-  {
    "name": "mattpocock/skills",
-   "today": 1313,
-   "total": 349572,
+   "today": 1347,
+   "total": 350833,
    "lang": "Shell",
    "desc": "Skills for Real Engineers. Straight from my .agents directory."
   },
   {
-   "name": "BitterSecurity/Decepticon",
-   "today": 2614,
-   "total": 17910,
+   "name": "shanraisshan/claude-code-best-practice",
+   "today": 1265,
+   "total": 72493,
+   "lang": "HTML",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect"
+  },
+  {
+   "name": "google-gemini/gemini-skills",
+   "today": 265,
+   "total": 5940,
    "lang": "Python",
-   "desc": "Autonomous Hacking Agent for Red Team"
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions"
   },
   {
-   "name": "Zaneris/passenger",
-   "today": 523,
-   "total": 1886,
-   "lang": "C#",
-   "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
-  },
-  {
-   "name": "horizon-rust/horizon",
-   "today": 1040,
-   "total": 14807,
+   "name": "danieldaeschle/rusty-teams",
+   "today": 670,
+   "total": 3055,
    "lang": "Rust",
-   "desc": "Minecraft 26.3 rewritten in Rust."
+   "desc": "A fast, native Microsoft Teams chat client."
   },
   {
-   "name": "jamwithai/production-agentic-rag-course",
-   "today": 173,
-   "total": 10887,
-   "lang": "Python",
-   "desc": ""
+   "name": "gofiber/fiber",
+   "today": 385,
+   "total": 40969,
+   "lang": "Go",
+   "desc": "⚡️ Express inspired web framework written in Go"
   },
   {
-   "name": "vllm-project/vllm-ascend",
-   "today": 6,
-   "total": 3358,
+   "name": "commaai/openpilot",
+   "today": 218,
+   "total": 65313,
    "lang": "Python",
-   "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend"
+   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
   },
   {
    "name": "aquasecurity/trivy",
-   "today": 48,
-   "total": 40479,
+   "today": 369,
+   "total": 40804,
    "lang": "Go",
    "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
   },
   {
-   "name": "gofiber/fiber",
-   "today": 33,
-   "total": 40670,
-   "lang": "Go",
-   "desc": "⚡️ Express inspired web framework written in Go"
+   "name": "Zaneris/passenger",
+   "today": 386,
+   "total": 2151,
+   "lang": "C#",
+   "desc": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use."
+  },
+  {
+   "name": "BitterSecurity/Decepticon",
+   "today": 1419,
+   "total": 19166,
+   "lang": "Python",
+   "desc": "Autonomous Hacking Agent for Red Team"
+  },
+  {
+   "name": "obra/superpowers",
+   "today": 571,
+   "total": 339776,
+   "lang": "Shell",
+   "desc": "An agentic skills framework & software development methodology that works."
   }
  ]
 }
