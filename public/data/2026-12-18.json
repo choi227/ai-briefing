@@ -1,0 +1,962 @@
+{
+ "date": "2026-12-18",
+ "issue": 30,
+ "weekday": "금",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 연구",
+  "title": "Anthropic 'Claude Conjectures' 공개… Claude가 찾은 생물학 가설 수백 개, 검증에 최대 1억 달러 지원",
+  "body": "Anthropic 분자생물학팀과 Claude 에이전트가 약 두 달 동안 공개 유전체 데이터를 분석해 발견 후보 수만 개를 만들었어요. 그중 근거가 강하지만 실험으로 확인되진 않은 수백 개를 '추측(conjecture)' 목록으로 공개했어요. 과학자가 하나를 맡아 검증하면 현금 12만 달러와 Claude 크레딧 10만 달러를 받고, 전체 지원 한도는 최대 1억 달러예요. Anthropic 연구실은 이미 4개에 대해 예비 근거를 얻었다고 해요(회사 발표 기준).",
+  "figures": [
+   {
+    "value": "최대 1억 달러",
+    "label": "검증 연구 지원 총액"
+   },
+   {
+    "value": "수백 개",
+    "label": "공개된 생물학 추측"
+   },
+   {
+    "value": "12만 달러",
+    "label": "과제당 초기 현금 지원"
+   }
+  ],
+  "source": {
+   "name": "Anthropic",
+   "url": "https://www.anthropic.com/conjectures"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/17 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": 4.1
+   },
+   {
+    "name": "S&P 500",
+    "change": 3.2
+   },
+   {
+    "name": "다우",
+    "change": 2.2
+   }
+  ],
+  "note": "엔비디아가 11.8% 오르며 AI주가 크게 반등했어요. 트럼프·시진핑이 칩 협력에 합의했다는 보도와 Anthropic에 대한 은행권의 긍정적 분석이 영향을 줬다고 해요.",
+  "source": {
+   "name": "Oninvest",
+   "url": "https://en.oninvest.com/article/u-s-stocks-posted-their-strongest-gain-in-nearly-a-month-since-huang-returned-to-nvidia"
+  }
+ },
+ "oneline": {
+  "text": "AI 회사들에 큰돈이 몰린 날이에요. 데이터브릭스·피지컬 인텔리전스가 대규모 투자를 받았고, 나스닥은 4% 넘게 올랐어요.",
+  "tags": [
+   "#ClaudeConjectures",
+   "#Mistral5",
+   "#데이터브릭스",
+   "#Cline"
+  ]
+ },
+ "news": [
+  {
+   "cat": "model",
+   "featured": true,
+   "title": "미스트랄 'Mistral 5 Nano·Flash' 공개… 엔비디아와 함께 만든 오픈 가중치 모델",
+   "summary": "Nano는 전체 950억(활성 70억), Flash는 4,220억(활성 240억) 파라미터예요. Artificial Analysis 지능 지수에서 Flash 40.4, Nano 35.6점이고, Nano는 GPU 한 장으로 돌아간다고 해요(회사 발표 기준). 큰 돈을 버는 곳이 아니면 무료로 쓸 수 있는 수정 MIT 라이선스이고, 가중치는 허깅페이스에 있어요.",
+   "source": "Mistral AI",
+   "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+   "cat": "invest",
+   "featured": true,
+   "title": "데이터브릭스, 기업가치 2,360억 달러에 40억 달러 유치… 연환산 매출 80억 달러",
+   "summary": "TPG가 주도했고 JP모건 자산운용, T. 로웨 프라이스 등이 함께했어요. 3분기 매출 성장률은 전년보다 70% 넘었어요. 돈은 기업 업무 자율 에이전트 Genie와 데이터·업무 과정을 AI 에이전트에 잇는 Unity Ontology에 쓰고, Unity Ontology는 오픈소스로 풀어요.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation"
+  },
+  {
+   "cat": "startup",
+   "title": "리플릿, 오픈소스 코딩 에이전트 'Cline' 인수",
+   "summary": "리플릿의 네 번째이자 가장 큰 인수예요. Cline은 1,500만 번 넘게 내려받아졌고 하루 사용자가 10만 명이 넘어요(리플릿 발표 기준). Apache 2.0 오픈소스는 유지하지만 신규 가입은 막혔고, 기존 크레딧·구독은 2027년 1월 15일까지 쓸 수 있어요.",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/"
+  },
+  {
+   "cat": "invest",
+   "title": "로봇 AI '피지컬 인텔리전스', 기업가치 206억 달러에 15억 달러 넘게 유치",
+   "summary": "로이터 보도에 따르면 Avenir와 Lux Capital이 주도했고, 누적 투자는 35억 달러가 넘어요. 새 로봇 파운데이션 모델 π1은 한 번에 6분 53초짜리 작업을 해내 이전 π0.7(39초)보다 훨씬 길게 버텼다고 해요.",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/physical-intelligence-raises-more-than-1-5b-at-20-6b-valuation/"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 11개 · 12/18 09:21 수집",
+  "repos": [
+   {
+    "name": "BitterSecurity/Decepticon",
+    "today": 1419,
+    "total": 19166,
+    "lang": "Python",
+    "skill": false,
+    "desc": "레드팀용 자율 해킹 에이전트"
+   },
+   {
+    "name": "mattpocock/skills",
+    "today": 1347,
+    "total": 350833,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "코딩 에이전트용 엔지니어링 스킬 모음(TDD·버그 진단 등)"
+   },
+   {
+    "name": "shanraisshan/claude-code-best-practice",
+    "today": 1265,
+    "total": 72493,
+    "lang": "HTML",
+    "skill": true,
+    "desc": "바이브 코딩에서 에이전트 엔지니어링까지, Claude Code 모범 사례 모음"
+   },
+   {
+    "name": "openai/plugins",
+    "today": 1248,
+    "total": 11223,
+    "lang": "JavaScript",
+    "skill": false,
+    "desc": "OpenAI가 공개한 플러그인 모음"
+   },
+   {
+    "name": "danieldaeschle/rusty-teams",
+    "today": 670,
+    "total": 3055,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "Rust로 만든 빠른 네이티브 마이크로소프트 팀즈 채팅 클라이언트"
+   },
+   {
+    "name": "obra/superpowers",
+    "today": 571,
+    "total": 339776,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "에이전트 스킬 프레임워크이자 소프트웨어 개발 방법론"
+   },
+   {
+    "name": "Zaneris/passenger",
+    "today": 386,
+    "total": 2151,
+    "lang": "C#",
+    "skill": false,
+    "desc": "Avalonia로 만든 C#·.NET용 오픈소스 IDE"
+   },
+   {
+    "name": "gofiber/fiber",
+    "today": 385,
+    "total": 40969,
+    "lang": "Go",
+    "skill": false,
+    "desc": "Express에서 영감을 받은 Go 웹 프레임워크"
+   },
+   {
+    "name": "aquasecurity/trivy",
+    "today": 369,
+    "total": 40804,
+    "lang": "Go",
+    "skill": false,
+    "desc": "컨테이너·쿠버네티스의 취약점·설정 오류·비밀값을 찾는 보안 스캐너"
+   },
+   {
+    "name": "google-gemini/gemini-skills",
+    "today": 265,
+    "total": 5940,
+    "lang": "Python",
+    "skill": true,
+    "desc": "구글이 공개한 Gemini API·SDK·에이전트용 스킬 모음"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 11개",
+   "items": [
+    {
+     "name": "에이전트 스킬",
+     "count": 4
+    },
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 2
+    },
+    {
+     "name": "보안",
+     "count": 2
+    },
+    {
+     "name": "기타",
+     "count": 3
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 3
+   },
+   {
+    "name": "Shell",
+    "count": 2
+   },
+   {
+    "name": "Go",
+    "count": 2
+   },
+   {
+    "name": "JavaScript",
+    "count": 1
+   },
+   {
+    "name": "HTML",
+    "count": 1
+   },
+   {
+    "name": "Rust",
+    "count": 1
+   },
+   {
+    "name": "C#",
+    "count": 1
+   }
+  ],
+  "insight": "자율 해킹 에이전트 <strong>Decepticon</strong>이 이틀 연속 1위(하루 별 1,419개)예요. mattpocock/skills, Claude Code 모범 사례, superpowers에 구글의 gemini-skills까지 에이전트 스킬 저장소가 4개나 올라왔어요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 12/18 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Mistral 5 Nano and Flash",
+    "title_ko": "미스트랄 5 Nano·Flash 공개",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "discuss": "https://news.ycombinator.com/item?id=50940325",
+    "points": 875,
+    "comments": 237
+   },
+   {
+    "source": "hn",
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "title_ko": "잘 가 Electron: opencode가 Rune으로 데스크톱·웹 전환",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "discuss": "https://news.ycombinator.com/item?id=50936753",
+    "points": 782,
+    "comments": 448
+   },
+   {
+    "source": "hn",
+    "title": "Claude Conjectures",
+    "title_ko": "Claude Conjectures: Claude가 찾은 생물학 가설 목록",
+    "url": "https://www.anthropic.com/conjectures",
+    "discuss": "https://news.ycombinator.com/item?id=50938868",
+    "points": 450,
+    "comments": 260
+   },
+   {
+    "source": "hn",
+    "title": "Go 1.28 Release Candidate is released",
+    "title_ko": "Go 1.28 릴리스 후보 공개",
+    "url": "https://go.dev/doc/go1.28",
+    "discuss": "https://news.ycombinator.com/item?id=50938897",
+    "points": 162,
+    "comments": 68
+   },
+   {
+    "source": "gn",
+    "title": "풀 리퀘스트를 없애고 장점만 남기기",
+    "title_ko": "풀 리퀘스트를 없애고 장점만 남기기",
+    "url": "https://news.hada.io/topic?id=39149",
+    "discuss": "https://news.hada.io/topic?id=39149",
+    "points": 12,
+    "comments": 1
+   },
+   {
+    "source": "gn",
+    "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+    "title_ko": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+    "url": "https://news.hada.io/topic?id=39150",
+    "discuss": "https://news.hada.io/topic?id=39150",
+    "points": 9,
+    "comments": 4
+   },
+   {
+    "source": "gn",
+    "title": "설레지 않는 가중치는 버리세요 - LLM을 미세 조정하는 삭제 튜닝",
+    "title_ko": "설레지 않는 가중치는 버리세요 - LLM을 미세 조정하는 삭제 튜닝",
+    "url": "https://news.hada.io/topic?id=39137",
+    "discuss": "https://news.hada.io/topic?id=39137",
+    "points": 5,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+    "title_ko": "Embodied-SafeWorld: 사람 중심 로봇 AI 안전성 벤치마크",
+    "url": "https://huggingface.co/papers/2612.21936",
+    "discuss": "https://huggingface.co/papers/2612.21936",
+    "points": 192,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+    "title_ko": "지금 뭐가 중요할까? 여러 턴 대화에서 AI 주의가 어긋나는 문제",
+    "url": "https://huggingface.co/papers/2612.11568",
+    "discuss": "https://huggingface.co/papers/2612.11568",
+    "points": 98,
+    "comments": 2
+   },
+   {
+    "source": "hf",
+    "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "title_ko": "시행착오를 넘어: 믿을 만한 멀티모달 영상 생성",
+    "url": "https://huggingface.co/papers/2612.25958",
+    "discuss": "https://huggingface.co/papers/2612.25958",
+    "points": 54,
+    "comments": 1
+   },
+   {
+    "source": "dev",
+    "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
+    "title_ko": "무료 챗봇을 여러 파일 코드베이스에 쓰는 법",
+    "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+    "discuss": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+    "points": 58,
+    "comments": 9
+   },
+   {
+    "source": "dev",
+    "title": "I ran an AI support bot on a local model (here's what broke)",
+    "title_ko": "로컬 모델로 AI 상담 봇을 돌려 봤더니 깨진 것들",
+    "url": "https://dev.to/nathan_tarbert/i-ran-an-ai-support-bot-on-a-local-model-heres-what-broke-2j91",
+    "discuss": "https://dev.to/nathan_tarbert/i-ran-an-ai-support-bot-on-a-local-model-heres-what-broke-2j91",
+    "points": 24,
+    "comments": 13
+   },
+   {
+    "source": "dev",
+    "title": "The Page Had Instructions I Couldn't See. Would Your Agent Read Them?",
+    "title_ko": "페이지에 보이지 않는 지시문이 있었다, 내 에이전트는 읽을까?",
+    "url": "https://dev.to/deavgprime/the-page-had-instructions-i-couldnt-see-would-your-agent-read-them-39ai",
+    "discuss": "https://dev.to/deavgprime/the-page-had-instructions-i-couldnt-see-would-your-agent-read-them-39ai",
+    "points": 18,
+    "comments": 9
+   }
+  ]
+ },
+ "todo": [
+  "Claude Conjectures 목록에서 흥미로운 추측 하나 골라 무슨 뜻인지 Claude에게 쉽게 설명받아 보기",
+  "트렌딩 gemini-skills와 mattpocock/skills의 스킬 구성을 비교해 보기",
+  "dev.to '보이지 않는 지시문' 글을 읽고 내 에이전트의 프롬프트 인젝션 대비를 점검해 보기"
+ ],
+ "searchtrend": {
+  "label": "AI 서비스 검색 관심도 · 구글 트렌드 한국 · 최근 7일",
+  "dates": [
+   "12/11",
+   "12/12",
+   "12/13",
+   "12/14",
+   "12/15",
+   "12/16",
+   "12/17",
+   "12/18"
+  ],
+  "keywords": [
+   {
+    "name": "Gemini",
+    "series": [
+     58.2,
+     47.7,
+     50.2,
+     62.6,
+     65.0,
+     62.2,
+     64.0,
+     92.0
+    ],
+    "avg": 62.7
+   },
+   {
+    "name": "Claude",
+    "series": [
+     54.0,
+     35.5,
+     37.7,
+     51.2,
+     50.9,
+     47.1,
+     45.2,
+     78.0
+    ],
+    "avg": 50.0
+   },
+   {
+    "name": "ChatGPT",
+    "series": [
+     41.2,
+     36.7,
+     40.5,
+     48.1,
+     52.3,
+     52.1,
+     49.3,
+     74.0
+    ],
+    "avg": 49.3
+   },
+   {
+    "name": "Grok",
+    "series": [
+     5.1,
+     4.2,
+     3.5,
+     4.2,
+     4.9,
+     4.0,
+     4.7,
+     7.0
+    ],
+    "avg": 4.7
+   },
+   {
+    "name": "Perplexity",
+    "series": [
+     1.3,
+     0.3,
+     0.2,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "avg": 0.7
+   }
+  ],
+  "rising": [
+   {
+    "query": "광주 인공 지능 사관학교",
+    "value": 8600
+   },
+   {
+    "query": "처음 만나는 인공 지능 연습 문제",
+    "value": 4250
+   },
+   {
+    "query": "세종대 인공 지능 데이터 사이언스 학과",
+    "value": 650
+   },
+   {
+    "query": "인공 지능 종류",
+    "value": 130
+   },
+   {
+    "query": "인공 지능 바둑",
+    "value": 130
+   }
+  ]
+ },
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/18 09:22 수집",
+  "collected": "12/18 09:22 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "4dSnwp8xnGs",
+      "title": "≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리",
+      "channel": "무비띵크_Movie Think",
+      "subs": 632000,
+      "views": 1511644,
+      "likes": 12494,
+      "published": "2026-12-16T12:23:12Z",
+      "seconds": 1479,
+      "ratio": 2.39,
+      "rank": 2
+     },
+     {
+      "id": "nuLEVjwp480",
+      "title": "\"우린 여기서 이런 선택을 해버려\", 모든 팀들이 피하고 싶어했던 대처 불가능한 밴픽  | 2026 SLL WINTER 8강",
+      "channel": "스맵",
+      "subs": 276000,
+      "views": 463184,
+      "likes": 1497,
+      "published": "2026-12-17T05:55:41Z",
+      "seconds": 4256,
+      "ratio": 1.68,
+      "rank": 3
+     },
+     {
+      "id": "TGPA37jWtJg",
+      "title": "참을 수 없는 건 이별뿐이라서",
+      "channel": "Lee yoon hee - Topic",
+      "subs": 3,
+      "views": 386321,
+      "likes": 2266,
+      "published": "2026-12-13T03:03:04Z",
+      "seconds": 236,
+      "ratio": 128773.67,
+      "rank": 4
+     },
+     {
+      "id": "ibtTzRW3XH0",
+      "title": "감독님이 허락한 배설 전용 선수..｜SLL EP.13",
+      "channel": "튜브김민교",
+      "subs": 820000,
+      "views": 346074,
+      "likes": 1220,
+      "published": "2026-12-17T12:42:48Z",
+      "seconds": 2249,
+      "ratio": 0.42,
+      "rank": 6
+     },
+     {
+      "id": "6qz_nkDlcQo",
+      "title": "Irreplaceable",
+      "channel": "Stray Kids - Topic",
+      "subs": 71500,
+      "views": 136450,
+      "likes": 12737,
+      "published": "2026-12-17T05:02:52Z",
+      "seconds": 187,
+      "ratio": 1.91,
+      "rank": 7
+     },
+     {
+      "id": "zrTOztpL0F0",
+      "title": "\"오더 클래스가 다르다...\" 롤도사 듀로 등장 ㄷㄷㄷ｜2026 SLL EP.15",
+      "channel": "저라뎃 JUSTLIKETHAT",
+      "subs": 734000,
+      "views": 224739,
+      "likes": 800,
+      "published": "2026-12-17T12:14:55Z",
+      "seconds": 3566,
+      "ratio": 0.31,
+      "rank": 9
+     },
+     {
+      "id": "kqW00xucSkU",
+      "title": "Words I Didn′t Mean",
+      "channel": "RYU MIN HEE - Topic",
+      "subs": 1380,
+      "views": 222649,
+      "likes": 4923,
+      "published": "2026-12-14T09:00:19Z",
+      "seconds": 202,
+      "ratio": 161.34,
+      "rank": 10
+     },
+     {
+      "id": "BgL4UBmyLbg",
+      "title": "자기가 죽여놓고 웃고 있어요",
+      "channel": "괴물쥐 유튜브",
+      "subs": 1210000,
+      "views": 629392,
+      "likes": 1845,
+      "published": "2026-12-16T14:01:01Z",
+      "seconds": 1946,
+      "ratio": 0.52,
+      "rank": 12
+     },
+     {
+      "id": "wMGpj3HZjHE",
+      "title": "ILLIT (아일릿) ‘체포하겠어 (You’re Under Arrest)’ @TBS「CDTV LIVE! LIVE!」",
+      "channel": "ILLIT",
+      "subs": 8220000,
+      "views": 2336031,
+      "likes": 33431,
+      "published": "2026-12-16T11:00:00Z",
+      "seconds": 185,
+      "ratio": 0.28,
+      "rank": 13
+     },
+     {
+      "id": "M9uKlxS0uKg",
+      "title": "마딱이 기강다지기",
+      "channel": "랄로",
+      "subs": 1330000,
+      "views": 813141,
+      "likes": 3406,
+      "published": "2026-12-16T09:20:37Z",
+      "seconds": 1794,
+      "ratio": 0.61,
+      "rank": 15
+     }
+    ],
+    "shorts": [
+     {
+      "id": "R7cHKQ2rw7w",
+      "title": "Good night (Feat. ASH ISLAND)",
+      "channel": "BE'O - Topic",
+      "subs": 8520,
+      "views": 176532,
+      "likes": 1514,
+      "published": "2026-12-16T09:04:16Z",
+      "seconds": 160,
+      "ratio": 20.72,
+      "rank": 1
+     },
+     {
+      "id": "7pJ9KTuWvpE",
+      "title": "[범죄도시5] 2027년 개봉 확정! 런칭 예고편 1 공개",
+      "channel": "ABOentertainment",
+      "subs": 24600,
+      "views": 606936,
+      "likes": 2803,
+      "published": "2026-12-13T23:00:18Z",
+      "seconds": 31,
+      "ratio": 24.67,
+      "rank": 5
+     },
+     {
+      "id": "08iDYeocz3k",
+      "title": "[어벤져스: 둠스데이] 둠의 위협에 맞서는 비장한 결집",
+      "channel": "MarvelKorea",
+      "subs": 390000,
+      "views": 249579,
+      "likes": 1261,
+      "published": "2026-12-16T09:00:33Z",
+      "seconds": 40,
+      "ratio": 0.64,
+      "rank": 8
+     },
+     {
+      "id": "8OKj5R-9u_c",
+      "title": "현혹 | 메인 예고편 | 디즈니+",
+      "channel": "Disney Plus Korea 디즈니 플러스 코리아",
+      "subs": 539000,
+      "views": 1356472,
+      "likes": 5231,
+      "published": "2026-12-15T00:00:08Z",
+      "seconds": 119,
+      "ratio": 2.52,
+      "rank": 11
+     },
+     {
+      "id": "tfPPEh8To1o",
+      "title": "[반지의 제왕: 골룸 사냥] 티저 예고편",
+      "channel": "Warner Bros. Korea",
+      "subs": 138000,
+      "views": 1587503,
+      "likes": 8750,
+      "published": "2026-12-14T17:00:31Z",
+      "seconds": 86,
+      "ratio": 11.5,
+      "rank": 14
+     },
+     {
+      "id": "pYhbFj-nMuA",
+      "title": "Love isn't a weapon",
+      "channel": "Yountoven - Topic",
+      "subs": 2020,
+      "views": 138167,
+      "likes": 8102,
+      "published": "2026-12-14T09:04:21Z",
+      "seconds": 162,
+      "ratio": 68.4,
+      "rank": 16
+     },
+     {
+      "id": "Xd3euvJgCPU",
+      "title": "천천히 강렬하게 | 파트 2 예고편 | 넷플릭스",
+      "channel": "Netflix Korea 넷플릭스 코리아",
+      "subs": 3210000,
+      "views": 887151,
+      "likes": 2577,
+      "published": "2026-12-14T00:00:01Z",
+      "seconds": 101,
+      "ratio": 0.28,
+      "rank": 17
+     },
+     {
+      "id": "8cJ_N9AY62w",
+      "title": "[어벤져스 : 잼스데이] 스페셜 예고편",
+      "channel": "쇼츠타임 Shorts Time",
+      "subs": 77200,
+      "views": 77928,
+      "likes": 1235,
+      "published": "2026-12-16T18:38:06Z",
+      "seconds": 63,
+      "ratio": 1.01,
+      "rank": 23
+     },
+     {
+      "id": "6aXfyTDQIno",
+      "title": "IU ‘stranger’ Trailer",
+      "channel": "이지금 [IU Official]",
+      "subs": 10400000,
+      "views": 931853,
+      "likes": 37446,
+      "published": "2026-12-13T15:00:03Z",
+      "seconds": 116,
+      "ratio": 0.09,
+      "rank": 26
+     },
+     {
+      "id": "qP20M0X2JyE",
+      "title": "blueberryclub - youngboi (feat. LEY) (Official Lyrics Video)",
+      "channel": "blueberryclub",
+      "subs": 473,
+      "views": 4039,
+      "likes": null,
+      "published": "2026-12-12T03:05:43Z",
+      "seconds": 152,
+      "ratio": 8.54,
+      "rank": 32
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "Dvmn4istSNQ",
+      "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026 🎅 Christmas Songs Playlist",
+      "channel": "Christmas Songs and Carols - Love to Sing",
+      "subs": 3150000,
+      "views": 1418469,
+      "likes": 3490,
+      "published": "2026-12-16T14:15:20Z",
+      "seconds": 10606,
+      "ratio": 0.45,
+      "rank": 1
+     },
+     {
+      "id": "7hPAIutpPJI",
+      "title": "We Played A Game About Shoveling Snow...",
+      "channel": "SMii7Y",
+      "subs": 9160000,
+      "views": 2158435,
+      "likes": 65004,
+      "published": "2026-12-16T20:13:24Z",
+      "seconds": 1675,
+      "ratio": 0.24,
+      "rank": 3
+     },
+     {
+      "id": "NtvF_KPUU-Y",
+      "title": "Kodak Black - Picture Me [Official Music Video]",
+      "channel": "Kodak Black",
+      "subs": 10000000,
+      "views": 259427,
+      "likes": 23531,
+      "published": "2026-12-17T18:52:53Z",
+      "seconds": 193,
+      "ratio": 0.03,
+      "rank": 4
+     },
+     {
+      "id": "mTolQeOISoA",
+      "title": "Was Rockstar Lying About GTA6's Rooftops and Alleys?",
+      "channel": "Any Austin",
+      "subs": 1710000,
+      "views": 2933764,
+      "likes": 62269,
+      "published": "2026-12-16T21:33:24Z",
+      "seconds": 1638,
+      "ratio": 1.72,
+      "rank": 6
+     },
+     {
+      "id": "Y0bN8UsiWrc",
+      "title": "BIRTH to DEATH of a SQUISHY DUMPLING in Minecraft!",
+      "channel": "Cash",
+      "subs": 11900000,
+      "views": 348786,
+      "likes": 3176,
+      "published": "2026-12-17T15:00:40Z",
+      "seconds": 1183,
+      "ratio": 0.03,
+      "rank": 11
+     },
+     {
+      "id": "HsJEpOH20SU",
+      "title": "O Holy Night 🎄 | Beautiful Irish Celtic Christmas Carol | Gaelic Whispers",
+      "channel": "Gaelic Whispers",
+      "subs": 5290,
+      "views": 113090,
+      "likes": 1138,
+      "published": "2026-12-14T09:17:58Z",
+      "seconds": 359,
+      "ratio": 21.38,
+      "rank": 12
+     },
+     {
+      "id": "H0XZ8xHLvQg",
+      "title": "No More Seats…",
+      "channel": "CaseOh",
+      "subs": 11900000,
+      "views": 654561,
+      "likes": 12837,
+      "published": "2026-12-16T23:00:26Z",
+      "seconds": 4990,
+      "ratio": 0.06,
+      "rank": 14
+     },
+     {
+      "id": "yiCVIT5q3Uw",
+      "title": "Stray Kids \"Irreplaceable\" M/V",
+      "channel": "JYP Entertainment",
+      "subs": 32300000,
+      "views": 8507264,
+      "likes": 321566,
+      "published": "2026-12-17T05:00:01Z",
+      "seconds": 270,
+      "ratio": 0.26,
+      "rank": 15
+     },
+     {
+      "id": "iCNepqUaRlo",
+      "title": "🔴LIVE | ABIOTIC FACTOR | FIRST TIME PLAYING | Winnie x HutchMF | WACKADOODLE WEDNESDAY | #BUNGULATE",
+      "channel": "TheBurntPeanut",
+      "subs": 2250000,
+      "views": 1230274,
+      "likes": 8586,
+      "published": "2026-12-17T07:48:33Z",
+      "seconds": 26944,
+      "ratio": 0.55,
+      "rank": 17
+     },
+     {
+      "id": "fOZqppr_dnY",
+      "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs",
+      "channel": "Christmas Winter Melodies",
+      "subs": 1990,
+      "views": 58598,
+      "likes": 181,
+      "published": "2026-12-17T09:00:45Z",
+      "seconds": 7388,
+      "ratio": 29.45,
+      "rank": 18
+     }
+    ],
+    "shorts": [
+     {
+      "id": "U5C6_AITC8I",
+      "title": "AMP 7 DAYS OF CHRISTMAS | Official Trailer",
+      "channel": "Kai Cenat Live",
+      "subs": 17200000,
+      "views": 210620,
+      "likes": 9345,
+      "published": "2026-12-17T19:27:40Z",
+      "seconds": 78,
+      "ratio": 0.01,
+      "rank": 2
+     },
+     {
+      "id": "UYVF-4ZTXFw",
+      "title": "PLAY HOUSE - Official Trailer [HD] - Only In Theaters April 2",
+      "channel": "Focus Features",
+      "subs": 1100000,
+      "views": 1438361,
+      "likes": 1413,
+      "published": "2026-12-17T16:00:01Z",
+      "seconds": 120,
+      "ratio": 1.31,
+      "rank": 5
+     },
+     {
+      "id": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "channel": "Sean Rii",
+      "subs": 377000,
+      "views": 243237,
+      "likes": 6139,
+      "published": "2026-12-11T07:00:11Z",
+      "seconds": 157,
+      "ratio": 0.65,
+      "rank": 7
+     },
+     {
+      "id": "BebPcLANCgg",
+      "title": "PLAY HOUSE | Official Trailer",
+      "channel": "Blumhouse",
+      "subs": 265000,
+      "views": 357327,
+      "likes": null,
+      "published": "2026-12-17T16:01:27Z",
+      "seconds": 105,
+      "ratio": 1.35,
+      "rank": 8
+     },
+     {
+      "id": "eHeZ354hKsE",
+      "title": "FUERZA REGIDA - SUZUKI (FROM GTAVI: THE ALBUM) [OFFICIAL VIDEO]",
+      "channel": "FUERZA REGIDA",
+      "subs": 7390000,
+      "views": 947319,
+      "likes": 22976,
+      "published": "2026-12-17T01:00:08Z",
+      "seconds": 115,
+      "ratio": 0.13,
+      "rank": 9
+     },
+     {
+      "id": "M6yf0So6L34",
+      "title": "Winterfest 2026 | Gameplay Trailer",
+      "channel": "Fortnite",
+      "subs": 13900000,
+      "views": 207950,
+      "likes": 7200,
+      "published": "2026-12-17T11:00:27Z",
+      "seconds": 39,
+      "ratio": 0.01,
+      "rank": 10
+     },
+     {
+      "id": "SLiWA0DIMQw",
+      "title": "JUMANJI: OPEN WORLD - Final Trailer (4K)",
+      "channel": "Sony Pictures Entertainment",
+      "subs": 8300000,
+      "views": 296603,
+      "likes": 6365,
+      "published": "2026-12-17T17:10:38Z",
+      "seconds": 98,
+      "ratio": 0.04,
+      "rank": 13
+     },
+     {
+      "id": "rUDxKRL2MPU",
+      "title": "NARNIA: THE MAGICIAN’S NEPHEW | Official New Trailer | Only in Theaters",
+      "channel": "Netflix",
+      "subs": 34000000,
+      "views": 38480885,
+      "likes": 19518,
+      "published": "2026-12-15T13:00:00Z",
+      "seconds": 160,
+      "ratio": 1.13,
+      "rank": 16
+     },
+     {
+      "id": "p4SjKIOs9-Q",
+      "title": "OFFICIAL TRAILER — The Rookie Season 9 | Premieres Jan 6 on ABC and Stream on Hulu",
+      "channel": "ABC",
+      "subs": 3320000,
+      "views": 2544004,
+      "likes": 9027,
+      "published": "2026-12-16T18:02:43Z",
+      "seconds": 116,
+      "ratio": 0.77,
+      "rank": 19
+     },
+     {
+      "id": "xxscwO4JyFQ",
+      "title": "Dada Trailer | NBK | Kajal Aggarwal | Manchu Manoj | Gopichandh Malineni | Thaman",
+      "channel": "Vriddhi Cinemas",
+      "subs": 192000,
+      "views": 10311785,
+      "likes": 95894,
+      "published": "2026-12-16T13:52:01Z",
+      "seconds": 157,
+      "ratio": 53.71,
+      "rank": 22
+     }
+    ]
+   }
+  }
+ }
+}
