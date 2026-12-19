@@ -1,83 +1,97 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-18 09:21 KST",
+ "fetched": "2026-12-19 09:21 KST",
  "repos": [
   {
-   "name": "openai/plugins",
-   "today": 1248,
-   "total": 11223,
-   "lang": "JavaScript",
-   "desc": "OpenAI Plugins"
-  },
-  {
    "name": "mattpocock/skills",
-   "today": 1347,
-   "total": 350833,
+   "today": 1243,
+   "total": 352035,
    "lang": "Shell",
    "desc": "Skills for Real Engineers. Straight from my .agents directory."
   },
   {
-   "name": "shanraisshan/claude-code-best-practice",
-   "today": 1265,
-   "total": 72493,
-   "lang": "HTML",
-   "desc": "from vibe coding to agentic engineering - practice makes claude perfect"
+   "name": "Leonxlnx/cinetic",
+   "today": 677,
+   "total": 4004,
+   "lang": "TypeScript",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent."
+  },
+  {
+   "name": "openai/plugins",
+   "today": 1136,
+   "total": 11999,
+   "lang": "JavaScript",
+   "desc": "OpenAI Plugins"
+  },
+  {
+   "name": "php/php-src",
+   "today": 24,
+   "total": 41981,
+   "lang": "C",
+   "desc": "The PHP Interpreter"
   },
   {
    "name": "google-gemini/gemini-skills",
-   "today": 265,
-   "total": 5940,
+   "today": 718,
+   "total": 6573,
    "lang": "Python",
    "desc": "Skills for the Gemini API, SDK and model/agent interactions"
   },
   {
-   "name": "danieldaeschle/rusty-teams",
-   "today": 670,
-   "total": 3055,
-   "lang": "Rust",
-   "desc": "A fast, native Microsoft Teams chat client."
-  },
-  {
-   "name": "gofiber/fiber",
-   "today": 385,
-   "total": 40969,
-   "lang": "Go",
-   "desc": "⚡️ Express inspired web framework written in Go"
-  },
-  {
    "name": "commaai/openpilot",
-   "today": 218,
-   "total": 65313,
+   "today": 719,
+   "total": 65835,
    "lang": "Python",
    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
   },
   {
+   "name": "shanraisshan/claude-code-best-practice",
+   "today": 1184,
+   "total": 73563,
+   "lang": "HTML",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect"
+  },
+  {
+   "name": "obra/superpowers",
+   "today": 712,
+   "total": 340431,
+   "lang": "Shell",
+   "desc": "An agentic skills framework & software development methodology that works."
+  },
+  {
+   "name": "unitycatalog/unitycatalog",
+   "today": 68,
+   "total": 4010,
+   "lang": "Java",
+   "desc": "Open, Multi-modal Catalog for Data & AI"
+  },
+  {
+   "name": "fastrepl/anarlog",
+   "today": 24,
+   "total": 10554,
+   "lang": "Rust",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+  },
+  {
    "name": "aquasecurity/trivy",
-   "today": 369,
-   "total": 40804,
+   "today": 323,
+   "total": 41096,
    "lang": "Go",
    "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
   },
   {
-   "name": "Zaneris/passenger",
-   "today": 386,
-   "total": 2151,
-   "lang": "C#",
-   "desc": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use."
-  },
-  {
-   "name": "BitterSecurity/Decepticon",
-   "today": 1419,
-   "total": 19166,
+   "name": "vllm-project/vllm-ascend",
+   "today": 22,
+   "total": 3507,
    "lang": "Python",
-   "desc": "Autonomous Hacking Agent for Red Team"
+   "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend"
   },
   {
-   "name": "obra/superpowers",
-   "today": 571,
-   "total": 339776,
-   "lang": "Shell",
-   "desc": "An agentic skills framework & software development methodology that works."
+   "name": "NVIDIA/physicsnemo",
+   "today": 38,
+   "total": 3813,
+   "lang": "Python",
+   "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
   }
  ]
 }
