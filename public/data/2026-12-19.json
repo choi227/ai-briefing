@@ -1,0 +1,959 @@
+{
+ "date": "2026-12-19",
+ "issue": 31,
+ "weekday": "토",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 모델",
+  "title": "구글 'Gemini Helium' 출시… Hydrogen보다 빠르고 싸게, 지능 지수 55",
+  "body": "구글이 코딩, 병렬 서브에이전트, 일상 작업처럼 많이 돌리는 일에 맞춘 새 모델 Gemini Helium을 내놨어요. Artificial Analysis 지능 지수가 55로 이전 Gemini Hydrogen(50)보다 높고, 기본 설정에서 출력 토큰은 40% 넘게 적게 쓴다고 해요(회사 발표 기준). 가격은 100만 토큰당 입력 1.5달러·출력 7.5달러, 컨텍스트는 100만 토큰이에요. Gemini API·AI Studio·Antigravity와 Gemini 앱에 배포되고, 무료 사용자도 자동 모델 선택으로 쓸 수 있어요.",
+  "figures": [
+   {
+    "value": "55",
+    "label": "AA 지능 지수 (Hydrogen 50)"
+   },
+   {
+    "value": "40%+",
+    "label": "줄어든 출력 토큰"
+   },
+   {
+    "value": "$1.5 / $7.5",
+    "label": "100만 토큰당 입력·출력"
+   }
+  ],
+  "source": {
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/18 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": 1.9
+   },
+   {
+    "name": "S&P 500",
+    "change": 1.5
+   },
+   {
+    "name": "다우",
+    "change": 1.2
+   }
+  ],
+  "note": "전날 급등에 이어 사흘째 올랐어요. S&P 500은 4월 이후 가장 좋은 사흘을 보냈고, 이번 주 초 12% 가까이 빠졌던 데서 사상 최고치와의 거리를 6.6%로 좁혔어요.",
+  "source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+  }
+ },
+ "oneline": {
+  "text": "구글·OpenAI·메타가 같은 날 모델을 쏟아냈어요. 빠른 Gemini Helium, 영상까지 보며 대화하는 GPT-Live-1.2, 분당 2센트짜리 메타 음성 모델이에요.",
+  "tags": [
+   "#GeminiHelium",
+   "#GPTLive",
+   "#Rattle",
+   "#Muse"
+  ]
+ },
+ "news": [
+  {
+   "cat": "model",
+   "featured": true,
+   "title": "OpenAI 'GPT-Live-1.2'… 듣고 말하면서 카메라 영상도 동시에 본다",
+   "summary": "새 음성 모델이 카메라나 공유한 휴대폰 화면을 보면서 동시에 듣고 말해요. 영상 벤치마크 5개 중 4개에서 비교 모델보다 높거나 같았다고 해요(회사 발표 기준). ChatGPT 목소리는 15개 늘어 11개 언어 41개가 됐고, 유료 사용자는 iOS·안드로이드에서 실시간 영상·화면 공유를 쓸 수 있어요. API에서도 영상까지 지원해요.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+  },
+  {
+   "cat": "model",
+   "featured": true,
+   "title": "Anthropic, 검증 가능한 Rust 닮은 언어 'Rattle' 연구 미리보기 공개",
+   "summary": "함수마다 '입력 조건·결과 보장'을 적고 증명하는 형식 검증 언어예요. LLM이 코드를 많이 쓸수록 검증이 실용적이어야 한다는 목표로 만들었고, Rust보다 디버그 빌드 10배 빠르게를 목표로 해요. 보안 감사를 받지 않은 연구용이라 실제 배포엔 쓰지 말라고 했고, 기여도 받지 않아요. Apache 2.0이에요.",
+   "source": "GitHub",
+   "url": "https://github.com/anthropics/rattle"
+  },
+  {
+   "cat": "startup",
+   "title": "메타, 기업용 Muse 2027년 상반기 출시 계획… 음성 모델은 분당 2센트로 개방",
+   "summary": "디인포메이션이 본 크리스 콕스 CPO의 내부 메모에 따르면 메타가 기업용 Muse 에이전트를 2027년 상반기에 낼 계획이에요. 같은 날 음성 대화 모델 Muse Realtime Voice를 외부 개발자에게 분당 0.02달러로 열었고, 목소리는 200개가 넘어요. Artificial Analysis 음성 모델 순위에선 16개 중 5위였어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/muse-for-enterprise-meta-2027-muse-realtime-voice-api"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 13개 · 12/19 09:21 수집",
+  "repos": [
+   {
+    "name": "mattpocock/skills",
+    "today": 1243,
+    "total": 352035,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "코딩 에이전트용 엔지니어링 스킬 모음(TDD·버그 진단 등)"
+   },
+   {
+    "name": "shanraisshan/claude-code-best-practice",
+    "today": 1184,
+    "total": 73563,
+    "lang": "HTML",
+    "skill": true,
+    "desc": "바이브 코딩에서 에이전트 엔지니어링까지, Claude Code 모범 사례 모음"
+   },
+   {
+    "name": "openai/plugins",
+    "today": 1136,
+    "total": 11999,
+    "lang": "JavaScript",
+    "skill": false,
+    "desc": "OpenAI가 공개한 플러그인 모음"
+   },
+   {
+    "name": "commaai/openpilot",
+    "today": 719,
+    "total": 65835,
+    "lang": "Python",
+    "skill": false,
+    "desc": "자동차 운전 보조를 높여 주는 오픈소스 로봇 운영체제"
+   },
+   {
+    "name": "google-gemini/gemini-skills",
+    "today": 718,
+    "total": 6573,
+    "lang": "Python",
+    "skill": true,
+    "desc": "구글이 공개한 Gemini API·SDK·에이전트용 스킬 모음"
+   },
+   {
+    "name": "obra/superpowers",
+    "today": 712,
+    "total": 340431,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "에이전트 스킬 프레임워크이자 소프트웨어 개발 방법론"
+   },
+   {
+    "name": "Leonxlnx/cinetic",
+    "today": 677,
+    "total": 4004,
+    "lang": "TypeScript",
+    "skill": true,
+    "desc": "코딩 에이전트가 코드로 연출하는 시네마틱 출시 영상·모션 그래픽"
+   },
+   {
+    "name": "aquasecurity/trivy",
+    "today": 323,
+    "total": 41096,
+    "lang": "Go",
+    "skill": false,
+    "desc": "컨테이너·쿠버네티스의 취약점·설정 오류·비밀값을 찾는 보안 스캐너"
+   },
+   {
+    "name": "unitycatalog/unitycatalog",
+    "today": 68,
+    "total": 4010,
+    "lang": "Java",
+    "skill": false,
+    "desc": "데이터·AI용 오픈 멀티모달 카탈로그"
+   },
+   {
+    "name": "NVIDIA/physicsnemo",
+    "today": 38,
+    "total": 3813,
+    "lang": "Python",
+    "skill": false,
+    "desc": "엔비디아의 물리 AI 모델 연구·학습 오픈소스 프레임워크"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 13개",
+   "items": [
+    {
+     "name": "에이전트 스킬",
+     "count": 5
+    },
+    {
+     "name": "AI 앱·프레임워크",
+     "count": 4
+    },
+    {
+     "name": "기타",
+     "count": 4
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 4
+   },
+   {
+    "name": "Shell",
+    "count": 2
+   },
+   {
+    "name": "TypeScript",
+    "count": 1
+   },
+   {
+    "name": "JavaScript",
+    "count": 1
+   },
+   {
+    "name": "C",
+    "count": 1
+   },
+   {
+    "name": "HTML",
+    "count": 1
+   },
+   {
+    "name": "Java",
+    "count": 1
+   },
+   {
+    "name": "Rust",
+    "count": 1
+   },
+   {
+    "name": "Go",
+    "count": 1
+   }
+  ],
+  "insight": "<strong>mattpocock/skills</strong>가 하루 별 1,243개로 1위예요. Claude Code 모범 사례, OpenAI 플러그인, 구글 gemini-skills, superpowers까지 상위 6개 중 5개가 에이전트 스킬·플러그인이고, 코딩 에이전트가 출시 영상을 만드는 cinetic이 새로 들어왔어요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 12/19 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Gemini Helium",
+    "title_ko": "구글 Gemini Helium 공개",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "discuss": "https://news.ycombinator.com/item?id=50953587",
+    "points": 587,
+    "comments": 474
+   },
+   {
+    "source": "hn",
+    "title": "Anthropic's Rattle Language",
+    "title_ko": "Anthropic의 검증 언어 Rattle",
+    "url": "https://github.com/anthropics/rattle",
+    "discuss": "https://news.ycombinator.com/item?id=50953345",
+    "points": 550,
+    "comments": 346
+   },
+   {
+    "source": "hn",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "title_ko": "거짓말, 새빨간 거짓말, 그리고 AI 벤치마크",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "discuss": "https://news.ycombinator.com/item?id=50948647",
+    "points": 464,
+    "comments": 171
+   },
+   {
+    "source": "hn",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "title_ko": "RTX 3090 한 장으로 Mistral 5 Nano를 초당 107.9토큰",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "discuss": "https://news.ycombinator.com/item?id=50956530",
+    "points": 177,
+    "comments": 65
+   },
+   {
+    "source": "gn",
+    "title": "OpenCode 2.6.0, Electron 대신 Rune으로 네이티브 데스크톱과 웹 UI 구현",
+    "title_ko": "OpenCode 2.6.0, Electron 대신 Rune으로 네이티브 데스크톱과 웹 UI 구현",
+    "url": "https://news.hada.io/topic?id=39184",
+    "discuss": "https://news.hada.io/topic?id=39184",
+    "points": 8,
+    "comments": 3
+   },
+   {
+    "source": "gn",
+    "title": "Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원",
+    "title_ko": "Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원",
+    "url": "https://news.hada.io/topic?id=39190",
+    "discuss": "https://news.hada.io/topic?id=39190",
+    "points": 5,
+    "comments": 1
+   },
+   {
+    "source": "gn",
+    "title": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
+    "title_ko": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
+    "url": "https://news.hada.io/topic?id=39197",
+    "discuss": "https://news.hada.io/topic?id=39197",
+    "points": 4,
+    "comments": 0
+   },
+   {
+    "source": "hf",
+    "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "title_ko": "AASIST4: 음성 딥페이크 탐지 대규모 연구",
+    "url": "https://huggingface.co/papers/2612.23279",
+    "discuss": "https://huggingface.co/papers/2612.23279",
+    "points": 337,
+    "comments": 2
+   },
+   {
+    "source": "hf",
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "title_ko": "ARC-AGI-3D: 3D 환경에서 추상 목표 수행 벤치마크",
+    "url": "https://huggingface.co/papers/2612.28817",
+    "discuss": "https://huggingface.co/papers/2612.28817",
+    "points": 69,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "title_ko": "ESPA: 일반 기기에서 1조 파라미터 모델로 도는 개인 비서",
+    "url": "https://huggingface.co/papers/2612.29160",
+    "discuss": "https://huggingface.co/papers/2612.29160",
+    "points": 61,
+    "comments": 1
+   },
+   {
+    "source": "dev",
+    "title": "Execution Is Cheap Now. Attention Isn't.",
+    "title_ko": "이제 실행은 싸다, 비싼 건 주의력이다",
+    "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+    "discuss": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+    "points": 56,
+    "comments": 22
+   },
+   {
+    "source": "dev",
+    "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+    "title_ko": "AI 에이전트 가드레일: 카페 새 바리스타는 시킨 대로만 했다",
+    "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+    "discuss": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+    "points": 48,
+    "comments": 12
+   },
+   {
+    "source": "dev",
+    "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
+    "title_ko": "도구가 '근거 부족'이라 했는데 에이전트는 그냥 답했다",
+    "url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+    "discuss": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+    "points": 45,
+    "comments": 18
+   }
+  ]
+ },
+ "todo": [
+  "Gemini 앱에서 Helium으로 간단한 코딩 작업을 해 보고 평소 쓰는 모델과 비교해 보기",
+  "HN 'AI 벤치마크의 거짓말' 글을 읽고 오늘 헤드라인 숫자를 어떻게 봐야 할지 생각해 보기",
+  "트렌딩 cinetic으로 내 인스타 릴스용 모션 영상을 만들 수 있을지 README 살펴보기"
+ ],
+ "searchtrend": {
+  "label": "AI 서비스 검색 관심도 · 구글 트렌드 한국 · 최근 7일",
+  "dates": [
+   "12/12",
+   "12/13",
+   "12/14",
+   "12/15",
+   "12/16",
+   "12/17",
+   "12/18",
+   "12/19"
+  ],
+  "keywords": [
+   {
+    "name": "Gemini",
+    "series": [
+     46.5,
+     48.8,
+     61.6,
+     63.3,
+     61.3,
+     63.4,
+     58.2,
+     60.0
+    ],
+    "avg": 57.9
+   },
+   {
+    "name": "ChatGPT",
+    "series": [
+     35.6,
+     39.2,
+     47.2,
+     51.2,
+     50.6,
+     49.5,
+     44.5,
+     45.0
+    ],
+    "avg": 45.4
+   },
+   {
+    "name": "Claude",
+    "series": [
+     34.4,
+     36.5,
+     49.5,
+     49.6,
+     46.0,
+     44.9,
+     41.8,
+     30.0
+    ],
+    "avg": 41.6
+   },
+   {
+    "name": "Grok",
+    "series": [
+     3.6,
+     4.0,
+     4.2,
+     4.2,
+     4.0,
+     4.5,
+     4.2,
+     0.0
+    ],
+    "avg": 3.6
+   },
+   {
+    "name": "Perplexity",
+    "series": [
+     0.6,
+     0.3,
+     1.1,
+     1.0,
+     0.9,
+     1.1,
+     0.8,
+     0.0
+    ],
+    "avg": 0.7
+   }
+  ],
+  "rising": [
+   {
+    "query": "인공 지능 관련 직업",
+    "value": 350
+   },
+   {
+    "query": "세종대 인공 지능 데이터 사이언스 학과",
+    "value": 250
+   },
+   {
+    "query": "범용 인공 지능",
+    "value": 130
+   },
+   {
+    "query": "인공 지능 영어 로",
+    "value": 110
+   },
+   {
+    "query": "인공 지능 학과",
+    "value": 90
+   }
+  ]
+ },
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/19 09:22 수집",
+  "collected": "12/19 09:22 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "cCpBqHKPh-E",
+      "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
+      "channel": "AnythingBecomeMoe",
+      "subs": 1230000,
+      "views": 1009466,
+      "likes": 67172,
+      "published": "2026-12-18T09:00:08Z",
+      "seconds": 214,
+      "ratio": 0.82,
+      "rank": 1
+     },
+     {
+      "id": "4dSnwp8xnGs",
+      "title": "≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리",
+      "channel": "무비띵크_Movie Think",
+      "subs": 633000,
+      "views": 1761937,
+      "likes": 13994,
+      "published": "2026-12-16T12:23:12Z",
+      "seconds": 1470,
+      "ratio": 2.78,
+      "rank": 2
+     },
+     {
+      "id": "ejSmYv1RN2M",
+      "title": "미드 김민교 대신 나와서 양학 해버리는 쇼메이커ㄷㄷ｜SLL EP.14",
+      "channel": "튜브김민교",
+      "subs": 820000,
+      "views": 626790,
+      "likes": 1978,
+      "published": "2026-12-18T06:46:39Z",
+      "seconds": 4273,
+      "ratio": 0.76,
+      "rank": 3
+     },
+     {
+      "id": "6V2t69fq_Uk",
+      "title": "✔️ 진짜 끝났다. 어벤져스 : 둠스데이 리뷰 | 메피셜 트레일러",
+      "channel": "메탈킴",
+      "subs": 217000,
+      "views": 171945,
+      "likes": 1421,
+      "published": "2026-12-18T09:00:10Z",
+      "seconds": 394,
+      "ratio": 0.79,
+      "rank": 5
+     },
+     {
+      "id": "M8NJA2CUxQ0",
+      "title": "\"허수야 도망쳐!\" 이왜진?!? 찐 쇼메이커 미드로 투입 ㄷㄷ | SLL EP.11",
+      "channel": "클리드",
+      "subs": 367000,
+      "views": 586023,
+      "likes": 1834,
+      "published": "2026-12-17T23:18:36Z",
+      "seconds": 2969,
+      "ratio": 1.6,
+      "rank": 6
+     },
+     {
+      "id": "TGPA37jWtJg",
+      "title": "참을 수 없는 건 이별뿐이라서",
+      "channel": "Lee yoon hee - Topic",
+      "subs": 3,
+      "views": 456074,
+      "likes": 3336,
+      "published": "2026-12-13T03:03:04Z",
+      "seconds": 236,
+      "ratio": 152024.67,
+      "rank": 7
+     },
+     {
+      "id": "ua3w3gc9wa8",
+      "title": "*1000조*개의 당근이 심어져 있는 밭의 비밀을 밝히는 게임",
+      "channel": "YouTube지누",
+      "subs": 354000,
+      "views": 363897,
+      "likes": 3031,
+      "published": "2026-12-18T03:44:01Z",
+      "seconds": 2305,
+      "ratio": 1.03,
+      "rank": 9
+     },
+     {
+      "id": "kqW00xucSkU",
+      "title": "Words I Didn′t Mean",
+      "channel": "RYU MIN HEE - Topic",
+      "subs": 1380,
+      "views": 344753,
+      "likes": 9377,
+      "published": "2026-12-14T09:00:19Z",
+      "seconds": 202,
+      "ratio": 249.82,
+      "rank": 10
+     },
+     {
+      "id": "zrTOztpL0F0",
+      "title": "\"오더 클래스가 다르다...\" 롤도사 듀로 등장 ㄷㄷㄷ｜2026 SLL EP.15",
+      "channel": "저라뎃 JUSTLIKETHAT",
+      "subs": 734000,
+      "views": 353630,
+      "likes": 1054,
+      "published": "2026-12-17T12:14:55Z",
+      "seconds": 3566,
+      "ratio": 0.48,
+      "rank": 12
+     },
+     {
+      "id": "GloRdus61bw",
+      "title": "A Beautiful Farewell",
+      "channel": "slowly - Topic",
+      "subs": 31,
+      "views": 397685,
+      "likes": 5411,
+      "published": "2026-12-15T09:03:04Z",
+      "seconds": 246,
+      "ratio": 12828.55,
+      "rank": 13
+     }
+    ],
+    "shorts": [
+     {
+      "id": "R7cHKQ2rw7w",
+      "title": "Good night (Feat. ASH ISLAND)",
+      "channel": "BE'O - Topic",
+      "subs": 8520,
+      "views": 289356,
+      "likes": 2070,
+      "published": "2026-12-16T09:04:16Z",
+      "seconds": 160,
+      "ratio": 33.96,
+      "rank": 4
+     },
+     {
+      "id": "3_f1myTHcrQ",
+      "title": "《CALL MY BLUFF》 크리스마스 특별편 예고편 | CHRISTMAS SPECIAL TRAILER | BL AI Drama",
+      "channel": "CLIFF STUDIO",
+      "subs": 119000,
+      "views": 82291,
+      "likes": 3013,
+      "published": "2026-12-18T09:00:14Z",
+      "seconds": 35,
+      "ratio": 0.69,
+      "rank": 8
+     },
+     {
+      "id": "7pJ9KTuWvpE",
+      "title": "[범죄도시5] 2027년 개봉 확정! 런칭 예고편 1 공개",
+      "channel": "ABOentertainment",
+      "subs": 24600,
+      "views": 617457,
+      "likes": 2838,
+      "published": "2026-12-13T23:00:18Z",
+      "seconds": 31,
+      "ratio": 25.1,
+      "rank": 11
+     },
+     {
+      "id": "08iDYeocz3k",
+      "title": "[어벤져스: 둠스데이] 둠의 위협에 맞서는 비장한 결집",
+      "channel": "MarvelKorea",
+      "subs": 390000,
+      "views": 295927,
+      "likes": 1284,
+      "published": "2026-12-16T09:00:33Z",
+      "seconds": 40,
+      "ratio": 0.76,
+      "rank": 14
+     },
+     {
+      "id": "8OKj5R-9u_c",
+      "title": "현혹 | 메인 예고편 | 디즈니+",
+      "channel": "Disney Plus Korea 디즈니 플러스 코리아",
+      "subs": 539000,
+      "views": 1673488,
+      "likes": 5593,
+      "published": "2026-12-15T00:00:08Z",
+      "seconds": 119,
+      "ratio": 3.1,
+      "rank": 17
+     },
+     {
+      "id": "qP20M0X2JyE",
+      "title": "blueberryclub - youngboi (feat. LEY) (Official Lyrics Video)",
+      "channel": "blueberryclub",
+      "subs": 485,
+      "views": 30088,
+      "likes": null,
+      "published": "2026-12-12T03:05:43Z",
+      "seconds": 152,
+      "ratio": 62.04,
+      "rank": 27
+     },
+     {
+      "id": "pYhbFj-nMuA",
+      "title": "Love isn't a weapon",
+      "channel": "Yountoven - Topic",
+      "subs": 2020,
+      "views": 199556,
+      "likes": 9381,
+      "published": "2026-12-14T09:04:21Z",
+      "seconds": 162,
+      "ratio": 98.79,
+      "rank": 35
+     },
+     {
+      "id": "VLYeG4BdlR8",
+      "title": "One Last Time",
+      "channel": "Gist - Topic",
+      "subs": 3690,
+      "views": 21273,
+      "likes": 147,
+      "published": "2026-12-16T09:00:09Z",
+      "seconds": 168,
+      "ratio": 5.77,
+      "rank": 53
+     },
+     {
+      "id": "9gClr-2v-9g",
+      "title": "ぴーなた-何にもできない！！！feat.重音テト",
+      "channel": "ぴーなた",
+      "subs": 176000,
+      "views": 291655,
+      "likes": 21856,
+      "published": "2026-12-18T11:00:11Z",
+      "seconds": 147,
+      "ratio": 1.66,
+      "rank": 67
+     },
+     {
+      "id": "xjz0uTA89d8",
+      "title": "Spark",
+      "channel": "EKATOR - Topic",
+      "subs": 1990,
+      "views": 37122,
+      "likes": 2147,
+      "published": "2026-12-15T09:04:25Z",
+      "seconds": 153,
+      "ratio": 18.65,
+      "rank": 97
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "Olfqn9XLvdI",
+      "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
+      "channel": "PVR",
+      "subs": 387000,
+      "views": 9827246,
+      "likes": 187670,
+      "published": "2026-12-18T07:16:57Z",
+      "seconds": 199,
+      "ratio": 25.39,
+      "rank": 2
+     },
+     {
+      "id": "-sGBeJfB8MU",
+      "title": "I Secretly Made a Viral Game",
+      "channel": "Dani",
+      "subs": 3670000,
+      "views": 3309761,
+      "likes": 367450,
+      "published": "2026-12-18T15:00:05Z",
+      "seconds": 2461,
+      "ratio": 0.9,
+      "rank": 3
+     },
+     {
+      "id": "YtQfjSscRZA",
+      "title": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
+      "channel": "Natanael Cano",
+      "subs": 6320000,
+      "views": 2879860,
+      "likes": 147195,
+      "published": "2026-12-18T00:00:07Z",
+      "seconds": 294,
+      "ratio": 0.46,
+      "rank": 4
+     },
+     {
+      "id": "Hc4TxNAjoQM",
+      "title": "Avengers Doomsday SPOILER DISCUSSION - Were we wrong?",
+      "channel": "ScreenCrush",
+      "subs": 1960000,
+      "views": 73108,
+      "likes": 1340,
+      "published": "2026-12-18T20:13:16Z",
+      "seconds": 3991,
+      "ratio": 0.04,
+      "rank": 5
+     },
+     {
+      "id": "y8ZDtmZK56M",
+      "title": "100,000 Player Minecraft War: Nether VS Overworld",
+      "channel": "Parrot",
+      "subs": 4690000,
+      "views": 708099,
+      "likes": 65778,
+      "published": "2026-12-18T20:59:59Z",
+      "seconds": 14399,
+      "ratio": 0.15,
+      "rank": 6
+     },
+     {
+      "id": "WaRaeA7RlGg",
+      "title": "La Noche Perfecta",
+      "channel": "Fuerza Regida - Topic",
+      "subs": 136000,
+      "views": 293489,
+      "likes": 3851,
+      "published": "2026-12-15T18:32:09Z",
+      "seconds": 189,
+      "ratio": 2.16,
+      "rank": 7
+     },
+     {
+      "id": "Z3qC5jLnVIw",
+      "title": "Final Life: Episode 8 - THE FINALE!",
+      "channel": "Grian",
+      "subs": 8930000,
+      "views": 571846,
+      "likes": 59196,
+      "published": "2026-12-18T17:00:08Z",
+      "seconds": 4145,
+      "ratio": 0.06,
+      "rank": 9
+     },
+     {
+      "id": "dI_MVjoctJM",
+      "title": "This Might Be The Best Christmas Horror Game…",
+      "channel": "CaseOh",
+      "subs": 11900000,
+      "views": 1240767,
+      "likes": 26162,
+      "published": "2026-12-17T23:00:29Z",
+      "seconds": 6869,
+      "ratio": 0.1,
+      "rank": 12
+     },
+     {
+      "id": "GBfZabLT1I8",
+      "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
+      "channel": "KinoCheck.com",
+      "subs": 5020000,
+      "views": 251343,
+      "likes": 3547,
+      "published": "2026-12-18T16:19:08Z",
+      "seconds": 196,
+      "ratio": 0.05,
+      "rank": 14
+     },
+     {
+      "id": "9wOPdhsRvsA",
+      "title": "ROBLOX THE HOB!",
+      "channel": "Foltyn",
+      "subs": 14300000,
+      "views": 212489,
+      "likes": 5102,
+      "published": "2026-12-18T20:32:15Z",
+      "seconds": 1778,
+      "ratio": 0.01,
+      "rank": 15
+     }
+    ],
+    "shorts": [
+     {
+      "id": "aqc7Le9biKA",
+      "title": "Y No Es Mentira",
+      "channel": "LOS DOS DE TAMAULIPAS - Topic",
+      "subs": 24700,
+      "views": 219192,
+      "likes": 7881,
+      "published": "2026-12-17T10:00:39Z",
+      "seconds": 171,
+      "ratio": 8.87,
+      "rank": 1
+     },
+     {
+      "id": "U5C6_AITC8I",
+      "title": "AMP 7 DAYS OF CHRISTMAS | Official Trailer",
+      "channel": "Kai Cenat Live",
+      "subs": 17200000,
+      "views": 396789,
+      "likes": 13055,
+      "published": "2026-12-17T19:27:40Z",
+      "seconds": 78,
+      "ratio": 0.02,
+      "rank": 8
+     },
+     {
+      "id": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "channel": "Sean Rii",
+      "subs": 377000,
+      "views": 288648,
+      "likes": 6568,
+      "published": "2026-12-11T07:00:11Z",
+      "seconds": 157,
+      "ratio": 0.77,
+      "rank": 10
+     },
+     {
+      "id": "UYVF-4ZTXFw",
+      "title": "PLAY HOUSE - Official Trailer [HD] - Only In Theaters April 2",
+      "channel": "Focus Features",
+      "subs": 1100000,
+      "views": 6178387,
+      "likes": 2802,
+      "published": "2026-12-17T16:00:01Z",
+      "seconds": 120,
+      "ratio": 5.62,
+      "rank": 11
+     },
+     {
+      "id": "aOy2eaALf9M",
+      "title": "YTB Fatt - Zai On Da OtherLine (Official Music Video)",
+      "channel": "YTB Fatt ",
+      "subs": 460000,
+      "views": 145341,
+      "likes": 9067,
+      "published": "2026-12-18T05:01:06Z",
+      "seconds": 152,
+      "ratio": 0.32,
+      "rank": 13
+     },
+     {
+      "id": "v_J1i9PC65k",
+      "title": "Raft: The Deep - Expansion Reveal Trailer",
+      "channel": "Redbeet Interactive",
+      "subs": 14200,
+      "views": 160812,
+      "likes": 5299,
+      "published": "2026-12-18T16:00:35Z",
+      "seconds": 33,
+      "ratio": 11.32,
+      "rank": 17
+     },
+     {
+      "id": "BebPcLANCgg",
+      "title": "PLAY HOUSE | Official Trailer",
+      "channel": "Blumhouse",
+      "subs": 266000,
+      "views": 782268,
+      "likes": null,
+      "published": "2026-12-17T16:01:27Z",
+      "seconds": 105,
+      "ratio": 2.94,
+      "rank": 20
+     },
+     {
+      "id": "9YgGqc325RE",
+      "title": "Tyler Perry's Zatima | Season 5 Official Trailer | Paramount+",
+      "channel": "Paramount Plus",
+      "subs": 2430000,
+      "views": 158061,
+      "likes": 1210,
+      "published": "2026-12-17T15:00:11Z",
+      "seconds": 101,
+      "ratio": 0.07,
+      "rank": 23
+     },
+     {
+      "id": "QBN7gUlIuZo",
+      "title": "Bears-Bills hype trailer | Bears Buzz | Chicago Bears",
+      "channel": "Chicago Bears",
+      "subs": 358000,
+      "views": 31071,
+      "likes": 1150,
+      "published": "2026-12-18T14:34:33Z",
+      "seconds": 138,
+      "ratio": 0.09,
+      "rank": 26
+     },
+     {
+      "id": "u_GLOHNE0O8",
+      "title": "Rony Alca - Desahogo La Casa Alofoke 3",
+      "channel": "Rony Alca",
+      "subs": 253000,
+      "views": 252210,
+      "likes": 30906,
+      "published": "2026-12-18T16:00:08Z",
+      "seconds": 171,
+      "ratio": 1.0,
+      "rank": 28
+     }
+    ]
+   }
+  }
+ }
+}
