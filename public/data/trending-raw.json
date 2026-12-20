@@ -1,97 +1,104 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-19 09:21 KST",
+ "fetched": "2026-12-20 09:21 KST",
  "repos": [
   {
-   "name": "mattpocock/skills",
-   "today": 1243,
-   "total": 352035,
-   "lang": "Shell",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   "name": "google/GNM",
+   "today": 351,
+   "total": 2936,
+   "lang": "Python",
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
   },
   {
    "name": "Leonxlnx/cinetic",
-   "today": 677,
-   "total": 4004,
+   "today": 1319,
+   "total": 5292,
    "lang": "TypeScript",
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent."
   },
   {
-   "name": "openai/plugins",
-   "today": 1136,
-   "total": 11999,
-   "lang": "JavaScript",
-   "desc": "OpenAI Plugins"
-  },
-  {
-   "name": "php/php-src",
-   "today": 24,
-   "total": 41981,
-   "lang": "C",
-   "desc": "The PHP Interpreter"
-  },
-  {
-   "name": "google-gemini/gemini-skills",
-   "today": 718,
-   "total": 6573,
+   "name": "sickn33/agentic-awesome-skills",
+   "today": 91,
+   "total": 52145,
    "lang": "Python",
-   "desc": "Skills for the Gemini API, SDK and model/agent interactions"
+   "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+  },
+  {
+   "name": "HiveForensics-AI/knolo-core",
+   "today": 21,
+   "total": 452,
+   "lang": "JavaScript",
+   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
+  },
+  {
+   "name": "mattpocock/skills",
+   "today": 1170,
+   "total": 353051,
+   "lang": "Shell",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory."
   },
   {
    "name": "commaai/openpilot",
-   "today": 719,
-   "total": 65835,
+   "today": 382,
+   "total": 66195,
    "lang": "Python",
    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
   },
   {
-   "name": "shanraisshan/claude-code-best-practice",
-   "today": 1184,
-   "total": 73563,
-   "lang": "HTML",
-   "desc": "from vibe coding to agentic engineering - practice makes claude perfect"
-  },
-  {
-   "name": "obra/superpowers",
-   "today": 712,
-   "total": 340431,
-   "lang": "Shell",
-   "desc": "An agentic skills framework & software development methodology that works."
-  },
-  {
-   "name": "unitycatalog/unitycatalog",
-   "today": 68,
-   "total": 4010,
-   "lang": "Java",
-   "desc": "Open, Multi-modal Catalog for Data & AI"
-  },
-  {
    "name": "fastrepl/anarlog",
-   "today": 24,
-   "total": 10554,
+   "today": 595,
+   "total": 11084,
    "lang": "Rust",
    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
   },
   {
-   "name": "aquasecurity/trivy",
-   "today": 323,
-   "total": 41096,
-   "lang": "Go",
-   "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
-  },
-  {
-   "name": "vllm-project/vllm-ascend",
-   "today": 22,
-   "total": 3507,
-   "lang": "Python",
-   "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend"
-  },
-  {
    "name": "NVIDIA/physicsnemo",
-   "today": 38,
-   "total": 3813,
+   "today": 304,
+   "total": 4119,
    "lang": "Python",
    "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+  },
+  {
+   "name": "antirez/ds4",
+   "today": 77,
+   "total": 24856,
+   "lang": "C",
+   "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
+  },
+  {
+   "name": "0x4m4/hexstrike-ai",
+   "today": 299,
+   "total": 15733,
+   "lang": "Python",
+   "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
+  },
+  {
+   "name": "seemoo-lab/openhaystack",
+   "today": 128,
+   "total": 14944,
+   "lang": "Swift",
+   "desc": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network."
+  },
+  {
+   "name": "immich-app/immich",
+   "today": 165,
+   "total": 122312,
+   "lang": "TypeScript",
+   "desc": "High performance self-hosted photo and video management solution."
+  },
+  {
+   "name": "google-gemini/gemini-skills",
+   "today": 464,
+   "total": 7086,
+   "lang": "Python",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions"
+  },
+  {
+   "name": "HKUDS/Vibe-Trading",
+   "today": 78,
+   "total": 40698,
+   "lang": "Python",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\""
   }
  ]
 }
