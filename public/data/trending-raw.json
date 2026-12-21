@@ -1,104 +1,104 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-20 09:21 KST",
+ "fetched": "2026-12-21 09:21 KST",
  "repos": [
   {
    "name": "google/GNM",
-   "today": 351,
-   "total": 2936,
+   "today": 1240,
+   "total": 4205,
    "lang": "Python",
    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
   },
   {
-   "name": "Leonxlnx/cinetic",
-   "today": 1319,
-   "total": 5292,
-   "lang": "TypeScript",
-   "desc": "Cinematic launch films and motion design from code, directed by your coding agent."
-  },
-  {
-   "name": "sickn33/agentic-awesome-skills",
-   "today": 91,
-   "total": 52145,
-   "lang": "Python",
-   "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
-  },
-  {
    "name": "HiveForensics-AI/knolo-core",
-   "today": 21,
-   "total": 452,
+   "today": 327,
+   "total": 800,
    "lang": "JavaScript",
    "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
   },
   {
-   "name": "mattpocock/skills",
-   "today": 1170,
-   "total": 353051,
-   "lang": "Shell",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory."
+   "name": "Leonxlnx/cinetic",
+   "today": 1369,
+   "total": 6851,
+   "lang": "TypeScript",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent."
   },
   {
-   "name": "commaai/openpilot",
-   "today": 382,
-   "total": 66195,
-   "lang": "Python",
-   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+   "name": "ag-ui-protocol/ag-ui",
+   "today": 57,
+   "total": 23337,
+   "lang": "TypeScript",
+   "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
   },
   {
-   "name": "fastrepl/anarlog",
-   "today": 595,
-   "total": 11084,
+   "name": "1jehuang/jcode",
+   "today": 180,
+   "total": 23047,
    "lang": "Rust",
-   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
-  },
-  {
-   "name": "NVIDIA/physicsnemo",
-   "today": 304,
-   "total": 4119,
-   "lang": "Python",
-   "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
   },
   {
    "name": "antirez/ds4",
-   "today": 77,
-   "total": 24856,
+   "today": 202,
+   "total": 25044,
    "lang": "C",
    "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
   },
   {
-   "name": "0x4m4/hexstrike-ai",
-   "today": 299,
-   "total": 15733,
+   "name": "sickn33/agentic-awesome-skills",
+   "today": 613,
+   "total": 52761,
    "lang": "Python",
-   "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
+   "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
   },
   {
-   "name": "seemoo-lab/openhaystack",
-   "today": 128,
-   "total": 14944,
-   "lang": "Swift",
-   "desc": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network."
+   "name": "google-research/harness2",
+   "today": 352,
+   "total": 30897,
+   "lang": "Python",
+   "desc": ""
+  },
+  {
+   "name": "SnailSploit/Claude-Red",
+   "today": 188,
+   "total": 12952,
+   "lang": "Python",
+   "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development."
+  },
+  {
+   "name": "fastrepl/anarlog",
+   "today": 533,
+   "total": 11760,
+   "lang": "Rust",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
   },
   {
    "name": "immich-app/immich",
-   "today": 165,
-   "total": 122312,
+   "today": 682,
+   "total": 122957,
    "lang": "TypeScript",
    "desc": "High performance self-hosted photo and video management solution."
   },
   {
-   "name": "google-gemini/gemini-skills",
-   "today": 464,
-   "total": 7086,
-   "lang": "Python",
-   "desc": "Skills for the Gemini API, SDK and model/agent interactions"
+   "name": "openhackai/OpenHack",
+   "today": 511,
+   "total": 2935,
+   "lang": "TypeScript",
+   "desc": "The #1 Open Source Pentest Harness"
   },
   {
-   "name": "HKUDS/Vibe-Trading",
-   "today": 78,
-   "total": 40698,
+   "name": "ZigZagBoi1/V14.00-v14.23-Research",
+   "today": 42,
+   "total": 930,
+   "lang": "Assembly",
+   "desc": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own."
+  },
+  {
+   "name": "debpalash/VoiceStudio",
+   "today": 659,
+   "total": 131478,
    "lang": "Python",
-   "desc": "\"Vibe-Trading: Your Personal Trading Agent\""
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
   }
  ]
 }
