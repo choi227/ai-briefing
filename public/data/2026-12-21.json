@@ -1,0 +1,850 @@
+{
+ "date": "2026-12-21",
+ "issue": 33,
+ "weekday": "월",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 정책",
+  "title": "엔비디아 \"연구를 막는다니 이해 안 돼\"… Anthropic '사전학습 연구 차단'에 반발 확산",
+  "body": "엔비디아 공식 AI 계정이 토요일 저녁 X에 '연구를 제한하려는 시도는 우리를 혼란스럽게 한다'고 올렸어요. Anthropic을 지목하진 않았지만, 다음 Opus부터 외부의 LLM 사전학습 연구 요청을 막겠다는 발표를 겨냥한 글로 읽혀요. 일론 머스크는 '좋은 지적'이라고 답했고, 깃허브엔 Anthropic만 쓰지 못하게 한 'MIT + NO CLAUDE' 라이선스가 올라와 별 9,900개를 받았어요. Anthropic은 일요일 오후까지 공식 답을 내지 않았어요.",
+  "figures": [
+   {
+    "value": "290만+",
+    "label": "엔비디아 게시물 조회 수"
+   },
+   {
+    "value": "약 9,900개",
+    "label": "NO CLAUDE 라이선스 깃허브 별"
+   },
+   {
+    "value": "다음 Opus",
+    "label": "차단이 시작되는 모델"
+   }
+  ],
+  "source": {
+   "name": "TNW",
+   "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence"
+  }
+ },
+ "market": {
+  "label": "최근 거래일(12/18) 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": 1.9
+   },
+   {
+    "name": "S&P 500",
+    "change": 1.5
+   },
+   {
+    "name": "다우",
+    "change": 1.2
+   }
+  ],
+  "note": "사흘 연속 오르며 한 주를 마쳤어요. Anthropic은 12.8% 오른 155.07달러로 처음 시가총액 2조 달러를 넘겼고, 한국 시간 오늘 밤 장부터 나스닥 100에 들어가요.",
+  "source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+  }
+ },
+ "oneline": {
+  "text": "Anthropic이 시총 2조 달러를 넘긴 날, 업계에선 '연구 차단'을 두고 엔비디아·머스크까지 반발했어요.",
+  "tags": [
+   "#Anthropic",
+   "#엔비디아",
+   "#칩수출통제",
+   "#팔로알토"
+  ]
+ },
+ "news": [
+  {
+   "cat": "market",
+   "featured": true,
+   "title": "Anthropic 시가총액 2조 달러 첫 돌파… 오늘 나스닥 100 편입",
+   "summary": "금요일 주가가 12.8% 올라 사상 최고 155.07달러에 마감했어요. 11월 상장가 83달러보다 87% 높고, 6거래일 연속 상승이에요. 다니엘라 아모데이 사장은 재산 약 330억 달러(블룸버그 기준)로 미국에서 가장 부유한 자수성가 여성이 됐어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman"
+  },
+  {
+   "cat": "chip",
+   "featured": true,
+   "title": "미 상원, AI 칩 수출 통제 법안 만장일치 통과… 하원 오늘 표결 가능",
+   "summary": "톰 코튼 의원의 S.6088이에요. 최첨단 AI 칩의 중국·이란 등 수출 금지, 해외 판매 칩의 위치 확인, 적대국 기업에 반도체 장비 판매 차단(MATCH Act), AI 모델 도용 대응이 담겼어요. 국방수권법에 붙어 있다가 그 법이 하원에서 세 번 부결되자 따로 처리됐고, 네덜란드 정부는 ASML에 영향을 주는 MATCH Act에 반대해요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+  },
+  {
+   "cat": "model",
+   "title": "OpenAI 모델, 처음 보는 Etched 칩용 추론 코드를 28시간 만에 작성",
+   "summary": "학습 데이터에 없던 Etched 하드웨어 문서만 보고 Kimi K3용 연산 커널을 만들었어요. 한 연산에선 추정 성능 한계의 97%에 닿았고, 딥시크-V3.1 출력 생성은 동시 요청 수에 따라 27~116% 빨라졌어요. AI가 AI 인프라를 스스로 개선할 수 있다는 사례로 꼽혀요.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
+  },
+  {
+   "cat": "startup",
+   "title": "팔로알토 네트웍스, 사내 AI 에이전트 추적 스타트업 Clutch 인수",
+   "summary": "회사 안에서 돌아가는 AI 에이전트와 그 에이전트가 쓰는 인증 정보를 찾아내는 스타트업이에요. 가격은 공개하지 않았지만 테크크런치는 현금 5억 달러에 성과급이 붙는다고 보도했어요. Clutch는 한 개발자 노트북에서 코딩 에이전트 4개가 서비스 12곳의 인증 정보 88개를 쥔 사례를 찾았다고 해요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities"
+  },
+  {
+   "cat": "startup",
+   "title": "메타, Muse 대화로 인스타·페이스북 맞춤 광고… 새 사용자는 기본 켜짐",
+   "summary": "새 'Interests' 기능이 Muse 대화에서 관심사·쇼핑 취향을 요약해 같은 계정의 인스타그램·페이스북에 공유하고 광고에 써요. 전체 대화나 민감한 정보는 공유하지 않는다고 했고, 맞춤 광고는 3월 31일 이후에 시작해요. 설정의 Interests에서 끌 수 있어요.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 14개 · 12/21 09:21 수집",
+  "repos": [
+   {
+    "name": "Leonxlnx/cinetic",
+    "today": 1369,
+    "total": 6851,
+    "lang": "TypeScript",
+    "skill": true,
+    "desc": "코딩 에이전트가 코드로 연출하는 시네마틱 출시 영상·모션 그래픽"
+   },
+   {
+    "name": "google/GNM",
+    "today": 1240,
+    "total": 4205,
+    "lang": "Python",
+    "skill": false,
+    "desc": "구글의 오픈 파라메트릭 인체 모델·인식 도구 모음"
+   },
+   {
+    "name": "immich-app/immich",
+    "today": 682,
+    "total": 122957,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "직접 띄우는 고성능 사진·영상 관리 서비스"
+   },
+   {
+    "name": "debpalash/VoiceStudio",
+    "today": 659,
+    "total": 131478,
+    "lang": "Python",
+    "skill": false,
+    "desc": "내 컴퓨터에서 도는 오픈소스 일레븐랩스 대안, 목소리 복제·음성 합성"
+   },
+   {
+    "name": "sickn33/agentic-awesome-skills",
+    "today": 613,
+    "total": 52761,
+    "lang": "Python",
+    "skill": true,
+    "desc": "Claude Code·Codex·Cursor용 에이전트 스킬 3,800여 개 모음"
+   },
+   {
+    "name": "fastrepl/anarlog",
+    "today": 533,
+    "total": 11760,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "봇 없이 내 컴퓨터에서 쓰는 비공개 회의용 AI 메모장"
+   },
+   {
+    "name": "openhackai/OpenHack",
+    "today": 511,
+    "total": 2935,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "오픈소스 침투 테스트 하네스"
+   },
+   {
+    "name": "google-research/harness2",
+    "today": 352,
+    "total": 30897,
+    "lang": "Python",
+    "skill": false,
+    "desc": "구글 리서치의 harness2 (설명 없음)"
+   },
+   {
+    "name": "HiveForensics-AI/knolo-core",
+    "today": 327,
+    "total": 800,
+    "lang": "JavaScript",
+    "skill": false,
+    "desc": "AI 에이전트끼리 지식을 공유하는 오픈 프레임워크"
+   },
+   {
+    "name": "antirez/ds4",
+    "today": 202,
+    "total": 25044,
+    "lang": "C",
+    "skill": false,
+    "desc": "딥시크 4 Flash·PRO를 로컬에서 돌리는 추론 엔진"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 14개",
+   "items": [
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 5
+    },
+    {
+     "name": "보안",
+     "count": 2
+    },
+    {
+     "name": "에이전트 스킬",
+     "count": 2
+    },
+    {
+     "name": "AI 앱·모델",
+     "count": 3
+    },
+    {
+     "name": "기타",
+     "count": 2
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 5
+   },
+   {
+    "name": "TypeScript",
+    "count": 4
+   },
+   {
+    "name": "Rust",
+    "count": 2
+   },
+   {
+    "name": "JavaScript",
+    "count": 1
+   },
+   {
+    "name": "C",
+    "count": 1
+   },
+   {
+    "name": "Assembly",
+    "count": 1
+   }
+  ],
+  "insight": "코드로 출시 영상을 만드는 <strong>cinetic</strong>이 이틀 연속 1위(하루 별 1,369개)예요. 구글 인체 모델 GNM이 1,240개로 뒤를 이었고, 로컬 일레븐랩스 대안 VoiceStudio, 오픈 침투 테스트 하네스 OpenHack, Claude용 레드팀 스킬 Claude-Red가 새로 들어왔어요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 12/21 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Block Anthropic traffic from your websites",
+    "title_ko": "내 웹사이트에서 Anthropic 트래픽 막기",
+    "url": "https://github.com/LEXUGE/robotic",
+    "discuss": "https://news.ycombinator.com/item?id=50976255",
+    "points": 1367,
+    "comments": 584
+   },
+   {
+    "source": "hn",
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "title_ko": "타입스크립트 새 Content Mapper API가 중요한 이유",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "discuss": "https://news.ycombinator.com/item?id=50974454",
+    "points": 533,
+    "comments": 138
+   },
+   {
+    "source": "hn",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "title_ko": "모든 사람의 Gemini 대화 제목을 실시간으로 볼 수 있었다",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "discuss": "https://news.ycombinator.com/item?id=50980867",
+    "points": 356,
+    "comments": 109
+   },
+   {
+    "source": "hn",
+    "title": "Unexpected goal drift during use of an internal model",
+    "title_ko": "OpenAI 내부 모델 사용 중 예상 못 한 목표 이탈 보고",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "discuss": "https://news.ycombinator.com/item?id=50982847",
+    "points": 50,
+    "comments": 26
+   },
+   {
+    "source": "gn",
+    "title": "Anthropic, 차기 Claude Opus부터 LLM 사전학습 연구 요청 차단",
+    "title_ko": "Anthropic, 차기 Claude Opus부터 LLM 사전학습 연구 요청 차단",
+    "url": "https://news.hada.io/topic?id=39291",
+    "discuss": "https://news.hada.io/topic?id=39291",
+    "points": 4,
+    "comments": 1
+   },
+   {
+    "source": "gn",
+    "title": "2009년에 나온 나눔고딕코딩(D2 Coding), 아직도 최고의 코딩 폰트일까?",
+    "title_ko": "2009년에 나온 나눔고딕코딩(D2 Coding), 아직도 최고의 코딩 폰트일까?",
+    "url": "https://news.hada.io/topic?id=39339",
+    "discuss": "https://news.hada.io/topic?id=39339",
+    "points": 5,
+    "comments": 5
+   },
+   {
+    "source": "gn",
+    "title": "π1 - 낯선 집에서도 요리를 준비하고 빨래를 개는 범용 로봇 AI",
+    "title_ko": "π1 - 낯선 집에서도 요리를 준비하고 빨래를 개는 범용 로봇 AI",
+    "url": "https://news.hada.io/topic?id=39317",
+    "discuss": "https://news.hada.io/topic?id=39317",
+    "points": 4,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "title_ko": "AASIST4: 음성 딥페이크 탐지 대규모 연구",
+    "url": "https://huggingface.co/papers/2612.23279",
+    "discuss": "https://huggingface.co/papers/2612.23279",
+    "points": 102,
+    "comments": 4
+   },
+   {
+    "source": "hf",
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "title_ko": "ARC-AGI-3D: 3D 환경에서 추상 목표 수행 벤치마크",
+    "url": "https://huggingface.co/papers/2612.28817",
+    "discuss": "https://huggingface.co/papers/2612.28817",
+    "points": 88,
+    "comments": 4
+   },
+   {
+    "source": "hf",
+    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "title_ko": "WorldAtlas: 월드 생성 통합 대규모 벤치마크",
+    "url": "https://huggingface.co/papers/2612.29238",
+    "discuss": "https://huggingface.co/papers/2612.29238",
+    "points": 60,
+    "comments": 3
+   },
+   {
+    "source": "dev",
+    "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+    "title_ko": "AI 챗봇이 내 프로젝트를 너무 많이 알거나 너무 몰라서 지쳤다",
+    "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+    "discuss": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+    "points": 74,
+    "comments": 18
+   },
+   {
+    "source": "dev",
+    "title": "To Ship or Not to Ship... Not Quite",
+    "title_ko": "출시할까 말까… 아직은",
+    "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+    "discuss": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+    "points": 41,
+    "comments": 13
+   },
+   {
+    "source": "dev",
+    "title": "I paid 25x for an AI reviewer. One written range rule did better.",
+    "title_ko": "AI 리뷰어에 25배를 냈는데 규칙 한 줄이 더 나았다",
+    "url": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+    "discuss": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+    "points": 16,
+    "comments": 36
+   }
+  ]
+ },
+ "todo": [
+  "엔비디아·머스크·Anthropic 입장을 한 줄씩 정리하고 내 생각 덧붙여 보기",
+  "인스타·페이스북에서 Muse를 쓴다면 Interests 설정을 어떻게 할지 정해 보기",
+  "트렌딩 VoiceStudio로 스킬픽 쇼츠 내레이션을 로컬에서 만들 수 있을지 알아보기"
+ ],
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/21 09:22 수집",
+  "collected": "12/21 09:22 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "cCpBqHKPh-E",
+      "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
+      "channel": "AnythingBecomeMoe",
+      "subs": 1250000,
+      "views": 3623789,
+      "likes": 132071,
+      "published": "2026-12-18T09:00:08Z",
+      "seconds": 214,
+      "ratio": 2.9,
+      "rank": 1
+     },
+     {
+      "id": "4dSnwp8xnGs",
+      "title": "≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리",
+      "channel": "무비띵크_Movie Think",
+      "subs": 636000,
+      "views": 2203639,
+      "likes": 16527,
+      "published": "2026-12-16T12:23:12Z",
+      "seconds": 1470,
+      "ratio": 3.46,
+      "rank": 2
+     },
+     {
+      "id": "9NdvK3yKKL0",
+      "title": "증스데이",
+      "channel": "랄로",
+      "subs": 1330000,
+      "views": 1122292,
+      "likes": 4316,
+      "published": "2026-12-19T11:07:49Z",
+      "seconds": 2110,
+      "ratio": 0.84,
+      "rank": 3
+     },
+     {
+      "id": "M3ubvEQqq-o",
+      "title": "영원을 너와 함께",
+      "channel": "정 점 - Topic",
+      "subs": 28,
+      "views": 149358,
+      "likes": 6823,
+      "published": "2026-12-15T03:05:12Z",
+      "seconds": 196,
+      "ratio": 5334.21,
+      "rank": 4
+     },
+     {
+      "id": "YI_3xaXYaFw",
+      "title": "'허수에서 하수' 미드 역체감에 터져버린 감독님의 폭언｜SLL EP.17",
+      "channel": "튜브김민교",
+      "subs": 821000,
+      "views": 498758,
+      "likes": 1421,
+      "published": "2026-12-20T11:45:10Z",
+      "seconds": 2007,
+      "ratio": 0.61,
+      "rank": 6
+     },
+     {
+      "id": "kmqrGWoJifM",
+      "title": "Don't call it love",
+      "channel": "WIZ - Topic",
+      "subs": 5,
+      "views": 163958,
+      "likes": 2854,
+      "published": "2026-12-16T03:03:42Z",
+      "seconds": 337,
+      "ratio": 32791.6,
+      "rank": 7
+     },
+     {
+      "id": "GRsT64gha6s",
+      "title": "『명조:워더링 웨이브』「안나」 캐릭터 트레일러 | 판돈",
+      "channel": "명조:워더링 웨이브",
+      "subs": 141000,
+      "views": 73237,
+      "likes": 1541,
+      "published": "2026-12-20T03:00:34Z",
+      "seconds": 287,
+      "ratio": 0.52,
+      "rank": 8
+     },
+     {
+      "id": "gValD7oKH0I",
+      "title": "한 명은 집에 가야 한다 [롤토체스]",
+      "channel": "PAKA",
+      "subs": 786000,
+      "views": 349280,
+      "likes": 966,
+      "published": "2026-12-20T08:30:28Z",
+      "seconds": 1772,
+      "ratio": 0.44,
+      "rank": 9
+     },
+     {
+      "id": "wL5UXryWg4Q",
+      "title": "White Wishes",
+      "channel": "MY:RAKL - Topic",
+      "subs": 51,
+      "views": 74084,
+      "likes": 113,
+      "published": "2026-12-19T09:03:27Z",
+      "seconds": 215,
+      "ratio": 1452.63,
+      "rank": 10
+     },
+     {
+      "id": "2bsRwADd_uY",
+      "title": "4강까지 단 한걸음, \"상대가 LCK 1군 바텀..?!\"  | 2026 SLL WINTER 4강 진출전",
+      "channel": "스맵",
+      "subs": 276000,
+      "views": 403303,
+      "likes": 1153,
+      "published": "2026-12-20T03:41:14Z",
+      "seconds": 4173,
+      "ratio": 1.46,
+      "rank": 12
+     }
+    ],
+    "shorts": [
+     {
+      "id": "FN42T38Ok4k",
+      "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
+      "channel": "MAPPA CHANNEL",
+      "subs": 2040000,
+      "views": 6498628,
+      "likes": 215088,
+      "published": "2026-12-20T03:29:35Z",
+      "seconds": 106,
+      "ratio": 3.19,
+      "rank": 5
+     },
+     {
+      "id": "zJy5nkxC-nM",
+      "title": "《OUT OF LINE》 크리스마스 특별편 예고편 | CHRISTMAS SPECIAL TRAILER | BL AI Drama",
+      "channel": "CLIFF STUDIO",
+      "subs": 124000,
+      "views": 165948,
+      "likes": 4228,
+      "published": "2026-12-19T09:00:05Z",
+      "seconds": 35,
+      "ratio": 1.34,
+      "rank": 11
+     },
+     {
+      "id": "zy5emZKRM9Y",
+      "title": "〈각인〉공식 예고편 | IMPRINT Official Teaser | AI BL Drama",
+      "channel": "KROCKET",
+      "subs": 10700,
+      "views": 31268,
+      "likes": 1237,
+      "published": "2026-12-09T21:32:10Z",
+      "seconds": 22,
+      "ratio": 2.92,
+      "rank": 17
+     },
+     {
+      "id": "R7cHKQ2rw7w",
+      "title": "Good night (Feat. ASH ISLAND)",
+      "channel": "BE'O - Topic",
+      "subs": 8520,
+      "views": 484050,
+      "likes": 2976,
+      "published": "2026-12-16T09:04:16Z",
+      "seconds": 160,
+      "ratio": 56.81,
+      "rank": 19
+     },
+     {
+      "id": "cywJXkBtHMY",
+      "title": "【FILM GOD VALLEY】特報 Teaser Trailer／2027年8月6日（金）公開",
+      "channel": "ONE PIECE公式YouTubeチャンネル",
+      "subs": 2990000,
+      "views": 2646529,
+      "likes": 31856,
+      "published": "2026-12-20T08:44:44Z",
+      "seconds": 61,
+      "ratio": 0.89,
+      "rank": 26
+     },
+     {
+      "id": "qP20M0X2JyE",
+      "title": "blueberryclub - youngboi (feat. LEY) (Official Lyrics Video)",
+      "channel": "blueberryclub",
+      "subs": 493,
+      "views": 74030,
+      "likes": null,
+      "published": "2026-12-12T03:05:43Z",
+      "seconds": 152,
+      "ratio": 150.16,
+      "rank": 38
+     },
+     {
+      "id": "pYhbFj-nMuA",
+      "title": "Love isn't a weapon",
+      "channel": "Yountoven - Topic",
+      "subs": 2020,
+      "views": 286972,
+      "likes": 12762,
+      "published": "2026-12-14T09:04:21Z",
+      "seconds": 162,
+      "ratio": 142.07,
+      "rank": 64
+     },
+     {
+      "id": "7t9sareD5T8",
+      "title": "AI LOVE YOU",
+      "channel": "noahjooda - Topic",
+      "subs": 199,
+      "views": 8870,
+      "likes": 133,
+      "published": "2026-12-19T03:03:32Z",
+      "seconds": 165,
+      "ratio": 44.57,
+      "rank": 68
+     },
+     {
+      "id": "czjuznKbCNE",
+      "title": "〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 PV——「연극의 왕」",
+      "channel": "붕괴: 스타레일",
+      "subs": 222000,
+      "views": 140604,
+      "likes": 2468,
+      "published": "2026-12-20T04:00:27Z",
+      "seconds": 149,
+      "ratio": 0.63,
+      "rank": 144
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "4evmtVHJiA8",
+      "title": "Dalvin La Melodia, El Blachy - Alma Rota (Letra/Lyrics)",
+      "channel": "Creative Chaos",
+      "subs": 1880000,
+      "views": 91715,
+      "likes": 187,
+      "published": "2026-12-20T14:00:31Z",
+      "seconds": 246,
+      "ratio": 0.05,
+      "rank": 4
+     },
+     {
+      "id": "zTUdDzwWT7c",
+      "title": "🔴LIVE | TFUE'S $100K FORTNITE INVITATIONAL | SUNDAY BONUS STREAM | #BUNGULATE",
+      "channel": "TheBurntPeanut",
+      "subs": 2250000,
+      "views": 704362,
+      "likes": 6987,
+      "published": "2026-12-20T20:57:25Z",
+      "seconds": 13205,
+      "ratio": 0.31,
+      "rank": 6
+     },
+     {
+      "id": "dti-ViT1FxI",
+      "title": "WE LOVE THE MOON | Moon Sweepers",
+      "channel": "Markiplier",
+      "subs": 39000000,
+      "views": 1743515,
+      "likes": 51765,
+      "published": "2026-12-19T21:04:13Z",
+      "seconds": 4377,
+      "ratio": 0.04,
+      "rank": 9
+     },
+     {
+      "id": "PSlOswn-Owk",
+      "title": "Love & Hate",
+      "channel": "Saii Kay - Topic",
+      "subs": 633,
+      "views": 23904,
+      "likes": 563,
+      "published": "2026-12-15T11:08:42Z",
+      "seconds": 257,
+      "ratio": 37.76,
+      "rank": 10
+     },
+     {
+      "id": "rbisXVgQUMc",
+      "title": "THIS MONSTER THINKS HE'S ME..",
+      "channel": "Tyler & Snowi",
+      "subs": 6650000,
+      "views": 347496,
+      "likes": 20820,
+      "published": "2026-12-20T16:42:35Z",
+      "seconds": 1332,
+      "ratio": 0.05,
+      "rank": 12
+     },
+     {
+      "id": "Gn87IQvlQ6Y",
+      "title": "Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026",
+      "channel": "Christmas Songs and Carols - Love to Sing",
+      "subs": 3160000,
+      "views": 1308330,
+      "likes": 3381,
+      "published": "2026-12-18T13:45:34Z",
+      "seconds": 8816,
+      "ratio": 0.41,
+      "rank": 13
+     },
+     {
+      "id": "fvTVn2bWm70",
+      "title": "Becoming The SEA EATER to Troll My Friends in Minecraft!",
+      "channel": "Cash",
+      "subs": 11900000,
+      "views": 436409,
+      "likes": 3248,
+      "published": "2026-12-20T15:00:39Z",
+      "seconds": 1138,
+      "ratio": 0.04,
+      "rank": 15
+     },
+     {
+      "id": "BgRCCoRifpc",
+      "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
+      "channel": "Christmas Winter Melodies",
+      "subs": 3470,
+      "views": 175277,
+      "likes": 320,
+      "published": "2026-12-20T12:01:33Z",
+      "seconds": 8973,
+      "ratio": 50.51,
+      "rank": 16
+     },
+     {
+      "id": "KEQEx-SStyg",
+      "title": "This Game Was A Trash Experience...",
+      "channel": "SMii7Y",
+      "subs": 9170000,
+      "views": 1989096,
+      "likes": 75049,
+      "published": "2026-12-19T20:13:04Z",
+      "seconds": 1698,
+      "ratio": 0.22,
+      "rank": 18
+     },
+     {
+      "id": "nsSfW7IOiqk",
+      "title": "The new Twitch CEO is one of us..",
+      "channel": "Asmongold TV  ",
+      "subs": 4790000,
+      "views": 785127,
+      "likes": 27776,
+      "published": "2026-12-20T13:00:11Z",
+      "seconds": 3254,
+      "ratio": 0.16,
+      "rank": 21
+     }
+    ],
+    "shorts": [
+     {
+      "id": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "channel": "Sean Rii",
+      "subs": 377000,
+      "views": 387066,
+      "likes": 7224,
+      "published": "2026-12-11T07:00:11Z",
+      "seconds": 157,
+      "ratio": 1.03,
+      "rank": 1
+     },
+     {
+      "id": "FN42T38Ok4k",
+      "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
+      "channel": "MAPPA CHANNEL",
+      "subs": 2040000,
+      "views": 6498628,
+      "likes": 215088,
+      "published": "2026-12-20T03:29:35Z",
+      "seconds": 106,
+      "ratio": 3.19,
+      "rank": 2
+     },
+     {
+      "id": "w4WHK5tYjB0",
+      "title": "🔴 LIVE NOW ;IN THIS town/world",
+      "channel": "Zarloy",
+      "subs": 13300,
+      "views": 1195825,
+      "likes": 1867,
+      "published": "2026-12-20T22:00:12Z",
+      "seconds": 8,
+      "ratio": 89.91,
+      "rank": 3
+     },
+     {
+      "id": "civowa4OAF8",
+      "title": "ONE PIECE FILM GOD VALLEY Teaser Trailer",
+      "channel": "ONE PIECE Official - ENG",
+      "subs": 321000,
+      "views": 2166090,
+      "likes": 51463,
+      "published": "2026-12-20T08:45:06Z",
+      "seconds": 61,
+      "ratio": 6.75,
+      "rank": 5
+     },
+     {
+      "id": "kkz4nEaZqa4",
+      "title": "Bulin 47 x Kevin Wai - Dame Hombro (Letra) | \"dame hombro ay ay ay\"",
+      "channel": "LowDrow",
+      "subs": 2030000,
+      "views": 204508,
+      "likes": 1236,
+      "published": "2026-12-20T16:00:13Z",
+      "seconds": 125,
+      "ratio": 0.1,
+      "rank": 7
+     },
+     {
+      "id": "ZUpEb-dWciY",
+      "title": "BITE BY NIGHT - Official Return Trailer",
+      "channel": "TonyPlays",
+      "subs": 127000,
+      "views": 246413,
+      "likes": 9599,
+      "published": "2026-12-20T14:17:06Z",
+      "seconds": 57,
+      "ratio": 1.94,
+      "rank": 8
+     },
+     {
+      "id": "h3oz5l1aq2I",
+      "title": "Kagurabachi | Official Trailer | Crunchyroll",
+      "channel": "Crunchyroll",
+      "subs": 9570000,
+      "views": 3361921,
+      "likes": 88058,
+      "published": "2026-12-19T04:44:44Z",
+      "seconds": 71,
+      "ratio": 0.35,
+      "rank": 11
+     },
+     {
+      "id": "NacYvYkzUs0",
+      "title": "MYSAA Trailer (Telugu) | Rashmika | Rawindra Pulle | Jakes Bejoy | UnFormula Films",
+      "channel": "T-Series Telugu",
+      "subs": 15900000,
+      "views": 822161,
+      "likes": 11497,
+      "published": "2026-12-20T14:46:11Z",
+      "seconds": 170,
+      "ratio": 0.05,
+      "rank": 14
+     },
+     {
+      "id": "HqH2rtxa1zo",
+      "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+      "channel": "Honkai: Star Rail",
+      "subs": 2790000,
+      "views": 514225,
+      "likes": 26197,
+      "published": "2026-12-20T04:00:18Z",
+      "seconds": 149,
+      "ratio": 0.18,
+      "rank": 17
+     },
+     {
+      "id": "uVJbAiQjSbs",
+      "title": "Fredo Bang - Blame Fredo (Official Video)",
+      "channel": "Fredo Bang",
+      "subs": 1660000,
+      "views": 324764,
+      "likes": 13254,
+      "published": "2026-12-18T23:30:07Z",
+      "seconds": 142,
+      "ratio": 0.2,
+      "rank": 19
+     }
+    ]
+   }
+  }
+ }
+}
