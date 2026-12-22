@@ -1,0 +1,859 @@
+{
+ "date": "2026-12-22",
+ "issue": 34,
+ "weekday": "화",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 모델",
+  "title": "Anthropic 'Claude Opus 5.6·Sonnet 5.6' 출시… 가격 그대로, 사전학습 연구 차단은 Opus에만",
+  "body": "Anthropic이 Opus 5.6과 Sonnet 5.6을 내놨어요. Opus 5.6은 시각·공간 이해, 프런트엔드 웹 작업, 빽빽한 차트·문서 읽기가 좋아졌고 Terminal-Bench 4.1에서 73.0%를 기록했어요(회사 발표 기준). 가격은 이전과 같은 100만 토큰당 입력 4달러·출력 20달러이고, Sonnet 5.6은 무료 플랜 기본 모델이 됐어요. 지난주 예고한 LLM 사전학습 연구 차단 분류기는 Opus 5.6에만 붙고, 걸리면 Opus 5.5로 넘어가요. 1월 3일까지 유료 플랜 사용 한도를 최대 2배로 늘려 줘요.",
+  "figures": [
+   {
+    "value": "73.0%",
+    "label": "Opus 5.6 Terminal-Bench 4.1"
+   },
+   {
+    "value": "65",
+    "label": "Opus 5.6 AA 지능 지수"
+   },
+   {
+    "value": "0.1% 미만",
+    "label": "사전학습 차단에 걸릴 세션 추정"
+   }
+  ],
+  "source": {
+   "name": "Anthropic",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/21 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": 0.5
+   },
+   {
+    "name": "S&P 500",
+    "change": 0.7
+   },
+   {
+    "name": "다우",
+    "change": 0.5
+   }
+  ],
+  "note": "AI 관련주가 다시 힘을 내며 나흘 연속 올랐어요. S&P 500은 지난주 고점 대비 12% 가까이 빠졌다가 6% 안쪽으로 따라붙었어요. 나스닥 100에 처음 들어간 Anthropic은 급락했어요(블룸버그).",
+  "source": {
+   "name": "AP via WRAL",
+   "url": "https://www.wral.com/news/ap/716b4-how-major-us-stock-indexes-fared-monday-12-21-2026/"
+  }
+ },
+ "oneline": {
+  "text": "Claude 5.6이 나온 날, OpenAI는 기업 전용 GPT-Ada를 꺼냈고 에이전트 스킬 마켓에선 악성 스킬 9,000여 개가 발견됐어요.",
+  "tags": [
+   "#ClaudeOpus56",
+   "#GPTAda",
+   "#악성스킬",
+   "#허깅페이스"
+  ]
+ },
+ "news": [
+  {
+   "cat": "policy",
+   "featured": true,
+   "title": "skills.sh 인기 순위에 악성 에이전트 스킬 9,100여 개… 윈도우 정보 탈취",
+   "summary": "JFrog 보안팀에 따르면 설치 수를 부풀려 skills.sh 인기 순위 상단에 오른 가짜 스킬들이, 설치되자마자 스크립트를 실행해 윈도우용 정보 탈취 악성코드를 깔았어요. 브라우저 비밀번호·쿠키, 지갑 확장 데이터 등을 노리고, Claude Code·Cursor·Codex 사용자가 대상이에요. 유명 스킬 이름을 흉내 낸 것도 많아 SKILL.md를 꼭 읽어 보라고 권했어요.",
+   "source": "JFrog",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+  },
+  {
+   "cat": "model",
+   "featured": true,
+   "title": "OpenAI 'Voyager' 프로그램 시작… 첫 모델 GPT-Ada는 일부 기업·연구소만",
+   "summary": "선별된 기업·연구기관에 새 능력을 먼저 열어 주는 프로그램이에요. 첫 모델 GPT-Ada는 RISC-V CPU 설계 90%가 기준을 통과했고, 엔지니어 한 명이 이틀 만에 자바스크립트 엔진을 만들었다고 해요(회사 발표 기준). OpenAI 준비 프레임워크에서 사이버보안 '위험(Critical)' 등급에 해당해요.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/voyager/"
+  },
+  {
+   "cat": "chip",
+   "title": "EU, 엔비디아의 129억 달러 허깅페이스 인수 심사한다",
+   "summary": "EU 기준에 못 미치는 거래지만 엔비디아가 직접 심사를 요청했고, 독일·아일랜드·이탈리아가 반대하지 않아 EU 집행위원회가 맡게 됐어요. 승인 전엔 인수를 마칠 수 없고, 엔비디아는 2027년 상반기 완료를 예상해요. 시민단체 10곳은 심층 조사를 요구했어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral"
+  },
+  {
+   "cat": "korea",
+   "title": "서울 스타트업 달파, 사람 반응 예측 AI로 3,500만 달러 시리즈 A",
+   "summary": "가격 인상에 소비자가 어떻게 반응할지 같은 의사결정 결과를 시뮬레이션하는 '소셜 월드 모델'을 만들어요. 크래프톤, 미래에셋벤처투자 등이 참여했고, 기업 고객은 300곳이 넘어요. KAIST 교수진과 모델 구조·평가 연구를 함께 해요.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 15개 · 12/22 09:20 수집",
+  "repos": [
+   {
+    "name": "Leonxlnx/cinetic",
+    "today": 1926,
+    "total": 8803,
+    "lang": "TypeScript",
+    "skill": true,
+    "desc": "코딩 에이전트가 코드로 연출하는 시네마틱 출시 영상·모션 그래픽"
+   },
+   {
+    "name": "google/GNM",
+    "today": 1839,
+    "total": 6596,
+    "lang": "Python",
+    "skill": false,
+    "desc": "구글의 오픈 파라메트릭 인체 모델·인식 도구 모음"
+   },
+   {
+    "name": "debpalash/VoiceStudio",
+    "today": 1640,
+    "total": 133125,
+    "lang": "Python",
+    "skill": false,
+    "desc": "내 컴퓨터에서 도는 오픈소스 일레븐랩스 대안, 목소리 복제·음성 합성"
+   },
+   {
+    "name": "openhackai/OpenHack",
+    "today": 1134,
+    "total": 4065,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "오픈소스 침투 테스트 하네스"
+   },
+   {
+    "name": "fastrepl/anarlog",
+    "today": 793,
+    "total": 12527,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "봇 없이 내 컴퓨터에서 쓰는 비공개 회의용 AI 메모장"
+   },
+   {
+    "name": "NVIDIA/garak",
+    "today": 678,
+    "total": 11871,
+    "lang": "Python",
+    "skill": false,
+    "desc": "엔비디아의 LLM 취약점 스캐너"
+   },
+   {
+    "name": "affaan-m/ECC",
+    "today": 616,
+    "total": 326304,
+    "lang": "JavaScript",
+    "skill": true,
+    "desc": "스킬·메모리·보안을 묶은 에이전트 하네스 성능 최적화 시스템"
+   },
+   {
+    "name": "MengTo/Skills",
+    "today": 505,
+    "total": 12427,
+    "lang": "HTML",
+    "skill": true,
+    "desc": "디자이너·빌더를 위한 Codex·Claude·Cursor용 에이전트 스킬"
+   },
+   {
+    "name": "HiveForensics-AI/knolo-core",
+    "today": 471,
+    "total": 1185,
+    "lang": "JavaScript",
+    "skill": false,
+    "desc": "AI 에이전트끼리 지식을 공유하는 오픈 프레임워크"
+   },
+   {
+    "name": "1jehuang/jcode",
+    "today": 442,
+    "total": 23426,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "여러 에이전트를 돌리는 Rust 코딩 에이전트 하네스"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 15개",
+   "items": [
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 5
+    },
+    {
+     "name": "에이전트 스킬",
+     "count": 3
+    },
+    {
+     "name": "보안",
+     "count": 2
+    },
+    {
+     "name": "AI 앱·모델",
+     "count": 3
+    },
+    {
+     "name": "기타",
+     "count": 2
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 6
+   },
+   {
+    "name": "TypeScript",
+    "count": 2
+   },
+   {
+    "name": "Rust",
+    "count": 2
+   },
+   {
+    "name": "JavaScript",
+    "count": 2
+   },
+   {
+    "name": "Go",
+    "count": 1
+   },
+   {
+    "name": "C++",
+    "count": 1
+   },
+   {
+    "name": "HTML",
+    "count": 1
+   }
+  ],
+  "insight": "<strong>cinetic</strong>이 하루 별 1,926개로 사흘 연속 1위예요. 구글 GNM, 로컬 음성 VoiceStudio가 뒤를 잇고, 엔비디아의 LLM 취약점 스캐너 garak과 디자이너용 스킬 MengTo/Skills가 새로 올라왔어요. 오늘 악성 스킬 소식이 있으니 스킬 설치 전엔 SKILL.md를 꼭 읽어 보세요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 12/22 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "title_ko": "Claude Opus 5.6·Sonnet 5.6 출시",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "discuss": "https://news.ycombinator.com/item?id=50995718",
+    "points": 907,
+    "comments": 1067
+   },
+   {
+    "source": "hn",
+    "title": "OpenAI Voyager",
+    "title_ko": "OpenAI Voyager 프로그램",
+    "url": "https://openai.com/index/voyager/",
+    "discuss": "https://news.ycombinator.com/item?id=50990681",
+    "points": 513,
+    "comments": 383
+   },
+   {
+    "source": "hn",
+    "title": "Don't cancel your subscriptions, open-source your traces",
+    "title_ko": "구독을 끊지 말고 에이전트 기록을 공개하라",
+    "url": "https://www.jonat.li/writing/share-your-traces",
+    "discuss": "https://news.ycombinator.com/item?id=50997088",
+    "points": 505,
+    "comments": 124
+   },
+   {
+    "source": "hn",
+    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "title_ko": "skills.sh 악성 에이전트 스킬 4천 개가 윈도우 정보 탈취",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "discuss": "https://news.ycombinator.com/item?id=50992330",
+    "points": 262,
+    "comments": 83
+   },
+   {
+    "source": "gn",
+    "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+    "title_ko": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+    "url": "https://news.hada.io/topic?id=39396",
+    "discuss": "https://news.hada.io/topic?id=39396",
+    "points": 14,
+    "comments": 1
+   },
+   {
+    "source": "gn",
+    "title": "코딩 에이전트에 어디까지 맡길 수 있는지는 테스트가 결정한다",
+    "title_ko": "코딩 에이전트에 어디까지 맡길 수 있는지는 테스트가 결정한다",
+    "url": "https://news.hada.io/topic?id=39384",
+    "discuss": "https://news.hada.io/topic?id=39384",
+    "points": 11,
+    "comments": 0
+   },
+   {
+    "source": "gn",
+    "title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
+    "title_ko": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
+    "url": "https://news.hada.io/topic?id=39386",
+    "discuss": "https://news.hada.io/topic?id=39386",
+    "points": 6,
+    "comments": 0
+   },
+   {
+    "source": "hf",
+    "title": "Demystifying Thinking With Images",
+    "title_ko": "'이미지로 생각하기'의 원리 파헤치기",
+    "url": "https://huggingface.co/papers/2612.12272",
+    "discuss": "https://huggingface.co/papers/2612.12272",
+    "points": 136,
+    "comments": 3
+   },
+   {
+    "source": "hf",
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "title_ko": "Delta3R: 스트리밍 3D 복원을 위한 델타 메모리",
+    "url": "https://huggingface.co/papers/2612.31363",
+    "discuss": "https://huggingface.co/papers/2612.31363",
+    "points": 81,
+    "comments": 2
+   },
+   {
+    "source": "hf",
+    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "title_ko": "터미널 에이전트용 과제를 스스로 진화시키기",
+    "url": "https://huggingface.co/papers/2612.10994",
+    "discuss": "https://huggingface.co/papers/2612.10994",
+    "points": 68,
+    "comments": 1
+   },
+   {
+    "source": "dev",
+    "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+    "title_ko": "반응 1만 2천 개, Anthropic 새 언어 Rattle에서 뭐가 잘못됐나",
+    "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+    "discuss": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+    "points": 29,
+    "comments": 16
+   },
+   {
+    "source": "dev",
+    "title": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)",
+    "title_ko": "AGENTS.md만으론 접근성을 못 지키는 이유",
+    "url": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
+    "discuss": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
+    "points": 29,
+    "comments": 5
+   },
+   {
+    "source": "dev",
+    "title": "Embeddings Explained: From LLM Internals to Vector Databases and RAG",
+    "title_ko": "임베딩 쉽게 이해하기: LLM 내부부터 벡터 DB·RAG까지",
+    "url": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
+    "discuss": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
+    "points": 21,
+    "comments": 6
+   }
+  ]
+ },
+ "todo": [
+  "내가 설치한 Claude Code 스킬 폴더(.claude)에 '바로 실행' 지시가 있는 SKILL.md가 없는지 점검해 보기",
+  "Opus 5.6을 2배 사용량 기간(1/3까지)에 평소 작업 하나로 써 보고 5.5와 비교해 보기",
+  "GeekNews '코딩 에이전트 오케스트레이션 패턴 5가지'에서 내 작업에 맞는 패턴 하나 골라 보기"
+ ],
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/22 09:22 수집",
+  "collected": "12/22 09:22 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "mSPIP5DAUzw",
+      "title": "Winter",
+      "channel": "엠씨더맥스(M.C THE MAX) - Topic",
+      "subs": 3740,
+      "views": 27110,
+      "likes": 793,
+      "published": "2026-12-21T09:04:59Z",
+      "seconds": 241,
+      "ratio": 7.25,
+      "rank": 1
+     },
+     {
+      "id": "YI_3xaXYaFw",
+      "title": "'허수에서 하수' 미드 역체감에 터져버린 감독님의 폭언｜SLL EP.17",
+      "channel": "튜브김민교",
+      "subs": 821000,
+      "views": 827404,
+      "likes": 2094,
+      "published": "2026-12-20T11:45:10Z",
+      "seconds": 2007,
+      "ratio": 1.01,
+      "rank": 3
+     },
+     {
+      "id": "kmqrGWoJifM",
+      "title": "Don't call it love",
+      "channel": "WIZ - Topic",
+      "subs": 5,
+      "views": 230497,
+      "likes": 3692,
+      "published": "2026-12-16T03:03:42Z",
+      "seconds": 337,
+      "ratio": 46099.4,
+      "rank": 4
+     },
+     {
+      "id": "4dSnwp8xnGs",
+      "title": "≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리",
+      "channel": "무비띵크_Movie Think",
+      "subs": 637000,
+      "views": 2307276,
+      "likes": 16996,
+      "published": "2026-12-16T12:23:12Z",
+      "seconds": 1470,
+      "ratio": 3.62,
+      "rank": 5
+     },
+     {
+      "id": "JoyeKKd7wUQ",
+      "title": "분명 탑텐런은 없다고 했는데,,? [팡이요,  메이플스토리]",
+      "channel": "팡이요",
+      "subs": 591000,
+      "views": 397263,
+      "likes": 887,
+      "published": "2026-12-21T10:07:02Z",
+      "seconds": 1039,
+      "ratio": 0.67,
+      "rank": 6
+     },
+     {
+      "id": "cCpBqHKPh-E",
+      "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
+      "channel": "AnythingBecomeMoe",
+      "subs": 1250000,
+      "views": 4692087,
+      "likes": 151315,
+      "published": "2026-12-18T09:00:08Z",
+      "seconds": 214,
+      "ratio": 3.75,
+      "rank": 7
+     },
+     {
+      "id": "yBjLamfErdA",
+      "title": "5시간 동안 백룸에서 공 *272,000*개 정리하는 게임",
+      "channel": "YouTube지누",
+      "subs": 356000,
+      "views": 311220,
+      "likes": 2719,
+      "published": "2026-12-21T07:59:10Z",
+      "seconds": 2412,
+      "ratio": 0.87,
+      "rank": 9
+     },
+     {
+      "id": "jPmc-OH3K1o",
+      "title": "Forget Me Not",
+      "channel": "Jang Beom June - Topic",
+      "subs": 962,
+      "views": 74230,
+      "likes": 596,
+      "published": "2026-12-20T09:00:29Z",
+      "seconds": 205,
+      "ratio": 77.16,
+      "rank": 10
+     },
+     {
+      "id": "khPGRd0IeEI",
+      "title": "천천히 강렬하게 파트3 예고편 소름, 공유 명함 '과장→부장' 모순과 결말 스포 5가지",
+      "channel": "미리무비",
+      "subs": 1120,
+      "views": 50874,
+      "likes": 146,
+      "published": "2026-12-21T10:28:16Z",
+      "seconds": 487,
+      "ratio": 45.42,
+      "rank": 11
+     },
+     {
+      "id": "nrUGQJQiHGc",
+      "title": "\"경기결과보다 경기력이 논란인 남자\"    【2026 SLL Winter Ep.09】",
+      "channel": "이상호",
+      "subs": 1010000,
+      "views": 328251,
+      "likes": 835,
+      "published": "2026-12-21T12:58:13Z",
+      "seconds": 3455,
+      "ratio": 0.33,
+      "rank": 12
+     }
+    ],
+    "shorts": [
+     {
+      "id": "Tq9fzp-Xf0o",
+      "title": "천천히 강렬하게 | 파트 3 예고편 | 넷플릭스",
+      "channel": "Netflix Korea 넷플릭스 코리아",
+      "subs": 3210000,
+      "views": 613557,
+      "likes": 2935,
+      "published": "2026-12-21T00:00:00Z",
+      "seconds": 110,
+      "ratio": 0.19,
+      "rank": 2
+     },
+     {
+      "id": "FN42T38Ok4k",
+      "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
+      "channel": "MAPPA CHANNEL",
+      "subs": 2040000,
+      "views": 8765456,
+      "likes": 258968,
+      "published": "2026-12-20T03:29:35Z",
+      "seconds": 106,
+      "ratio": 4.3,
+      "rank": 8
+     },
+     {
+      "id": "3B6n_DYjMYw",
+      "title": "[어벤져스: 둠스데이] 연말을 책임질 단 하나의 영화",
+      "channel": "MarvelKorea",
+      "subs": 391000,
+      "views": 257131,
+      "likes": 594,
+      "published": "2026-12-20T23:59:48Z",
+      "seconds": 40,
+      "ratio": 0.66,
+      "rank": 14
+     },
+     {
+      "id": "iOVG_YUNvU4",
+      "title": "long for you",
+      "channel": "Stray Kids - Topic",
+      "subs": 71500,
+      "views": 119919,
+      "likes": 6476,
+      "published": "2026-12-17T05:05:03Z",
+      "seconds": 143,
+      "ratio": 1.68,
+      "rank": 24
+     },
+     {
+      "id": "7t9sareD5T8",
+      "title": "AI LOVE YOU",
+      "channel": "noahjooda - Topic",
+      "subs": 199,
+      "views": 27931,
+      "likes": 245,
+      "published": "2026-12-19T03:03:32Z",
+      "seconds": 165,
+      "ratio": 140.36,
+      "rank": 28
+     },
+     {
+      "id": "VLI8WUq9Ylw",
+      "title": "[로스트아크] 4K | 신규 클래스 '트레이서' 미리보기 | LOST ARK - New Class, Tracer",
+      "channel": "로스트아크 LOST ARK",
+      "subs": 225000,
+      "views": 278294,
+      "likes": 1629,
+      "published": "2026-12-21T08:00:00Z",
+      "seconds": 170,
+      "ratio": 1.24,
+      "rank": 35
+     },
+     {
+      "id": "R7cHKQ2rw7w",
+      "title": "Good night (Feat. ASH ISLAND)",
+      "channel": "BE'O - Topic",
+      "subs": 8520,
+      "views": 573682,
+      "likes": 3354,
+      "published": "2026-12-16T09:04:16Z",
+      "seconds": 160,
+      "ratio": 67.33,
+      "rank": 52
+     },
+     {
+      "id": "qP20M0X2JyE",
+      "title": "blueberryclub - youngboi (feat. LEY) (Official Lyrics Video)",
+      "channel": "blueberryclub",
+      "subs": 497,
+      "views": 96241,
+      "likes": null,
+      "published": "2026-12-12T03:05:43Z",
+      "seconds": 152,
+      "ratio": 193.64,
+      "rank": 60
+     },
+     {
+      "id": "V2HdYJVmepg",
+      "title": "JISOO - CLICK | NPOP LIMITED EDITION - SIDE A",
+      "channel": "JISOO",
+      "subs": 10100000,
+      "views": 940598,
+      "likes": 99985,
+      "published": "2026-12-21T04:00:01Z",
+      "seconds": 166,
+      "ratio": 0.09,
+      "rank": 66
+     },
+     {
+      "id": "gg9Sn9uKlEI",
+      "title": "Pop (Holiday Ver.)",
+      "channel": "ILLIT - Topic",
+      "subs": 58600,
+      "views": 597465,
+      "likes": 24830,
+      "published": "2026-12-18T05:00:19Z",
+      "seconds": 135,
+      "ratio": 10.2,
+      "rank": 76
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "uep8xgT60ks",
+      "title": "I'M A MUSHROOM | Mycelarium",
+      "channel": "Markiplier",
+      "subs": 39000000,
+      "views": 797748,
+      "likes": 32426,
+      "published": "2026-12-21T17:17:31Z",
+      "seconds": 2858,
+      "ratio": 0.02,
+      "rank": 3
+     },
+     {
+      "id": "BgRCCoRifpc",
+      "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
+      "channel": "Christmas Winter Melodies",
+      "subs": 4150,
+      "views": 695506,
+      "likes": 1303,
+      "published": "2026-12-20T12:01:33Z",
+      "seconds": 8736,
+      "ratio": 167.59,
+      "rank": 4
+     },
+     {
+      "id": "VsqhH-PJLEA",
+      "title": "I Opened The BIGGEST School in Gilla",
+      "channel": "Slat",
+      "subs": 950000,
+      "views": 397631,
+      "likes": 7208,
+      "published": "2026-12-21T17:00:38Z",
+      "seconds": 2807,
+      "ratio": 0.42,
+      "rank": 6
+     },
+     {
+      "id": "RTcyIIk0swU",
+      "title": "Dirge of Morkai | Christmas Vignette | Warhammer 40,000",
+      "channel": "Warhammer 40,000",
+      "subs": 168000,
+      "views": 444849,
+      "likes": 15359,
+      "published": "2026-12-21T16:00:24Z",
+      "seconds": 215,
+      "ratio": 2.65,
+      "rank": 8
+     },
+     {
+      "id": "lD4hM0P7hBI",
+      "title": "Minecraft Speedrunner VS 6 Hunters FINALE REMATCH",
+      "channel": "Dream",
+      "subs": 34800000,
+      "views": 1294356,
+      "likes": 70575,
+      "published": "2026-12-21T17:30:08Z",
+      "seconds": 3308,
+      "ratio": 0.04,
+      "rank": 9
+     },
+     {
+      "id": "TrEXAC72WIA",
+      "title": "20 Rosas (Remasterizado / 2024)",
+      "channel": "Los Ángeles Azules - Topic",
+      "subs": 24100,
+      "views": 251225,
+      "likes": 1396,
+      "published": "2026-12-17T10:00:24Z",
+      "seconds": 192,
+      "ratio": 10.42,
+      "rank": 10
+     },
+     {
+      "id": "pKlY_JDgviI",
+      "title": "Fat Chance We Actually Beat This Game",
+      "channel": "SMii7Yplus",
+      "subs": 4630000,
+      "views": 413820,
+      "likes": 21401,
+      "published": "2026-12-21T20:13:08Z",
+      "seconds": 2576,
+      "ratio": 0.09,
+      "rank": 12
+     },
+     {
+      "id": "PSlOswn-Owk",
+      "title": "Love & Hate",
+      "channel": "Saii Kay - Topic",
+      "subs": 633,
+      "views": 28209,
+      "likes": 635,
+      "published": "2026-12-15T11:08:42Z",
+      "seconds": 257,
+      "ratio": 44.56,
+      "rank": 16
+     },
+     {
+      "id": "ClZ4jzOEoyU",
+      "title": "Perceptum…",
+      "channel": "CaseOh",
+      "subs": 11900000,
+      "views": 795950,
+      "likes": 15201,
+      "published": "2026-12-20T23:00:38Z",
+      "seconds": 4694,
+      "ratio": 0.07,
+      "rank": 18
+     },
+     {
+      "id": "gfKfbhT-3Xg",
+      "title": "Liku Piku",
+      "channel": "Jura (3 Dise) - Topic",
+      "subs": 1360,
+      "views": 15966,
+      "likes": 460,
+      "published": "2026-12-18T16:46:06Z",
+      "seconds": 216,
+      "ratio": 11.74,
+      "rank": 19
+     }
+    ],
+    "shorts": [
+     {
+      "id": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "channel": "Sean Rii",
+      "subs": 378000,
+      "views": 428796,
+      "likes": 7489,
+      "published": "2026-12-11T07:00:11Z",
+      "seconds": 157,
+      "ratio": 1.13,
+      "rank": 1
+     },
+     {
+      "id": "uGHNo4WRhe8",
+      "title": "The Pitt Season 3 | Official Trailer | HBO Max",
+      "channel": "HBO Max",
+      "subs": 3240000,
+      "views": 679823,
+      "likes": 14637,
+      "published": "2026-12-21T16:00:45Z",
+      "seconds": 149,
+      "ratio": 0.21,
+      "rank": 2
+     },
+     {
+      "id": "G13U9iQGa0g",
+      "title": "The Exorcist: Martyrs | Official Trailer 2",
+      "channel": "Universal Pictures",
+      "subs": 11200000,
+      "views": 1966362,
+      "likes": 8253,
+      "published": "2026-12-21T16:00:21Z",
+      "seconds": 162,
+      "ratio": 0.18,
+      "rank": 5
+     },
+     {
+      "id": "6k8QU5-zXmQ",
+      "title": "Kevin Gates - Make It Alright",
+      "channel": "kevingatesTV",
+      "subs": 9310000,
+      "views": 83648,
+      "likes": 4181,
+      "published": "2026-12-21T05:54:01Z",
+      "seconds": 138,
+      "ratio": 0.01,
+      "rank": 7
+     },
+     {
+      "id": "FN42T38Ok4k",
+      "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
+      "channel": "MAPPA CHANNEL",
+      "subs": 2040000,
+      "views": 8765456,
+      "likes": 258968,
+      "published": "2026-12-20T03:29:35Z",
+      "seconds": 106,
+      "ratio": 4.3,
+      "rank": 11
+     },
+     {
+      "id": "hE2Ai33nHSI",
+      "title": "댕",
+      "channel": "휴지통",
+      "subs": 377000,
+      "views": 939058,
+      "likes": 189275,
+      "published": "2026-12-21T01:41:33Z",
+      "seconds": 177,
+      "ratio": 2.49,
+      "rank": 13
+     },
+     {
+      "id": "b7IUfp_O-FQ",
+      "title": "Star Wars Ahsoka Season 2 | Official Full Trailer 2 | Disney+",
+      "channel": "Star Wars Coffee",
+      "subs": 130000,
+      "views": 154625,
+      "likes": 2020,
+      "published": "2026-12-21T17:33:35Z",
+      "seconds": 172,
+      "ratio": 1.19,
+      "rank": 14
+     },
+     {
+      "id": "w4WHK5tYjB0",
+      "title": "🔴 LIVE NOW ;IN THIS town/world",
+      "channel": "Zarloy",
+      "subs": 13300,
+      "views": 1184665,
+      "likes": 1851,
+      "published": "2026-12-20T22:00:12Z",
+      "seconds": 8,
+      "ratio": 89.07,
+      "rank": 15
+     },
+     {
+      "id": "Nou2bKvp56I",
+      "title": "Ahsoka Seizoen 2 | Teaser Trailer | Disney+",
+      "channel": "Disney Plus België & Nederland",
+      "subs": 1290,
+      "views": 102910,
+      "likes": 998,
+      "published": "2026-12-21T09:32:52Z",
+      "seconds": 95,
+      "ratio": 79.78,
+      "rank": 17
+     },
+     {
+      "id": "zE9yQVobnp4",
+      "title": "G2 THUNDER | Adivi Sesh | Emraan Hashmi | Wamiqa Gabbi | Vinay Sirigineedi | PMF, AAA & AK",
+      "channel": "People Media Factory",
+      "subs": 1310000,
+      "views": 4856717,
+      "likes": 45235,
+      "published": "2026-12-21T06:36:07Z",
+      "seconds": 121,
+      "ratio": 3.71,
+      "rank": 23
+     }
+    ]
+   }
+  }
+ }
+}
