@@ -1,104 +1,111 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-21 09:21 KST",
+ "fetched": "2026-12-22 09:20 KST",
  "repos": [
   {
-   "name": "google/GNM",
-   "today": 1240,
-   "total": 4205,
-   "lang": "Python",
-   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
-  },
-  {
-   "name": "HiveForensics-AI/knolo-core",
-   "today": 327,
-   "total": 800,
-   "lang": "JavaScript",
-   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
-  },
-  {
    "name": "Leonxlnx/cinetic",
-   "today": 1369,
-   "total": 6851,
+   "today": 1926,
+   "total": 8803,
    "lang": "TypeScript",
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent."
   },
   {
-   "name": "ag-ui-protocol/ag-ui",
-   "today": 57,
-   "total": 23337,
-   "lang": "TypeScript",
-   "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
-  },
-  {
-   "name": "1jehuang/jcode",
-   "today": 180,
-   "total": 23047,
-   "lang": "Rust",
-   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
-  },
-  {
-   "name": "antirez/ds4",
-   "today": 202,
-   "total": 25044,
-   "lang": "C",
-   "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
-  },
-  {
-   "name": "sickn33/agentic-awesome-skills",
-   "today": 613,
-   "total": 52761,
+   "name": "google/GNM",
+   "today": 1839,
+   "total": 6596,
    "lang": "Python",
-   "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
-  },
-  {
-   "name": "google-research/harness2",
-   "today": 352,
-   "total": 30897,
-   "lang": "Python",
-   "desc": ""
-  },
-  {
-   "name": "SnailSploit/Claude-Red",
-   "today": 188,
-   "total": 12952,
-   "lang": "Python",
-   "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development."
-  },
-  {
-   "name": "fastrepl/anarlog",
-   "today": 533,
-   "total": 11760,
-   "lang": "Rust",
-   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
-  },
-  {
-   "name": "immich-app/immich",
-   "today": 682,
-   "total": 122957,
-   "lang": "TypeScript",
-   "desc": "High performance self-hosted photo and video management solution."
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
   },
   {
    "name": "openhackai/OpenHack",
-   "today": 511,
-   "total": 2935,
+   "today": 1134,
+   "total": 4065,
    "lang": "TypeScript",
    "desc": "The #1 Open Source Pentest Harness"
   },
   {
-   "name": "ZigZagBoi1/V14.00-v14.23-Research",
-   "today": 42,
-   "total": 930,
-   "lang": "Assembly",
-   "desc": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own."
-  },
-  {
    "name": "debpalash/VoiceStudio",
-   "today": 659,
-   "total": 131478,
+   "today": 1640,
+   "total": 133125,
    "lang": "Python",
    "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+  },
+  {
+   "name": "fastrepl/anarlog",
+   "today": 793,
+   "total": 12527,
+   "lang": "Rust",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+  },
+  {
+   "name": "HKUDS/Vibe-Trading",
+   "today": 311,
+   "total": 41683,
+   "lang": "Python",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\""
+  },
+  {
+   "name": "NVIDIA/garak",
+   "today": 678,
+   "total": 11871,
+   "lang": "Python",
+   "desc": "the LLM vulnerability scanner"
+  },
+  {
+   "name": "scenario-labs/skills",
+   "today": 115,
+   "total": 5665,
+   "lang": "Python",
+   "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity."
+  },
+  {
+   "name": "affaan-m/ECC",
+   "today": 616,
+   "total": 326304,
+   "lang": "JavaScript",
+   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+  },
+  {
+   "name": "1jehuang/jcode",
+   "today": 442,
+   "total": 23426,
+   "lang": "Rust",
+   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+  },
+  {
+   "name": "HuskerMinion/techo5",
+   "today": 159,
+   "total": 1712,
+   "lang": "Go",
+   "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates."
+  },
+  {
+   "name": "HiveForensics-AI/knolo-core",
+   "today": 471,
+   "total": 1185,
+   "lang": "JavaScript",
+   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
+  },
+  {
+   "name": "deepseek-ai/3FS",
+   "today": 396,
+   "total": 11590,
+   "lang": "C++",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+  },
+  {
+   "name": "ZhuLinsen/daily_stock_analysis",
+   "today": 137,
+   "total": 78125,
+   "lang": "Python",
+   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs."
+  },
+  {
+   "name": "MengTo/Skills",
+   "today": 505,
+   "total": 12427,
+   "lang": "HTML",
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games."
   }
  ]
 }
