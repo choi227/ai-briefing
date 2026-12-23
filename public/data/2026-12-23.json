@@ -1,0 +1,859 @@
+{
+ "date": "2026-12-23",
+ "issue": 35,
+ "weekday": "수",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 연구",
+  "title": "미스트랄 'Mistral Discovery' 출범… CERN·ASML과 과학용 오픈 AI 만든다",
+  "body": "미스트랄이 물리·화학·수학 연구용 AI 팀 'Mistral Discovery'를 꾸렸어요. 과학자 10여 명으로 시작해 오픈 모델·데이터셋·도구를 공개하는 게 목표예요. CERN과는 LHC 충돌 시뮬레이션 수십억 건으로 학습한 물리 모델을, CNRS·INRIA와는 공개 수학 데이터셋을 만들어요. 미스트랄은 Mistral 5 Flash가 IMO 2026에서 42점 만점을 1달러 미만 비용으로 받았다고 밝혔어요(회사 발표 기준).",
+  "figures": [
+   {
+    "value": "42/42",
+    "label": "IMO 2026 Mistral 5 Flash 점수"
+   },
+   {
+    "value": "$1 미만",
+    "label": "Flash의 IMO 풀이 비용 (Claude $51)"
+   },
+   {
+    "value": "10여 명",
+    "label": "출범 시 과학자 수"
+   }
+  ],
+  "source": {
+   "name": "Mistral AI",
+   "url": "https://mistral.ai/news/mistral-discovery/"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/22 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": -1.1
+   },
+   {
+    "name": "S&P 500",
+    "change": -0.4
+   },
+   {
+    "name": "다우",
+    "change": -0.04
+   }
+  ],
+  "note": "의회가 최첨단 미국 칩의 중국 수출을 막는 법안을 통과시키자 엔비디아 등 반도체주가 내리며 S&P 500의 나흘 연속 상승이 끝났어요. 다우는 0.1% 미만으로 거의 보합이었어요.",
+  "source": {
+   "name": "AP via myMotherLode",
+   "url": "https://mymotherlode.com/news/national/11410433/how-major-us-stock-indexes-fared-tuesday-12-22-2026.html"
+  }
+ },
+ "oneline": {
+  "text": "AI 에이전트끼리 대화하는 시대예요. Claude 프로젝트끼리, 메타 Muse끼리 메시지를 주고받고, 엔비디아는 컴퓨터를 조작하는 에이전트를 오픈소스로 풀었어요.",
+  "tags": [
+   "#MistralDiscovery",
+   "#칩수출법안",
+   "#MuseNetwork",
+   "#HBM"
+  ]
+ },
+ "news": [
+  {
+   "cat": "chip",
+   "featured": true,
+   "title": "\"2027년 구글·엔비디아가 HBM 수요의 71.9% 차지… 맞춤 AI 칩이 GPU 처음 추월\"",
+   "summary": "디지타임스 리서치 전망이에요. 엔비디아의 HBM 수요 비중은 2025년 69.9%에서 2027년 38.6%로 줄고, 구글은 8.6%에서 33.3%로 늘어요. 하이퍼스케일러 맞춤 칩 출하량이 2027년 처음 AI GPU를 넘을 거라 봤고, HBM 공급 부족이 이어져 SK하이닉스·삼성·마이크론이 증설 중이에요.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027"
+  },
+  {
+   "cat": "startup",
+   "featured": true,
+   "title": "메타 'Muse Network'… 내 AI 에이전트가 친구 에이전트와 직접 약속 조율",
+   "summary": "각자의 Muse 에이전트가 서로 메시지를 주고받으며 일정·여행 계획을 맞춰요. 기본적으로 공동 계획만 조율하고 다른 개인정보는 먼저 묻고, 답장은 두 번째 모델이 권한에 맞는지 검토해요. 메시지는 암호화돼 메타도 내용을 못 본다고 해요. 만 18세 이상, 기본 버전은 무료예요.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
+  },
+  {
+   "cat": "startup",
+   "title": "Claude 프로젝트끼리 메시지 주고받는 베타 기능",
+   "summary": "한 프로젝트의 Claude가 다른 프로젝트의 Claude에게 질문하고 답을 받아올 수 있어요. 처음엔 '한 번 허용'과 '항상 허용' 중 고르고, 프로젝트별로 끌 수 있어요. Pro·Max·Ultra 플랜에서 쓸 수 있고 팀·엔터프라이즈는 아직이에요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta"
+  },
+  {
+   "cat": "startup",
+   "title": "코그니션, 코딩 에이전트 Devin 아이폰·아이패드 앱 출시",
+   "summary": "폰에서 코딩 작업을 맡기고, 결정이 필요할 때 알림을 받고, PR을 검토·병합할 수 있어요. Devin은 클라우드에서 돌아 앱을 닫아도 계속 일해요. 안드로이드는 공개 테스트 중이고, 앱 내 구독은 월 25.99달러부터예요.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 20개 · 12/23 09:20 수집",
+  "repos": [
+   {
+    "name": "NVIDIA/NOCA",
+    "today": 2518,
+    "total": 8713,
+    "lang": "Python",
+    "skill": false,
+    "desc": "엔비디아의 오픈 컴퓨터 사용 에이전트, 데스크톱·브라우저를 조작하는 CLI"
+   },
+   {
+    "name": "google/GNM",
+    "today": 2312,
+    "total": 8194,
+    "lang": "Python",
+    "skill": false,
+    "desc": "구글의 오픈 파라메트릭 인체 모델·인식 도구 모음"
+   },
+   {
+    "name": "Leonxlnx/cinetic",
+    "today": 1949,
+    "total": 10424,
+    "lang": "TypeScript",
+    "skill": true,
+    "desc": "코딩 에이전트가 코드로 연출하는 시네마틱 출시 영상·모션 그래픽"
+   },
+   {
+    "name": "openhackai/OpenHack",
+    "today": 1089,
+    "total": 4975,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "오픈소스 침투 테스트 하네스"
+   },
+   {
+    "name": "NVIDIA/garak",
+    "today": 1025,
+    "total": 12514,
+    "lang": "Python",
+    "skill": false,
+    "desc": "엔비디아의 LLM 취약점 스캐너"
+   },
+   {
+    "name": "MengTo/Skills",
+    "today": 920,
+    "total": 13144,
+    "lang": "HTML",
+    "skill": true,
+    "desc": "디자이너·빌더를 위한 Codex·Claude·Cursor용 에이전트 스킬"
+   },
+   {
+    "name": "HKUDS/Vibe-Trading",
+    "today": 838,
+    "total": 42404,
+    "lang": "Python",
+    "skill": false,
+    "desc": "개인용 트레이딩 에이전트"
+   },
+   {
+    "name": "fastrepl/anarlog",
+    "today": 802,
+    "total": 13255,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "봇 없이 내 컴퓨터에서 쓰는 비공개 회의용 AI 메모장"
+   },
+   {
+    "name": "deepseek-ai/3FS",
+    "today": 568,
+    "total": 12121,
+    "lang": "C++",
+    "skill": false,
+    "desc": "딥시크의 AI 학습·추론용 고성능 분산 파일 시스템"
+   },
+   {
+    "name": "google-research/harness2",
+    "today": 510,
+    "total": 32417,
+    "lang": "Python",
+    "skill": false,
+    "desc": "구글 리서치의 harness2 (설명 없음)"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 20개",
+   "items": [
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 6
+    },
+    {
+     "name": "에이전트 스킬",
+     "count": 5
+    },
+    {
+     "name": "보안",
+     "count": 2
+    },
+    {
+     "name": "AI 앱·모델",
+     "count": 4
+    },
+    {
+     "name": "기타",
+     "count": 3
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 9
+   },
+   {
+    "name": "TypeScript",
+    "count": 4
+   },
+   {
+    "name": "HTML",
+    "count": 2
+   },
+   {
+    "name": "Rust",
+    "count": 2
+   },
+   {
+    "name": "C++",
+    "count": 1
+   },
+   {
+    "name": "Go",
+    "count": 1
+   },
+   {
+    "name": "JavaScript",
+    "count": 1
+   }
+  ],
+  "insight": "엔비디아가 공개한 컴퓨터 사용 에이전트 <strong>NOCA</strong>가 하루 별 2,518개로 1위예요. 구글 GNM과 cinetic이 뒤를 잇고, 구글 공식 google/skills, UI/UX 디자인 스킬, 웹사이트를 API 클라이언트로 바꾸는 도구까지 에이전트 스킬이 계속 늘고 있어요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 12/23 09:40 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "title_ko": "Mistral Discovery: 과학자 손에 최첨단 AI를",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "discuss": "https://news.ycombinator.com/item?id=51008586",
+    "points": 1251,
+    "comments": 254
+   },
+   {
+    "source": "hn",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "title_ko": "OpenRouter '검증된 데이터 무보관' 도입",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "discuss": "https://news.ycombinator.com/item?id=51012951",
+    "points": 311,
+    "comments": 124
+   },
+   {
+    "source": "hn",
+    "title": "Google got Gemini back to the frontier",
+    "title_ko": "구글은 어떻게 Gemini를 다시 최전선에 올렸나",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "discuss": "https://news.ycombinator.com/item?id=51012173",
+    "points": 202,
+    "comments": 72
+   },
+   {
+    "source": "hn",
+    "title": "You probably want to train your own decision model",
+    "title_ko": "아마 당신만의 판단 모델을 학습하고 싶을 것",
+    "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+    "discuss": "https://news.ycombinator.com/item?id=51009503",
+    "points": 153,
+    "comments": 36
+   },
+   {
+    "source": "gn",
+    "title": "a16z의 2027년 빅 아이디어 46가지",
+    "title_ko": "a16z의 2027년 빅 아이디어 46가지",
+    "url": "https://news.hada.io/topic?id=39472",
+    "discuss": "https://news.hada.io/topic?id=39472",
+    "points": 14,
+    "comments": 1
+   },
+   {
+    "source": "gn",
+    "title": "Mistral AI CEO, Anthropic의 LLM 사전학습 연구 지원 제한에 “남에게 배운 걸 갚는 방식치곤 별로다”",
+    "title_ko": "Mistral AI CEO, Anthropic의 LLM 사전학습 연구 지원 제한에 “남에게 배운 걸 갚는 방식치곤 별로다”",
+    "url": "https://news.hada.io/topic?id=39427",
+    "discuss": "https://news.hada.io/topic?id=39427",
+    "points": 6,
+    "comments": 1
+   },
+   {
+    "source": "gn",
+    "title": "Google Antigravity 모바일 앱 출시 - 스마트폰에서 코딩 작업을 맡기고 변경 내역까지 검토",
+    "title_ko": "Google Antigravity 모바일 앱 출시 - 스마트폰에서 코딩 작업을 맡기고 변경 내역까지 검토",
+    "url": "https://news.hada.io/topic?id=39456",
+    "discuss": "https://news.hada.io/topic?id=39456",
+    "points": 7,
+    "comments": 5
+   },
+   {
+    "source": "hf",
+    "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+    "title_ko": "스스로 관리하는 에이전트 팀의 집단 지성",
+    "url": "https://huggingface.co/papers/2612.34628",
+    "discuss": "https://huggingface.co/papers/2612.34628",
+    "points": 176,
+    "comments": 7
+   },
+   {
+    "source": "hf",
+    "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+    "title_ko": "CyberPlayground: 저장소 단위 에이전트 취약점 찾기 벤치마크",
+    "url": "https://huggingface.co/papers/2612.18102",
+    "discuss": "https://huggingface.co/papers/2612.18102",
+    "points": 168,
+    "comments": 3
+   },
+   {
+    "source": "hf",
+    "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+    "title_ko": "숨은 정답: 코드 검색 벤치마크가 모델을 과소평가하는 이유",
+    "url": "https://huggingface.co/papers/2612.33656",
+    "discuss": "https://huggingface.co/papers/2612.33656",
+    "points": 75,
+    "comments": 4
+   },
+   {
+    "source": "dev",
+    "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+    "title_ko": "AI 에이전트에 AWS 삭제 권한을 줬더니 운영 환경을 6번 노렸다",
+    "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+    "discuss": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+    "points": 35,
+    "comments": 28
+   },
+   {
+    "source": "dev",
+    "title": "Why AI Makes Solo Devs Faster but Teams Slower",
+    "title_ko": "AI는 혼자 개발자를 빠르게, 팀은 느리게 만든다",
+    "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
+    "discuss": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
+    "points": 29,
+    "comments": 12
+   },
+   {
+    "source": "dev",
+    "title": "How to Build a Small Business Website With AI (and What to Check Before You Publish)",
+    "title_ko": "AI로 작은 가게 웹사이트 만들기, 공개 전 확인할 것",
+    "url": "https://dev.to/startupcafe/how-to-build-a-small-business-website-with-ai-and-what-to-check-before-you-publish-47e0",
+    "discuss": "https://dev.to/startupcafe/how-to-build-a-small-business-website-with-ai-and-what-to-check-before-you-publish-47e0",
+    "points": 23,
+    "comments": 1
+   }
+  ]
+ },
+ "todo": [
+  "내 Claude 프로젝트끼리 메시지 베타를 켜고, 브리핑 프로젝트가 SNS 프로젝트에 오늘 소재를 넘겨줄 수 있을지 시험해 보기",
+  "GeekNews 'a16z 2027년 빅 아이디어 46가지'에서 스킬픽 소재로 쓸 것 하나 골라 보기",
+  "dev.to 'AWS 삭제 권한' 글을 읽고 내 에이전트에 준 권한 중 줄일 것 찾기"
+ ],
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/23 09:23 수집",
+  "collected": "12/23 09:23 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "mSPIP5DAUzw",
+      "title": "Winter",
+      "channel": "엠씨더맥스(M.C THE MAX) - Topic",
+      "subs": 3740,
+      "views": 160546,
+      "likes": 1731,
+      "published": "2026-12-21T09:04:59Z",
+      "seconds": 241,
+      "ratio": 42.93,
+      "rank": 1
+     },
+     {
+      "id": "sBsbYjfiyFg",
+      "title": "또 돌아온 리썰컴퍼니",
+      "channel": "이도원",
+      "subs": 542000,
+      "views": 421001,
+      "likes": 9434,
+      "published": "2026-12-22T08:00:28Z",
+      "seconds": 4152,
+      "ratio": 0.78,
+      "rank": 3
+     },
+     {
+      "id": "f57u0TtDYgY",
+      "title": "그땐 왜 몰랐던거야 (feat. 이윤희)",
+      "channel": "KYOE - Topic",
+      "subs": 648,
+      "views": 471134,
+      "likes": 7289,
+      "published": "2026-12-20T03:03:16Z",
+      "seconds": 261,
+      "ratio": 727.06,
+      "rank": 4
+     },
+     {
+      "id": "qxLpwoaMVmc",
+      "title": "손톱깎이로 *1,624,125*개의 잔디를 깎고 반지 찾는 게임",
+      "channel": "YouTube지누",
+      "subs": 357000,
+      "views": 385722,
+      "likes": 3024,
+      "published": "2026-12-22T05:48:24Z",
+      "seconds": 2302,
+      "ratio": 1.08,
+      "rank": 6
+     },
+     {
+      "id": "Ins4TkjnjHo",
+      "title": "최유리, 진영 - 생각을 멈추다 보면 (Live from 최유리 콘서트 2026 : 머무름 ENCORE)",
+      "channel": "최유리 Choi Yu Ree",
+      "subs": 255000,
+      "views": 527485,
+      "likes": 9441,
+      "published": "2026-12-21T11:00:24Z",
+      "seconds": 220,
+      "ratio": 2.07,
+      "rank": 7
+     },
+     {
+      "id": "m9c_FyYgxcQ",
+      "title": "Lee Know \"KNOW\" Trailer",
+      "channel": "JYP Entertainment",
+      "subs": 32300000,
+      "views": 1129437,
+      "likes": 226084,
+      "published": "2026-12-22T15:00:02Z",
+      "seconds": 188,
+      "ratio": 0.03,
+      "rank": 8
+     },
+     {
+      "id": "cGi5-tgx9aA",
+      "title": "거대 유성",
+      "channel": "PAKA",
+      "subs": 786000,
+      "views": 381567,
+      "likes": 1199,
+      "published": "2026-12-22T08:30:34Z",
+      "seconds": 1495,
+      "ratio": 0.49,
+      "rank": 9
+     },
+     {
+      "id": "asfq1THOlas",
+      "title": "Lost",
+      "channel": "Naul - Topic",
+      "subs": 4420,
+      "views": 102550,
+      "likes": 1490,
+      "published": "2026-12-21T09:03:41Z",
+      "seconds": 340,
+      "ratio": 23.2,
+      "rank": 10
+     },
+     {
+      "id": "50s7ugmBK_Q",
+      "title": "와.. 《반지의 제왕: 골룸사냥》 근본 예고편 지렸다..🔥 레골라스급 신궁 '안야 테일러조이'부터 원년 멤버 '스란두일'까지ㄷㄷ (+ 해외 레전드 시리즈 영화 라인업)",
+      "channel": "매드무비 : MadMovie",
+      "subs": 189000,
+      "views": 306732,
+      "likes": 557,
+      "published": "2026-12-22T03:00:23Z",
+      "seconds": 748,
+      "ratio": 1.62,
+      "rank": 11
+     },
+     {
+      "id": "0UH4jLI3BPo",
+      "title": "하드코어 경쟁전에서 대박 터졌습니다",
+      "channel": "말왕TV",
+      "subs": 1900000,
+      "views": 263957,
+      "likes": 2607,
+      "published": "2026-12-22T09:00:04Z",
+      "seconds": 2759,
+      "ratio": 0.14,
+      "rank": 12
+     }
+    ],
+    "shorts": [
+     {
+      "id": "SQiwn2MGL-w",
+      "title": "[젤다의 전설] 공식 예고편",
+      "channel": "소니픽쳐스코리아",
+      "subs": 81400,
+      "views": 333960,
+      "likes": 4237,
+      "published": "2026-12-22T14:25:54Z",
+      "seconds": 139,
+      "ratio": 4.1,
+      "rank": 2
+     },
+     {
+      "id": "Tq9fzp-Xf0o",
+      "title": "천천히 강렬하게 | 파트 3 예고편 | 넷플릭스",
+      "channel": "Netflix Korea 넷플릭스 코리아",
+      "subs": 3210000,
+      "views": 742199,
+      "likes": 3191,
+      "published": "2026-12-21T00:00:00Z",
+      "seconds": 110,
+      "ratio": 0.23,
+      "rank": 5
+     },
+     {
+      "id": "FN42T38Ok4k",
+      "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
+      "channel": "MAPPA CHANNEL",
+      "subs": 2040000,
+      "views": 10396845,
+      "likes": 285856,
+      "published": "2026-12-20T03:29:35Z",
+      "seconds": 106,
+      "ratio": 5.1,
+      "rank": 17
+     },
+     {
+      "id": "_lKC1oJ35Go",
+      "title": "[고딩형사] 2차 예고편",
+      "channel": "잇츠뉴 It'sNEW",
+      "subs": 230000,
+      "views": 205438,
+      "likes": 1633,
+      "published": "2026-12-21T22:30:04Z",
+      "seconds": 84,
+      "ratio": 0.89,
+      "rank": 20
+     },
+     {
+      "id": "TF3YlXRO-ZY",
+      "title": "새 식구가 된 박병은, 이 삼촌 좀 수상하다.  [가족계획 시즌2] 3-4화 예고편",
+      "channel": "쿠팡플레이 Coupang Play",
+      "subs": 921000,
+      "views": 92751,
+      "likes": 227,
+      "published": "2026-12-21T23:00:20Z",
+      "seconds": 62,
+      "ratio": 0.1,
+      "rank": 23
+     },
+     {
+      "id": "iOVG_YUNvU4",
+      "title": "long for you",
+      "channel": "Stray Kids - Topic",
+      "subs": 71500,
+      "views": 202498,
+      "likes": 6866,
+      "published": "2026-12-17T05:05:03Z",
+      "seconds": 143,
+      "ratio": 2.83,
+      "rank": 27
+     },
+     {
+      "id": "mGXM3LKrUQk",
+      "title": "FANFARE!",
+      "channel": "StelLive - Topic",
+      "subs": 10100,
+      "views": 98429,
+      "likes": 3000,
+      "published": "2026-12-20T15:04:58Z",
+      "seconds": 160,
+      "ratio": 9.75,
+      "rank": 37
+     },
+     {
+      "id": "7t9sareD5T8",
+      "title": "AI LOVE YOU",
+      "channel": "noahjooda - Topic",
+      "subs": 199,
+      "views": 46751,
+      "likes": 327,
+      "published": "2026-12-19T03:03:32Z",
+      "seconds": 165,
+      "ratio": 234.93,
+      "rank": 41
+     },
+     {
+      "id": "9kWvsMCzyCU",
+      "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
+      "channel": "HYBE LABELS",
+      "subs": 83500000,
+      "views": 2052578,
+      "likes": 165137,
+      "published": "2026-12-22T13:00:01Z",
+      "seconds": 145,
+      "ratio": 0.02,
+      "rank": 55
+     },
+     {
+      "id": "R7cHKQ2rw7w",
+      "title": "Good night (Feat. ASH ISLAND)",
+      "channel": "BE'O - Topic",
+      "subs": 8520,
+      "views": 662336,
+      "likes": 3664,
+      "published": "2026-12-16T09:04:16Z",
+      "seconds": 160,
+      "ratio": 77.74,
+      "rank": 79
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "vKhEwAI9WzY",
+      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
+      "channel": "Gamer Robot",
+      "subs": 6610000,
+      "views": 5403453,
+      "likes": 202563,
+      "published": "2026-12-22T03:00:09Z",
+      "seconds": 924,
+      "ratio": 0.82,
+      "rank": 3
+     },
+     {
+      "id": "7nvgbJi1cqE",
+      "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
+      "channel": "New Rockstars",
+      "subs": 4510000,
+      "views": 186091,
+      "likes": 6241,
+      "published": "2026-12-22T21:21:30Z",
+      "seconds": 901,
+      "ratio": 0.04,
+      "rank": 5
+     },
+     {
+      "id": "lD4hM0P7hBI",
+      "title": "Minecraft Speedrunner VS 6 Hunters FINALE REMATCH",
+      "channel": "Dream",
+      "subs": 34800000,
+      "views": 4912201,
+      "likes": 180202,
+      "published": "2026-12-21T17:30:08Z",
+      "seconds": 3308,
+      "ratio": 0.14,
+      "rank": 6
+     },
+     {
+      "id": "pKlY_JDgviI",
+      "title": "Fat Chance We Actually Beat This Game",
+      "channel": "SMii7Yplus",
+      "subs": 4630000,
+      "views": 1781671,
+      "likes": 54118,
+      "published": "2026-12-21T20:13:08Z",
+      "seconds": 2576,
+      "ratio": 0.38,
+      "rank": 9
+     },
+     {
+      "id": "B1v-NryuMF8",
+      "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026 🎅 Christmas Songs Playlist",
+      "channel": "Christmas Songs and Carols - Love to Sing",
+      "subs": 3170000,
+      "views": 207868,
+      "likes": 569,
+      "published": "2026-12-21T14:00:25Z",
+      "seconds": 11431,
+      "ratio": 0.07,
+      "rank": 10
+     },
+     {
+      "id": "m9c_FyYgxcQ",
+      "title": "Lee Know \"KNOW\" Trailer",
+      "channel": "JYP Entertainment",
+      "subs": 32300000,
+      "views": 1129437,
+      "likes": 226084,
+      "published": "2026-12-22T15:00:02Z",
+      "seconds": 188,
+      "ratio": 0.03,
+      "rank": 11
+     },
+     {
+      "id": "uep8xgT60ks",
+      "title": "I'M A MUSHROOM | Mycelarium",
+      "channel": "Markiplier",
+      "subs": 39000000,
+      "views": 2392146,
+      "likes": 65482,
+      "published": "2026-12-21T17:17:31Z",
+      "seconds": 2858,
+      "ratio": 0.06,
+      "rank": 12
+     },
+     {
+      "id": "KSQ1HM84Jds",
+      "title": "We Survived GILLA VR In GTA 5...",
+      "channel": "TechyCrew",
+      "subs": 1440000,
+      "views": 360142,
+      "likes": 4462,
+      "published": "2026-12-22T18:14:35Z",
+      "seconds": 729,
+      "ratio": 0.25,
+      "rank": 14
+     },
+     {
+      "id": "5_nprS20ihY",
+      "title": "Imitadora - Romeo Santos (Letra/Lyrics)",
+      "channel": "HyperTunes",
+      "subs": 939000,
+      "views": 346209,
+      "likes": 1466,
+      "published": "2026-12-22T00:43:59Z",
+      "seconds": 252,
+      "ratio": 0.37,
+      "rank": 15
+     },
+     {
+      "id": "gKx8Z-kC1gI",
+      "title": "Legend Of Zelda Trailer, Jason (2027) New Look, Iron Man 4 Happening & MORE!!",
+      "channel": "3C Films",
+      "subs": 768000,
+      "views": 70202,
+      "likes": 3614,
+      "published": "2026-12-22T19:55:53Z",
+      "seconds": 1337,
+      "ratio": 0.09,
+      "rank": 16
+     }
+    ],
+    "shorts": [
+     {
+      "id": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "channel": "Sean Rii",
+      "subs": 378000,
+      "views": 471959,
+      "likes": 7734,
+      "published": "2026-12-11T07:00:11Z",
+      "seconds": 157,
+      "ratio": 1.25,
+      "rank": 1
+     },
+     {
+      "id": "nij2SeF120M",
+      "title": "The Legend of Zelda – Official Trailer",
+      "channel": "Nintendo of America",
+      "subs": 10300000,
+      "views": 8794143,
+      "likes": 291790,
+      "published": "2026-12-22T14:07:52Z",
+      "seconds": 139,
+      "ratio": 0.85,
+      "rank": 2
+     },
+     {
+      "id": "9kWvsMCzyCU",
+      "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
+      "channel": "HYBE LABELS",
+      "subs": 83500000,
+      "views": 2052578,
+      "likes": 165137,
+      "published": "2026-12-22T13:00:01Z",
+      "seconds": 145,
+      "ratio": 0.02,
+      "rank": 4
+     },
+     {
+      "id": "xsCAhKsOoCY",
+      "title": "SIETE",
+      "channel": "Clave Especial - Topic",
+      "subs": 144,
+      "views": 252933,
+      "likes": 6403,
+      "published": "2026-12-22T01:02:33Z",
+      "seconds": 137,
+      "ratio": 1756.48,
+      "rank": 7
+     },
+     {
+      "id": "uGHNo4WRhe8",
+      "title": "The Pitt Season 3 | Official Trailer | HBO Max",
+      "channel": "HBO Max",
+      "subs": 3250000,
+      "views": 1724978,
+      "likes": 24375,
+      "published": "2026-12-21T16:00:45Z",
+      "seconds": 149,
+      "ratio": 0.53,
+      "rank": 8
+     },
+     {
+      "id": "aS5KnnQosKY",
+      "title": "Clave Especial - SIETE [Video Oficial]",
+      "channel": "CLAVE ESPECIAL",
+      "subs": 233000,
+      "views": 485270,
+      "likes": 18471,
+      "published": "2026-12-22T00:31:24Z",
+      "seconds": 153,
+      "ratio": 2.08,
+      "rank": 13
+     },
+     {
+      "id": "bUCfmTZ5PhA",
+      "title": "VonOff1700 - Rn (Official Video)",
+      "channel": "VonOff1700",
+      "subs": 419000,
+      "views": 57410,
+      "likes": 4072,
+      "published": "2026-12-22T20:00:14Z",
+      "seconds": 113,
+      "ratio": 0.14,
+      "rank": 18
+     },
+     {
+      "id": "IXB964bYRUo",
+      "title": "IDGAF",
+      "channel": "Devour - Topic",
+      "subs": 187,
+      "views": 11898,
+      "likes": 588,
+      "published": "2026-12-22T10:29:51Z",
+      "seconds": 164,
+      "ratio": 63.63,
+      "rank": 33
+     },
+     {
+      "id": "G13U9iQGa0g",
+      "title": "The Exorcist: Martyrs | Official Trailer 2",
+      "channel": "Universal Pictures",
+      "subs": 11200000,
+      "views": 7503127,
+      "likes": 18038,
+      "published": "2026-12-21T16:00:21Z",
+      "seconds": 162,
+      "ratio": 0.67,
+      "rank": 34
+     },
+     {
+      "id": "aVvxx84wRmc",
+      "title": "VILLAGER NEWS Add-On 1.1 | Official Trailer",
+      "channel": "Element Animation",
+      "subs": 5260000,
+      "views": 203299,
+      "likes": 9838,
+      "published": "2026-12-22T16:59:42Z",
+      "seconds": 96,
+      "ratio": 0.04,
+      "rank": 37
+     }
+    ]
+   }
+  }
+ }
+}
