@@ -1,146 +1,167 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-23 09:20 KST",
+ "fetched": "2026-12-24 09:21 KST",
  "repos": [
   {
-   "name": "NVIDIA/NOCA",
-   "today": 2518,
-   "total": 8713,
+   "name": "mlflow/mlflow",
+   "today": 14,
+   "total": 29421,
    "lang": "Python",
-   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
   },
   {
-   "name": "google/GNM",
-   "today": 2312,
-   "total": 8194,
+   "name": "pydantic/pydantic",
+   "today": 34,
+   "total": 30115,
    "lang": "Python",
-   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+   "desc": "Data validation using Python type hints"
   },
   {
-   "name": "deepseek-ai/3FS",
-   "today": 568,
-   "total": 12121,
-   "lang": "C++",
-   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+   "name": "apache/kafka",
+   "today": 17,
+   "total": 34437,
+   "lang": "Java",
+   "desc": "Apache Kafka - A distributed event streaming platform"
   },
   {
-   "name": "kalil0321/reverse-api-engineer",
-   "today": 324,
-   "total": 7790,
-   "lang": "Python",
-   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-  },
-  {
-   "name": "google/skills",
-   "today": 117,
-   "total": 26713,
-   "lang": "Python",
-   "desc": "Agent Skills for Google products and technologies"
-  },
-  {
-   "name": "HKUDS/Vibe-Trading",
-   "today": 838,
-   "total": 42404,
-   "lang": "Python",
-   "desc": "\"Vibe-Trading: Your Personal Trading Agent\""
-  },
-  {
-   "name": "NVIDIA/garak",
-   "today": 1025,
-   "total": 12514,
-   "lang": "Python",
-   "desc": "the LLM vulnerability scanner"
-  },
-  {
-   "name": "google-research/harness2",
-   "today": 510,
-   "total": 32417,
-   "lang": "Python",
-   "desc": ""
-  },
-  {
-   "name": "alibaba/open-code-review",
-   "today": 63,
-   "total": 59982,
-   "lang": "Go",
-   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
-  },
-  {
-   "name": "openhackai/OpenHack",
-   "today": 1089,
-   "total": 4975,
+   "name": "solidjs/solid",
+   "today": 1,
+   "total": 37179,
    "lang": "TypeScript",
-   "desc": "The #1 Open Source Pentest Harness"
+   "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces."
   },
   {
-   "name": "MengTo/Skills",
-   "today": 920,
-   "total": 13144,
-   "lang": "HTML",
-   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games."
-  },
-  {
-   "name": "1jehuang/jcode",
-   "today": 338,
-   "total": 23736,
-   "lang": "Rust",
-   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
-  },
-  {
-   "name": "twbs/bootstrap",
-   "today": 22,
-   "total": 175384,
+   "name": "sveltejs/svelte",
+   "today": 24,
+   "total": 90220,
    "lang": "JavaScript",
-   "desc": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web."
+   "desc": "web development for the rest of us"
+  },
+  {
+   "name": "golang/go",
+   "today": 45,
+   "total": 138387,
+   "lang": "Go",
+   "desc": "The Go programming language"
+  },
+  {
+   "name": "dmlc/xgboost",
+   "today": 5,
+   "total": 29153,
+   "lang": "C++",
+   "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow"
+  },
+  {
+   "name": "vllm-project/vllm",
+   "today": 55,
+   "total": 99411,
+   "lang": "Python",
+   "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs"
+  },
+  {
+   "name": "n8n-io/n8n",
+   "today": 139,
+   "total": 215121,
+   "lang": "TypeScript",
+   "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+  },
+  {
+   "name": "electron/electron",
+   "today": 17,
+   "total": 124503,
+   "lang": "C++",
+   "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS"
+  },
+  {
+   "name": "eslint/eslint",
+   "today": 4,
+   "total": 27772,
+   "lang": "JavaScript",
+   "desc": "Find and fix problems in your JavaScript code."
+  },
+  {
+   "name": "ruvnet/RuView",
+   "today": 649,
+   "total": 110037,
+   "lang": "Rust",
+   "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video."
+  },
+  {
+   "name": "gohugoio/hugo",
+   "today": 14,
+   "total": 90850,
+   "lang": "Go",
+   "desc": "The world’s fastest framework for building websites."
   },
   {
    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "today": 432,
-   "total": 167307,
+   "today": 1249,
+   "total": 168511,
    "lang": "Python",
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
   },
   {
-   "name": "fastrepl/anarlog",
-   "today": 802,
-   "total": 13255,
-   "lang": "Rust",
-   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+   "name": "mongodb/mongo",
+   "today": 7,
+   "total": 28772,
+   "lang": "C++",
+   "desc": "The MongoDB Database"
+  },
+  {
+   "name": "keycloak/keycloak",
+   "today": 23,
+   "total": 38570,
+   "lang": "Java",
+   "desc": "Open Source Identity and Access Management For Modern Applications and Services"
+  },
+  {
+   "name": "kalil0321/reverse-api-engineer",
+   "today": 851,
+   "total": 8582,
+   "lang": "Python",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+  },
+  {
+   "name": "NVIDIA/NOCA",
+   "today": 2957,
+   "total": 11145,
+   "lang": "Python",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
   },
   {
    "name": "earendil-works/pi",
-   "today": 321,
-   "total": 128523,
+   "today": 526,
+   "total": 128959,
    "lang": "TypeScript",
    "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
   },
   {
-   "name": "Jakubantalik/transitions.dev",
-   "today": 127,
-   "total": 7448,
-   "lang": "HTML",
-   "desc": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow."
-  },
-  {
-   "name": "vitejs/vite",
-   "today": 42,
-   "total": 84779,
+   "name": "appwrite/appwrite",
+   "today": 34,
+   "total": 59209,
    "lang": "TypeScript",
-   "desc": "Next generation frontend tooling. It's fast!"
+   "desc": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more"
   },
   {
-   "name": "Leonxlnx/cinetic",
-   "today": 1949,
-   "total": 10424,
-   "lang": "TypeScript",
-   "desc": "Cinematic launch films and motion design from code, directed by your coding agent."
+   "name": "alibaba/open-code-review",
+   "today": 414,
+   "total": 60353,
+   "lang": "Go",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
   },
   {
-   "name": "hacksider/Deep-Live-Cam",
-   "today": 417,
-   "total": 100634,
-   "lang": "Python",
-   "desc": "real time face swap and one-click video deepfake with only a single image"
+   "name": "mrdoob/three.js",
+   "today": 150,
+   "total": 122270,
+   "lang": "JavaScript",
+   "desc": "JavaScript 3D Library."
+  },
+  {
+   "name": "evanw/esbuild",
+   "today": 4,
+   "total": 40304,
+   "lang": "Go",
+   "desc": "An extremely fast bundler for the web"
   }
  ]
 }
