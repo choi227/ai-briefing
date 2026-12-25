@@ -1,167 +1,132 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-24 09:21 KST",
+ "fetched": "2026-12-25 09:21 KST",
  "repos": [
   {
-   "name": "mlflow/mlflow",
-   "today": 14,
-   "total": 29421,
-   "lang": "Python",
-   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
-  },
-  {
-   "name": "pydantic/pydantic",
-   "today": 34,
-   "total": 30115,
-   "lang": "Python",
-   "desc": "Data validation using Python type hints"
-  },
-  {
-   "name": "apache/kafka",
-   "today": 17,
-   "total": 34437,
-   "lang": "Java",
-   "desc": "Apache Kafka - A distributed event streaming platform"
-  },
-  {
-   "name": "solidjs/solid",
-   "today": 1,
-   "total": 37179,
-   "lang": "TypeScript",
-   "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces."
-  },
-  {
-   "name": "sveltejs/svelte",
-   "today": 24,
-   "total": 90220,
-   "lang": "JavaScript",
-   "desc": "web development for the rest of us"
-  },
-  {
-   "name": "golang/go",
-   "today": 45,
-   "total": 138387,
-   "lang": "Go",
-   "desc": "The Go programming language"
-  },
-  {
-   "name": "dmlc/xgboost",
-   "today": 5,
-   "total": 29153,
-   "lang": "C++",
-   "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow"
-  },
-  {
-   "name": "vllm-project/vllm",
-   "today": 55,
-   "total": 99411,
-   "lang": "Python",
-   "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs"
-  },
-  {
-   "name": "n8n-io/n8n",
-   "today": 139,
-   "total": 215121,
-   "lang": "TypeScript",
-   "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
-  },
-  {
-   "name": "electron/electron",
-   "today": 17,
-   "total": 124503,
-   "lang": "C++",
-   "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS"
-  },
-  {
-   "name": "eslint/eslint",
-   "today": 4,
-   "total": 27772,
-   "lang": "JavaScript",
-   "desc": "Find and fix problems in your JavaScript code."
-  },
-  {
-   "name": "ruvnet/RuView",
-   "today": 649,
-   "total": 110037,
-   "lang": "Rust",
-   "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video."
-  },
-  {
-   "name": "gohugoio/hugo",
-   "today": 14,
-   "total": 90850,
-   "lang": "Go",
-   "desc": "The world’s fastest framework for building websites."
-  },
-  {
    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "today": 1249,
-   "total": 168511,
+   "today": 1251,
+   "total": 169997,
    "lang": "Python",
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
   },
   {
-   "name": "mongodb/mongo",
-   "today": 7,
-   "total": 28772,
-   "lang": "C++",
-   "desc": "The MongoDB Database"
+   "name": "google-gemini/demolab",
+   "today": 560,
+   "total": 9373,
+   "lang": "JavaScript",
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
   },
   {
-   "name": "keycloak/keycloak",
-   "today": 23,
-   "total": 38570,
-   "lang": "Java",
-   "desc": "Open Source Identity and Access Management For Modern Applications and Services"
-  },
-  {
-   "name": "kalil0321/reverse-api-engineer",
-   "today": 851,
-   "total": 8582,
+   "name": "google/skills",
+   "today": 267,
+   "total": 27438,
    "lang": "Python",
-   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+   "desc": "Agent Skills for Google products and technologies"
   },
   {
    "name": "NVIDIA/NOCA",
-   "today": 2957,
-   "total": 11145,
+   "today": 1669,
+   "total": 12287,
    "lang": "Python",
    "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
   },
   {
    "name": "earendil-works/pi",
-   "today": 526,
-   "total": 128959,
+   "today": 422,
+   "total": 129389,
    "lang": "TypeScript",
    "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
   },
   {
-   "name": "appwrite/appwrite",
-   "today": 34,
-   "total": 59209,
+   "name": "stablyai/orca",
+   "today": 3035,
+   "total": 210737,
    "lang": "TypeScript",
-   "desc": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more"
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+  },
+  {
+   "name": "kalil0321/reverse-api-engineer",
+   "today": 986,
+   "total": 9970,
+   "lang": "Python",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+  },
+  {
+   "name": "f/prompts.chat",
+   "today": 127,
+   "total": 181105,
+   "lang": "MDX",
+   "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy."
+  },
+  {
+   "name": "hacksider/Deep-Live-Cam",
+   "today": 450,
+   "total": 101888,
+   "lang": "Python",
+   "desc": "real time face swap and one-click video deepfake with only a single image"
   },
   {
    "name": "alibaba/open-code-review",
-   "today": 414,
-   "total": 60353,
+   "today": 444,
+   "total": 60840,
    "lang": "Go",
    "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
   },
   {
-   "name": "mrdoob/three.js",
-   "today": 150,
-   "total": 122270,
-   "lang": "JavaScript",
-   "desc": "JavaScript 3D Library."
+   "name": "BerriAI/litellm",
+   "today": 75,
+   "total": 65772,
+   "lang": "Python",
+   "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
   },
   {
-   "name": "evanw/esbuild",
-   "today": 4,
-   "total": 40304,
-   "lang": "Go",
-   "desc": "An extremely fast bundler for the web"
+   "name": "fastrepl/anarlog",
+   "today": 373,
+   "total": 14163,
+   "lang": "Rust",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+  },
+  {
+   "name": "anthropics/skills",
+   "today": 414,
+   "total": 211877,
+   "lang": "Python",
+   "desc": "Public repository for Agent Skills"
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "today": 1051,
+   "total": 110991,
+   "lang": "TypeScript",
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone"
+  },
+  {
+   "name": "anthropics/sandbox-runtime",
+   "today": 435,
+   "total": 8354,
+   "lang": "TypeScript",
+   "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container."
+  },
+  {
+   "name": "pydantic/monty",
+   "today": 118,
+   "total": 9854,
+   "lang": "Rust",
+   "desc": "A secure Python sandbox, written in Rust, for code written by AI."
+  },
+  {
+   "name": "Thysrael/Horizon",
+   "today": 361,
+   "total": 16917,
+   "lang": "Python",
+   "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+  },
+  {
+   "name": "x119/OpenIHU",
+   "today": 37,
+   "total": 226,
+   "lang": "Python",
+   "desc": "Take control of your Volvo."
   }
  ]
 }
