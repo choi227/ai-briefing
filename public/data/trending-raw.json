@@ -1,132 +1,111 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-25 09:21 KST",
+ "fetched": "2026-12-26 09:21 KST",
  "repos": [
   {
-   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "today": 1251,
-   "total": 169997,
-   "lang": "Python",
-   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
-  },
-  {
-   "name": "google-gemini/demolab",
-   "today": 560,
-   "total": 9373,
-   "lang": "JavaScript",
-   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
-  },
-  {
-   "name": "google/skills",
-   "today": 267,
-   "total": 27438,
-   "lang": "Python",
-   "desc": "Agent Skills for Google products and technologies"
-  },
-  {
-   "name": "NVIDIA/NOCA",
-   "today": 1669,
-   "total": 12287,
-   "lang": "Python",
-   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
-  },
-  {
-   "name": "earendil-works/pi",
-   "today": 422,
-   "total": 129389,
-   "lang": "TypeScript",
-   "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
-  },
-  {
-   "name": "stablyai/orca",
-   "today": 3035,
-   "total": 210737,
-   "lang": "TypeScript",
-   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-  },
-  {
-   "name": "kalil0321/reverse-api-engineer",
-   "today": 986,
-   "total": 9970,
-   "lang": "Python",
-   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-  },
-  {
-   "name": "f/prompts.chat",
-   "today": 127,
-   "total": 181105,
-   "lang": "MDX",
-   "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy."
-  },
-  {
-   "name": "hacksider/Deep-Live-Cam",
-   "today": 450,
-   "total": 101888,
-   "lang": "Python",
-   "desc": "real time face swap and one-click video deepfake with only a single image"
-  },
-  {
-   "name": "alibaba/open-code-review",
-   "today": 444,
-   "total": 60840,
-   "lang": "Go",
-   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
-  },
-  {
-   "name": "BerriAI/litellm",
-   "today": 75,
-   "total": 65772,
-   "lang": "Python",
-   "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
-  },
-  {
-   "name": "fastrepl/anarlog",
-   "today": 373,
-   "total": 14163,
-   "lang": "Rust",
-   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
-  },
-  {
-   "name": "anthropics/skills",
-   "today": 414,
-   "total": 211877,
-   "lang": "Python",
-   "desc": "Public repository for Agent Skills"
-  },
-  {
-   "name": "pingdotgg/t3code",
-   "today": 1051,
-   "total": 110991,
-   "lang": "TypeScript",
-   "desc": "The best way to control Claude Code, Codex and more from any computer or phone"
-  },
-  {
-   "name": "anthropics/sandbox-runtime",
-   "today": 435,
-   "total": 8354,
-   "lang": "TypeScript",
-   "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container."
-  },
-  {
-   "name": "pydantic/monty",
-   "today": 118,
-   "total": 9854,
-   "lang": "Rust",
-   "desc": "A secure Python sandbox, written in Rust, for code written by AI."
-  },
-  {
    "name": "Thysrael/Horizon",
-   "today": 361,
-   "total": 16917,
+   "today": 950,
+   "total": 18033,
    "lang": "Python",
    "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
   },
   {
-   "name": "x119/OpenIHU",
-   "today": 37,
-   "total": 226,
+   "name": "ccch1mneyyy/dsh-Go",
+   "today": 2375,
+   "total": 77615,
+   "lang": "Dart",
+   "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+  },
+  {
+   "name": "google-gemini/demolab",
+   "today": 870,
+   "total": 10183,
+   "lang": "JavaScript",
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+  },
+  {
+   "name": "alibaba/open-code-review",
+   "today": 469,
+   "total": 61268,
+   "lang": "Go",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+  },
+  {
+   "name": "mlflow/mlflow",
+   "today": 69,
+   "total": 30305,
    "lang": "Python",
-   "desc": "Take control of your Volvo."
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
+  },
+  {
+   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "today": 1962,
+   "total": 171750,
+   "lang": "Python",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+  },
+  {
+   "name": "kalil0321/reverse-api-engineer",
+   "today": 1504,
+   "total": 11517,
+   "lang": "Python",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+  },
+  {
+   "name": "Gamer92000/echo-dot-assist",
+   "today": 281,
+   "total": 3761,
+   "lang": "C",
+   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud."
+  },
+  {
+   "name": "ccch1mneyyy/dsh-TUI",
+   "today": 83,
+   "total": 9660,
+   "lang": "TypeScript",
+   "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装"
+  },
+  {
+   "name": "pydantic/monty",
+   "today": 294,
+   "total": 10208,
+   "lang": "Rust",
+   "desc": "A secure Python sandbox, written in Rust, for code written by AI."
+  },
+  {
+   "name": "armanlife/arman-vpn-client",
+   "today": 340,
+   "total": 2477,
+   "lang": "Go",
+   "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account."
+  },
+  {
+   "name": "thesysdev/openui",
+   "today": 354,
+   "total": 25996,
+   "lang": "TypeScript",
+   "desc": "The Open Standard for Generative UI"
+  },
+  {
+   "name": "BerriAI/litellm",
+   "today": 271,
+   "total": 66048,
+   "lang": "Python",
+   "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+  },
+  {
+   "name": "0x0funky/agent-sprite-forge",
+   "today": 142,
+   "total": 7402,
+   "lang": "Python",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "today": 1281,
+   "total": 112244,
+   "lang": "TypeScript",
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone"
   }
  ]
 }
