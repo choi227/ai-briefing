@@ -1,111 +1,111 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-26 09:21 KST",
+ "fetched": "2026-12-27 09:21 KST",
  "repos": [
   {
    "name": "Thysrael/Horizon",
-   "today": 950,
-   "total": 18033,
+   "today": 1276,
+   "total": 19586,
    "lang": "Python",
    "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
   },
   {
-   "name": "ccch1mneyyy/dsh-Go",
-   "today": 2375,
-   "total": 77615,
-   "lang": "Dart",
-   "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
-  },
-  {
-   "name": "google-gemini/demolab",
-   "today": 870,
-   "total": 10183,
-   "lang": "JavaScript",
-   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
-  },
-  {
-   "name": "alibaba/open-code-review",
-   "today": 469,
-   "total": 61268,
-   "lang": "Go",
-   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
-  },
-  {
-   "name": "mlflow/mlflow",
-   "today": 69,
-   "total": 30305,
-   "lang": "Python",
-   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
-  },
-  {
-   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "today": 1962,
-   "total": 171750,
-   "lang": "Python",
-   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
-  },
-  {
-   "name": "kalil0321/reverse-api-engineer",
-   "today": 1504,
-   "total": 11517,
-   "lang": "Python",
-   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-  },
-  {
-   "name": "Gamer92000/echo-dot-assist",
-   "today": 281,
-   "total": 3761,
-   "lang": "C",
-   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud."
-  },
-  {
-   "name": "ccch1mneyyy/dsh-TUI",
-   "today": 83,
-   "total": 9660,
-   "lang": "TypeScript",
-   "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装"
-  },
-  {
-   "name": "pydantic/monty",
-   "today": 294,
-   "total": 10208,
-   "lang": "Rust",
-   "desc": "A secure Python sandbox, written in Rust, for code written by AI."
-  },
-  {
-   "name": "armanlife/arman-vpn-client",
-   "today": 340,
-   "total": 2477,
-   "lang": "Go",
-   "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account."
-  },
-  {
-   "name": "thesysdev/openui",
-   "today": 354,
-   "total": 25996,
-   "lang": "TypeScript",
-   "desc": "The Open Standard for Generative UI"
-  },
-  {
-   "name": "BerriAI/litellm",
-   "today": 271,
-   "total": 66048,
-   "lang": "Python",
-   "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
-  },
-  {
    "name": "0x0funky/agent-sprite-forge",
-   "today": 142,
-   "total": 7402,
+   "today": 512,
+   "total": 8029,
    "lang": "Python",
    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
   },
   {
-   "name": "pingdotgg/t3code",
-   "today": 1281,
-   "total": 112244,
+   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "today": 1299,
+   "total": 172979,
+   "lang": "Python",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+  },
+  {
+   "name": "google/or-tools",
+   "today": 207,
+   "total": 15306,
+   "lang": "C++",
+   "desc": "Google's Operations Research tools:"
+  },
+  {
+   "name": "kalil0321/reverse-api-engineer",
+   "today": 1380,
+   "total": 12874,
+   "lang": "Python",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+  },
+  {
+   "name": "anthropics/claude-code-action",
+   "today": 253,
+   "total": 11014,
    "lang": "TypeScript",
-   "desc": "The best way to control Claude Code, Codex and more from any computer or phone"
+   "desc": ""
+  },
+  {
+   "name": "thesysdev/openui",
+   "today": 938,
+   "total": 26780,
+   "lang": "TypeScript",
+   "desc": "The Open Standard for Generative UI"
+  },
+  {
+   "name": "alibaba/open-code-review",
+   "today": 433,
+   "total": 61881,
+   "lang": "Go",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+  },
+  {
+   "name": "google-gemini/demolab",
+   "today": 740,
+   "total": 10775,
+   "lang": "JavaScript",
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+  },
+  {
+   "name": "future-agi/future-agi",
+   "today": 906,
+   "total": 6474,
+   "lang": "Python",
+   "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0."
+  },
+  {
+   "name": "sergebulaev/linkedin-skills",
+   "today": 71,
+   "total": 7268,
+   "lang": "Python",
+   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
+  },
+  {
+   "name": "meta/astryx",
+   "today": 183,
+   "total": 37830,
+   "lang": "TypeScript",
+   "desc": "An open source design system that's fully customizable and agent ready"
+  },
+  {
+   "name": "RxinnotRstar/Rxinns-video-museum",
+   "today": 930,
+   "total": 6316,
+   "lang": "JavaScript",
+   "desc": "收录某些奇怪的视频。"
+  },
+  {
+   "name": "opendatalab/MinerU",
+   "today": 71,
+   "total": 86305,
+   "lang": "Python",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+  },
+  {
+   "name": "agegr/pi-web",
+   "today": 157,
+   "total": 9297,
+   "lang": "TypeScript",
+   "desc": "Web UI for the pi coding agent"
   }
  ]
 }
