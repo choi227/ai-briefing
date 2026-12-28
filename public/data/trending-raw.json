@@ -1,111 +1,97 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-27 09:21 KST",
+ "fetched": "2026-12-28 09:20 KST",
  "repos": [
   {
    "name": "Thysrael/Horizon",
-   "today": 1276,
-   "total": 19586,
+   "today": 1579,
+   "total": 21006,
    "lang": "Python",
    "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
   },
   {
    "name": "0x0funky/agent-sprite-forge",
-   "today": 512,
-   "total": 8029,
+   "today": 770,
+   "total": 8966,
    "lang": "Python",
    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
   },
   {
-   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "today": 1299,
-   "total": 172979,
+   "name": "Panniantong/Agent-Reach",
+   "today": 1913,
+   "total": 126659,
    "lang": "Python",
-   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
-  },
-  {
-   "name": "google/or-tools",
-   "today": 207,
-   "total": 15306,
-   "lang": "C++",
-   "desc": "Google's Operations Research tools:"
-  },
-  {
-   "name": "kalil0321/reverse-api-engineer",
-   "today": 1380,
-   "total": 12874,
-   "lang": "Python",
-   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-  },
-  {
-   "name": "anthropics/claude-code-action",
-   "today": 253,
-   "total": 11014,
-   "lang": "TypeScript",
-   "desc": ""
-  },
-  {
-   "name": "thesysdev/openui",
-   "today": 938,
-   "total": 26780,
-   "lang": "TypeScript",
-   "desc": "The Open Standard for Generative UI"
-  },
-  {
-   "name": "alibaba/open-code-review",
-   "today": 433,
-   "total": 61881,
-   "lang": "Go",
-   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
-  },
-  {
-   "name": "google-gemini/demolab",
-   "today": 740,
-   "total": 10775,
-   "lang": "JavaScript",
-   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
-  },
-  {
-   "name": "future-agi/future-agi",
-   "today": 906,
-   "total": 6474,
-   "lang": "Python",
-   "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0."
+   "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
   },
   {
    "name": "sergebulaev/linkedin-skills",
-   "today": 71,
-   "total": 7268,
+   "today": 675,
+   "total": 8042,
    "lang": "Python",
    "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
   },
   {
-   "name": "meta/astryx",
-   "today": 183,
-   "total": 37830,
-   "lang": "TypeScript",
-   "desc": "An open source design system that's fully customizable and agent ready"
-  },
-  {
-   "name": "RxinnotRstar/Rxinns-video-museum",
-   "today": 930,
-   "total": 6316,
-   "lang": "JavaScript",
-   "desc": "收录某些奇怪的视频。"
+   "name": "google/or-tools",
+   "today": 649,
+   "total": 15947,
+   "lang": "C++",
+   "desc": "Google's Operations Research tools:"
   },
   {
    "name": "opendatalab/MinerU",
-   "today": 71,
-   "total": 86305,
+   "today": 963,
+   "total": 87161,
    "lang": "Python",
    "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
   },
   {
+   "name": "google-gemini/demolab",
+   "today": 504,
+   "total": 11293,
+   "lang": "JavaScript",
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+  },
+  {
+   "name": "openai/whisper",
+   "today": 204,
+   "total": 116277,
+   "lang": "Python",
+   "desc": "Robust Speech Recognition via Large-Scale Weak Supervision"
+  },
+  {
+   "name": "yushui2022/Moltskin-Browser",
+   "today": 227,
+   "total": 1147,
+   "lang": "Python",
+   "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)."
+  },
+  {
+   "name": "HeyPuter/everything",
+   "today": 1529,
+   "total": 14432,
+   "lang": "JavaScript",
+   "desc": "We're rebuilding and open-sourcing the world’s software from scratch."
+  },
+  {
    "name": "agegr/pi-web",
-   "today": 157,
-   "total": 9297,
+   "today": 200,
+   "total": 9515,
    "lang": "TypeScript",
    "desc": "Web UI for the pi coding agent"
+  },
+  {
+   "name": "lusor-ai/lusor",
+   "today": 58,
+   "total": 1723,
+   "lang": "TypeScript",
+   "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale."
+  },
+  {
+   "name": "NVIDIA/warp",
+   "today": 230,
+   "total": 8070,
+   "lang": "Python",
+   "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning."
   }
  ]
 }
