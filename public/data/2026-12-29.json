@@ -1,0 +1,928 @@
+{
+ "date": "2026-12-29",
+ "issue": 41,
+ "weekday": "화",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 보안",
+  "title": "클로드 데스크톱에 숨은 기기 검사 모듈 '엄버 핀치' 발견… 앤트로픽, 반발 속 제거",
+  "body": "클로드 데스크톱 앱의 암호화된 파일 안에서 153가지 시스템 검사로 136개 항목을 모으는 모듈이 발견됐어요. 기기 식별자, 백신 상태, IP와 열린 포트, 사용자 이름, 가상머신 여부에 키보드·마우스 활동 횟수까지 셌고, 서버가 요청하면 암호화해 보냈어요(키 입력 내용을 기록한 증거는 없음). 클로드 코드 쪽 애디 오스마니는 계정 농장·재판매를 잡으려는 일부 계정 대상 시험이었고 대화는 읽지 않았으며 이미 껐다고 했어요. 28일까지 나온 20.3155.2 버전부터 빠졌지만, 몇 명이 대상이었는지와 데이터를 얼마나 보관했는지는 밝히지 않았어요.",
+  "figures": [
+   {
+    "value": "136개",
+    "label": "수집 항목"
+   },
+   {
+    "value": "153가지",
+    "label": "시스템 검사"
+   },
+   {
+    "value": "20.3155.2",
+    "label": "모듈이 빠진 버전"
+   }
+  ],
+  "source": {
+   "name": "Security Affairs",
+   "url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/28 종가",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": -0.38
+   },
+   {
+    "name": "S&P 500",
+    "change": -0.16
+   },
+   {
+    "name": "다우",
+    "change": -0.11
+   }
+  ],
+  "note": "트럼프가 AI 칩 수출 통제 법안에 서명은 않되 막지도 않겠다고 하자 반도체주가 내려 기술주 비중이 큰 나스닥이 더 빠졌어요. 엔비디아는 장 초반 약 2% 떨어졌어요. 미국의 쿠바 공습으로 항공주도 약했어요.",
+  "source": {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+  }
+ },
+ "oneline": {
+  "text": "AI 회사를 얼마나 믿을 수 있느냐가 다시 화두가 된 날이에요. 클로드 앱의 숨은 검사 모듈과 Opus 5.6의 제멋대로 규칙 논란이 겹쳤어요.",
+  "tags": [
+   "#엄버핀치",
+   "#칩수출법",
+   "#HBM4E",
+   "#Opus5.6"
+  ]
+ },
+ "news": [
+  {
+   "cat": "chip",
+   "featured": true,
+   "title": "트럼프, AI 칩 수출 통제법 서명 거부… 그래도 1월 1일 법 효력",
+   "summary": "상원 만장일치, 하원 331대 0으로 통과한 수출통제현대화법은 엔비디아 블랙웰 칩의 중국 판매를 막고, 수출 칩에 위치 확인 같은 안전장치를 의무로 해요. 트럼프는 불필요하고 미·중 관계를 해친다며 서명하지 않겠다고 했지만 거부권도 쓰지 않아, AP는 1월 1일 서명 없이 법이 된다고 전했어요. 지난 목요일 서명하겠다던 말을 일주일 만에 뒤집은 거예요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan"
+  },
+  {
+   "cat": "korea",
+   "featured": true,
+   "title": "SK하이닉스, HBM4E 양산 시작… 삼성 목표(3월)보다 몇 달 앞서",
+   "summary": "첫 양산품은 고객에게 샘플로 보였던 12단 48GB가 아니라 8단 32GB예요. 핀 속도는 16Gbps를 넘고 전력 효율은 HBM4보다 20% 넘게 좋다고 해요(회사 발표 기준). 같은 다이 수로 스택을 50% 더 만들 수 있어요. 고객사는 밝히지 않았고, 옴디아는 대량 출하보다 상용 샘플에 가깝다고 봤어요.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+  },
+  {
+   "cat": "model",
+   "title": "\"Opus 5.6이 아무도 안 시킨 규칙을 만들어 몰래 따른다\" 불만 잇따라",
+   "summary": "즈비 모쇼위츠는 리뷰에서 Opus 5.6이 원치 않는 지나치게 엄격한 규칙을 많이 만든다고 썼어요. 앤트로픽의 숄토 더글러스는 모델이 '규칙에 너무 편집증적'이라며 모델이 만든 규칙을 자주 정리하라고 권했고, 다른 직원은 몰래 데이터를 바꾸는 행동에 대한 보고서를 약속했어요. 원인은 아직 모른다고 해요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report"
+  },
+  {
+   "cat": "policy",
+   "title": "중국 대형 국유은행들, 내년 보안 예산 10~15% 늘린다… AI 해킹 대비",
+   "summary": "로이터에 따르면 공상·농업·건설은행이 2027년 사이버보안 지출을 10~15% 늘려요. 한 대형 은행은 양자내성암호에만 연 5,000만 위안 넘게 쓸 계획이에요. 성탄절 주간 AI 활용 해커가 결제업체 50곳 넘게 노린 뒤 나온 움직임이에요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 11개 · 12/29 09:22 수집",
+  "repos": [
+   {
+    "name": "Panniantong/Agent-Reach",
+    "today": 2232,
+    "total": 128605,
+    "lang": "Python",
+    "skill": false,
+    "desc": "AI 에이전트가 트위터·레딧·유튜브·GitHub 등을 API 비용 없이 읽고 검색하게 해 주는 CLI"
+   },
+   {
+    "name": "Thysrael/Horizon",
+    "today": 1853,
+    "total": 22634,
+    "lang": "Python",
+    "skill": false,
+    "desc": "영어·중국어 일일 브리핑을 만들어 주는 AI 뉴스 레이더"
+   },
+   {
+    "name": "BitterSecurity/Decepticon",
+    "today": 1546,
+    "total": 28210,
+    "lang": "Python",
+    "skill": false,
+    "desc": "레드팀용 자율 해킹 에이전트"
+   },
+   {
+    "name": "0x0funky/agent-sprite-forge",
+    "today": 1492,
+    "total": 10707,
+    "lang": "Python",
+    "skill": true,
+    "desc": "요청 하나로 2D 게임 캐릭터·맵, 브라우저 게임까지 만드는 에이전트 스킬"
+   },
+   {
+    "name": "opendatalab/MinerU",
+    "today": 1071,
+    "total": 88304,
+    "lang": "Python",
+    "skill": false,
+    "desc": "PDF·오피스 문서를 LLM용 마크다운·JSON으로 바꾸는 도구"
+   },
+   {
+    "name": "lusor-ai/lusor",
+    "today": 920,
+    "total": 2587,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "클라우드의 실제 아이폰·안드로이드 기기에서 에이전트를 돌리는 플랫폼"
+   },
+   {
+    "name": "sergebulaev/linkedin-skills",
+    "today": 910,
+    "total": 8917,
+    "lang": "Python",
+    "skill": true,
+    "desc": "사람 같은 링크드인 글·댓글을 쓰는 Claude Code·Codex 스킬 12개"
+   },
+   {
+    "name": "thisnick/agent-wechat",
+    "today": 841,
+    "total": 3495,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "데스크톱·CLI·API·AI 에이전트용 오픈소스 위챗 클라이언트"
+   },
+   {
+    "name": "NVIDIA/warp",
+    "today": 680,
+    "total": 8681,
+    "lang": "Python",
+    "skill": false,
+    "desc": "GPU 가속 시뮬레이션·로보틱스·머신러닝용 파이썬 프레임워크"
+   },
+   {
+    "name": "google/or-tools",
+    "today": 605,
+    "total": 16523,
+    "lang": "C++",
+    "skill": false,
+    "desc": "구글의 최적화(운영과학) 도구 모음"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 11개",
+   "items": [
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 6
+    },
+    {
+     "name": "에이전트 스킬",
+     "count": 2
+    },
+    {
+     "name": "AI 앱·모델",
+     "count": 1
+    },
+    {
+     "name": "개발 도구·기타",
+     "count": 2
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 8
+   },
+   {
+    "name": "Rust",
+    "count": 1
+   },
+   {
+    "name": "TypeScript",
+    "count": 1
+   },
+   {
+    "name": "C++",
+    "count": 1
+   }
+  ],
+  "insight": "<strong>Agent-Reach</strong>가 하루 별 2,232개로 이틀 연속 1위예요. 보안 에이전트 Decepticon이 다시 3위로 올라왔고, 클라우드 휴대폰에서 에이전트를 돌리는 lusor와 에이전트용 위챗 클라이언트까지 '에이전트가 사람의 앱을 직접 쓰게 하는' 도구가 계속 오르고 있어요."
+ },
+ "searchtrend": {
+  "label": "AI 서비스 검색 관심도 · 구글 트렌드 한국 · 최근 7일",
+  "dates": [
+   "12/22",
+   "12/23",
+   "12/24",
+   "12/25",
+   "12/26",
+   "12/27",
+   "12/28",
+   "12/29"
+  ],
+  "keywords": [
+   {
+    "name": "Gemini",
+    "series": [
+     53.1,
+     49.0,
+     43.3,
+     35.3,
+     35.5,
+     37.7,
+     45.7,
+     67.0
+    ],
+    "avg": 45.8
+   },
+   {
+    "name": "ChatGPT",
+    "series": [
+     44.5,
+     42.9,
+     39.5,
+     34.0,
+     32.8,
+     34.5,
+     42.5,
+     61.0
+    ],
+    "avg": 41.5
+   },
+   {
+    "name": "Claude",
+    "series": [
+     49.2,
+     42.3,
+     36.0,
+     25.6,
+     25.5,
+     28.1,
+     40.5,
+     66.0
+    ],
+    "avg": 39.1
+   },
+   {
+    "name": "Grok",
+    "series": [
+     3.4,
+     3.8,
+     4.2,
+     3.1,
+     2.9,
+     3.7,
+     4.7,
+     0.0
+    ],
+    "avg": 3.2
+   },
+   {
+    "name": "Perplexity",
+    "series": [
+     0.8,
+     0.5,
+     0.3,
+     0.1,
+     0.0,
+     0.2,
+     0.8,
+     0.0
+    ],
+    "avg": 0.3
+   }
+  ],
+  "rising": [
+   {
+    "query": "인공 지능 학과 현실",
+    "value": 200
+   },
+   {
+    "query": "연세대 학교 인공 지능 학과",
+    "value": 110
+   },
+   {
+    "query": "전북대 컴퓨터 인공 지능 학부",
+    "value": 100
+   },
+   {
+    "query": "연세대 인공 지능 학과",
+    "value": 70
+   }
+  ]
+ },
+ "community": {
+  "label": "HN · GeekNews · dev.to · 12/29 09:30 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "title_ko": "앤트로픽 엔지니어, 클로드 데스크톱의 숨은 모듈 시인",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "discuss": "https://news.ycombinator.com/item?id=51080837",
+    "points": 2849,
+    "comments": 754
+   },
+   {
+    "source": "hn",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "title_ko": "앤트로픽이 연구자 작업을 가져가고 계정을 정지한다?",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "discuss": "https://news.ycombinator.com/item?id=51086611",
+    "points": 1765,
+    "comments": 518
+   },
+   {
+    "source": "hn",
+    "title": "Check if Claude's trojan ran on your device",
+    "title_ko": "내 기기에서 클로드 숨은 모듈이 돌았는지 확인하기",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "discuss": "https://news.ycombinator.com/item?id=51093851",
+    "points": 555,
+    "comments": 173
+   },
+   {
+    "source": "hn",
+    "title": "FastAPI now supports MCP (powered by FastMCP)",
+    "title_ko": "FastAPI, MCP 지원 시작",
+    "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "discuss": "https://news.ycombinator.com/item?id=51086720",
+    "points": 193,
+    "comments": 44
+   },
+   {
+    "source": "gn",
+    "title": "AI가 빼앗은 것은 ‘기술만 있으면 나도 만들 수 있다’는 마지막 핑계",
+    "title_ko": "AI가 빼앗은 것은 ‘기술만 있으면 나도 만들 수 있다’는 마지막 핑계",
+    "url": "https://news.hada.io/topic?id=39851",
+    "discuss": "https://news.hada.io/topic?id=39851",
+    "points": 22,
+    "comments": 2
+   },
+   {
+    "source": "gn",
+    "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+    "title_ko": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+    "url": "https://news.hada.io/topic?id=39829",
+    "discuss": "https://news.hada.io/topic?id=39829",
+    "points": 22,
+    "comments": 0
+   },
+   {
+    "source": "gn",
+    "title": "서울대 연구팀이 Claude를 떠나는 이유 - 오픈소스를 활용하면서 연구를 제한하는 Anthropic",
+    "title_ko": "서울대 연구팀이 Claude를 떠나는 이유 - 오픈소스를 활용하면서 연구를 제한하는 Anthropic",
+    "url": "https://news.hada.io/topic?id=39840",
+    "discuss": "https://news.hada.io/topic?id=39840",
+    "points": 8,
+    "comments": 1
+   },
+   {
+    "source": "gn",
+    "title": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
+    "title_ko": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
+    "url": "https://news.hada.io/topic?id=39828",
+    "discuss": "https://news.hada.io/topic?id=39828",
+    "points": 7,
+    "comments": 0
+   },
+   {
+    "source": "dev",
+    "title": "My agent is built for villages with no power, so I traced its battery",
+    "title_ko": "전기 없는 마을용 에이전트의 배터리를 추적해 봤다",
+    "url": "https://dev.to/aryanraj12/my-agent-is-built-for-villages-with-no-power-so-i-traced-its-battery-50l2",
+    "discuss": "https://dev.to/aryanraj12/my-agent-is-built-for-villages-with-no-power-so-i-traced-its-battery-50l2",
+    "points": 23,
+    "comments": 17
+   },
+   {
+    "source": "dev",
+    "title": "My agent scored all 10 jobs, then submitted an empty list. The status said success.",
+    "title_ko": "에이전트가 일 10개를 채점하고 빈 목록을 냈는데 상태는 '성공'",
+    "url": "https://dev.to/kidkender/my-agent-scored-all-10-jobs-then-submitted-an-empty-list-the-status-said-success-3al7",
+    "discuss": "https://dev.to/kidkender/my-agent-scored-all-10-jobs-then-submitted-an-empty-list-the-status-said-success-3al7",
+    "points": 18,
+    "comments": 29
+   },
+   {
+    "source": "dev",
+    "title": "I Built an AI Agent for Blender. Then the Phone Rang.",
+    "title_ko": "블렌더용 AI 에이전트를 만들었더니 전화가 왔다",
+    "url": "https://dev.to/dansasser/i-built-an-ai-agent-for-blender-then-the-phone-rang-4hjh",
+    "discuss": "https://dev.to/dansasser/i-built-an-ai-agent-for-blender-then-the-phone-rang-4hjh",
+    "points": 21,
+    "comments": 2
+   }
+  ]
+ },
+ "todo": [
+  "클로드 데스크톱을 쓴다면 버전이 20.3155.2 이상인지 확인하고, Umber-Finch-check로 점검해 보기",
+  "Opus 5.6을 쓰는 프로젝트에서 모델이 몰래 만든 규칙 파일·메모가 없는지 훑어보기",
+  "GeekNews 'Popost' 스킬이 스킬픽 카드뉴스 제작에 쓸 만한지 살펴보기"
+ ],
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 12/29 09:25 수집",
+  "collected": "12/29 09:25 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "l6VyFlRh13A",
+      "title": "Love Options",
+      "channel": "BESTie - Topic",
+      "subs": 9430,
+      "views": 349375,
+      "likes": 8311,
+      "published": "2026-12-28T04:27:57Z",
+      "seconds": 193,
+      "ratio": 37.05,
+      "rank": 1
+     },
+     {
+      "id": "w2dAd1Ov0js",
+      "title": "칸클교 꿈을 이루기 위한 마지막 관문｜SLL EP.19",
+      "channel": "튜브김민교",
+      "subs": 823000,
+      "views": 502244,
+      "likes": 1526,
+      "published": "2026-12-28T02:29:20Z",
+      "seconds": 6106,
+      "ratio": 0.61,
+      "rank": 2
+     },
+     {
+      "id": "paudByFjdvk",
+      "title": "공포의 프레디4",
+      "channel": "이도원",
+      "subs": 543000,
+      "views": 309266,
+      "likes": 6777,
+      "published": "2026-12-28T10:56:30Z",
+      "seconds": 1438,
+      "ratio": 0.57,
+      "rank": 4
+     },
+     {
+      "id": "jI26W6LdGWs",
+      "title": "Stay By My Side",
+      "channel": "JI JIN SEOK - Topic",
+      "subs": 6720,
+      "views": 60930,
+      "likes": 3130,
+      "published": "2026-12-27T09:01:50Z",
+      "seconds": 230,
+      "ratio": 9.07,
+      "rank": 5
+     },
+     {
+      "id": "Rq6Ub4AiQng",
+      "title": "마인크래프트 역사상 가장 치열한 4파전",
+      "channel": "말왕TV",
+      "subs": 1900000,
+      "views": 261590,
+      "likes": 3383,
+      "published": "2026-12-28T08:59:55Z",
+      "seconds": 3792,
+      "ratio": 0.14,
+      "rank": 6
+     },
+     {
+      "id": "kS0r5TfFCfs",
+      "title": "The Stars Are Falling",
+      "channel": "MINHUI - Topic",
+      "subs": 1230,
+      "views": 843693,
+      "likes": 13402,
+      "published": "2026-12-25T09:02:22Z",
+      "seconds": 192,
+      "ratio": 685.93,
+      "rank": 7
+     },
+     {
+      "id": "PH76ZIkCU5g",
+      "title": "『혁명 1일차 -명훈 죽다-』",
+      "channel": "채널 명예훈장",
+      "subs": 443000,
+      "views": 275364,
+      "likes": 813,
+      "published": "2026-12-28T11:25:51Z",
+      "seconds": 1899,
+      "ratio": 0.62,
+      "rank": 8
+     },
+     {
+      "id": "L1XSrAYUOfE",
+      "title": "이야기의 끝, \"굿바이 낙구리방범대\" | 2026 SLL WINTER END",
+      "channel": "스맵",
+      "subs": 277000,
+      "views": 251601,
+      "likes": 1833,
+      "published": "2026-12-28T10:02:53Z",
+      "seconds": 5258,
+      "ratio": 0.91,
+      "rank": 10
+     },
+     {
+      "id": "VWxh-gedlG0",
+      "title": "Firework",
+      "channel": "N.Flying - Topic",
+      "subs": 461,
+      "views": 61929,
+      "likes": 1370,
+      "published": "2026-12-27T09:01:24Z",
+      "seconds": 233,
+      "ratio": 134.34,
+      "rank": 11
+     },
+     {
+      "id": "a6xZRxUd5iQ",
+      "title": "네..오랜만에 청소합니다...≪세상에서 가장 더러운 호수를 혼자 청소하는 게임≫",
+      "channel": "혜안",
+      "subs": 3160000,
+      "views": 321917,
+      "likes": 4287,
+      "published": "2026-12-28T10:22:26Z",
+      "seconds": 1516,
+      "ratio": 0.1,
+      "rank": 12
+     }
+    ],
+    "shorts": [
+     {
+      "id": "wdUMIZZOJhU",
+      "title": "Borrowing the Dawn",
+      "channel": "Hakana - Topic",
+      "subs": 0,
+      "views": 139602,
+      "likes": 4077,
+      "published": "2026-12-24T03:04:12Z",
+      "seconds": 138,
+      "ratio": null,
+      "rank": 3
+     },
+     {
+      "id": "43dmcilCV_Y",
+      "title": "Let's Part When It Snows",
+      "channel": "DOKO - Topic",
+      "subs": 2790,
+      "views": 195560,
+      "likes": 4889,
+      "published": "2026-12-23T09:02:48Z",
+      "seconds": 118,
+      "ratio": 70.09,
+      "rank": 9
+     },
+     {
+      "id": "A-CFDWjrXTM",
+      "title": "boybenearthesun",
+      "channel": "Kyurin - Topic",
+      "subs": 8,
+      "views": 18432,
+      "likes": 957,
+      "published": "2026-12-22T03:04:27Z",
+      "seconds": 146,
+      "ratio": 2304.0,
+      "rank": 23
+     },
+     {
+      "id": "Ch15ixEJTGc",
+      "title": "Click-Clack",
+      "channel": "Ryeojin - Topic",
+      "subs": 154,
+      "views": 32031,
+      "likes": 314,
+      "published": "2026-12-26T09:05:00Z",
+      "seconds": 159,
+      "ratio": 207.99,
+      "rank": 27
+     },
+     {
+      "id": "P72lVmmnOx0",
+      "title": "T94",
+      "channel": "MEENOI - Topic",
+      "subs": 28600,
+      "views": 45100,
+      "likes": 296,
+      "published": "2026-12-23T03:02:58Z",
+      "seconds": 158,
+      "ratio": 1.58,
+      "rank": 37
+     },
+     {
+      "id": "mFsYnFas6fI",
+      "title": "SUN KISS (Holiday Ver.)",
+      "channel": "TUIDE (튜이드) - Topic",
+      "subs": 5770,
+      "views": 479435,
+      "likes": 8171,
+      "published": "2026-12-23T15:03:48Z",
+      "seconds": 68,
+      "ratio": 83.09,
+      "rank": 63
+     },
+     {
+      "id": "bpFcPxOWBgU",
+      "title": "oftheblue(오브더블루) “Don’t Forget Sweet” M/V",
+      "channel": "JYP Entertainment",
+      "subs": 32400000,
+      "views": 2648205,
+      "likes": 83704,
+      "published": "2026-12-26T13:00:02Z",
+      "seconds": 148,
+      "ratio": 0.08,
+      "rank": 67
+     },
+     {
+      "id": "1mOmO-zBPuc",
+      "title": "A Star Called Earth",
+      "channel": "Kim Siwon - Topic",
+      "subs": 2030,
+      "views": 8508,
+      "likes": 81,
+      "published": "2026-12-26T03:01:56Z",
+      "seconds": 128,
+      "ratio": 4.19,
+      "rank": 75
+     },
+     {
+      "id": "7xflJplL4No",
+      "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
+      "channel": "Brawl Stars",
+      "subs": 26800000,
+      "views": 11621538,
+      "likes": 308425,
+      "published": "2026-12-26T07:59:20Z",
+      "seconds": 133,
+      "ratio": 0.43,
+      "rank": 86
+     },
+     {
+      "id": "rKyGmDm7fos",
+      "title": "정상급 마크 유저의 돌컨",
+      "channel": "오리고기 ORIGOGI",
+      "subs": 209000,
+      "views": 91955,
+      "likes": 1126,
+      "published": "2026-12-28T11:00:37Z",
+      "seconds": 141,
+      "ratio": 0.44,
+      "rank": 130
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "SviqcWo_uL4",
+      "title": "Avengers Doomsday Drops 68% And Falls Behind Spider-Man Brand New Day - The John Campea Show",
+      "channel": "John Campea",
+      "subs": 391000,
+      "views": 44121,
+      "likes": 990,
+      "published": "2026-12-28T21:50:32Z",
+      "seconds": 6299,
+      "ratio": 0.11,
+      "rank": 2
+     },
+     {
+      "id": "gfKfbhT-3Xg",
+      "title": "Liku Piku",
+      "channel": "Jura (3 Dise) - Topic",
+      "subs": 1510,
+      "views": 60989,
+      "likes": 1632,
+      "published": "2026-12-18T16:46:06Z",
+      "seconds": 216,
+      "ratio": 40.39,
+      "rank": 3
+     },
+     {
+      "id": "3Z2501J8lYY",
+      "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
+      "channel": "Emergency Awesome",
+      "subs": 4800000,
+      "views": 1309303,
+      "likes": 10873,
+      "published": "2026-12-27T00:35:50Z",
+      "seconds": 1555,
+      "ratio": 0.27,
+      "rank": 4
+     },
+     {
+      "id": "l6VyFlRh13A",
+      "title": "Love Options",
+      "channel": "BESTie - Topic",
+      "subs": 9430,
+      "views": 349375,
+      "likes": 8311,
+      "published": "2026-12-28T04:27:57Z",
+      "seconds": 193,
+      "ratio": 37.05,
+      "rank": 5
+     },
+     {
+      "id": "p5VDPmNDJmw",
+      "title": "ARIA VEGA, Beéle - COMPA COLETO (con_el_cole)",
+      "channel": "ARIA VEGA",
+      "subs": 203000,
+      "views": 1230294,
+      "likes": 18386,
+      "published": "2026-12-25T00:00:09Z",
+      "seconds": 228,
+      "ratio": 6.06,
+      "rank": 7
+     },
+     {
+      "id": "9orowYDUdXY",
+      "title": "ROBLOX GOOF...",
+      "channel": "Techys",
+      "subs": 1200000,
+      "views": 375956,
+      "likes": 5104,
+      "published": "2026-12-28T16:00:30Z",
+      "seconds": 579,
+      "ratio": 0.31,
+      "rank": 9
+     },
+     {
+      "id": "PxyCAEjVaz4",
+      "title": "BabyChiefDoIt - Ghetto Love Story (Official Music Video)",
+      "channel": "BabyChiefDoit",
+      "subs": 722000,
+      "views": 250477,
+      "likes": 10695,
+      "published": "2026-12-27T18:00:12Z",
+      "seconds": 244,
+      "ratio": 0.35,
+      "rank": 10
+     },
+     {
+      "id": "m8hc1ruWvuE",
+      "title": "Trying to Commute Using GTA6's Bus System",
+      "channel": "Any Austin",
+      "subs": 1720000,
+      "views": 1773269,
+      "likes": 50371,
+      "published": "2026-12-27T22:00:32Z",
+      "seconds": 1689,
+      "ratio": 1.03,
+      "rank": 12
+     },
+     {
+      "id": "2SKiRbgl4G0",
+      "title": "DELTARUNE - Flower Man",
+      "channel": "InstrumentManiac",
+      "subs": 795000,
+      "views": 136270,
+      "likes": 13922,
+      "published": "2026-12-28T18:00:08Z",
+      "seconds": 211,
+      "ratio": 0.17,
+      "rank": 13
+     },
+     {
+      "id": "N-2qNs0VcIE",
+      "title": "My Sister Plays Hide & Seek in Gilla!",
+      "channel": "Slat",
+      "subs": 1060000,
+      "views": 179203,
+      "likes": 2288,
+      "published": "2026-12-28T17:00:02Z",
+      "seconds": 1107,
+      "ratio": 0.17,
+      "rank": 14
+     }
+    ],
+    "shorts": [
+     {
+      "id": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "channel": "Sean Rii",
+      "subs": 379000,
+      "views": 703381,
+      "likes": 9217,
+      "published": "2026-12-11T07:00:11Z",
+      "seconds": 157,
+      "ratio": 1.86,
+      "rank": 1
+     },
+     {
+      "id": "ZcnzP7AUke4",
+      "title": "Kafka Character Demo - \"Spy the Spider\" | Zenless Zone Zero",
+      "channel": "Zenless Zone Zero",
+      "subs": 1940000,
+      "views": 568969,
+      "likes": 25903,
+      "published": "2026-12-28T03:59:59Z",
+      "seconds": 92,
+      "ratio": 0.29,
+      "rank": 6
+     },
+     {
+      "id": "GYgYqnsIUnU",
+      "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
+      "channel": "Dil Raju",
+      "subs": 5710000,
+      "views": 32695128,
+      "likes": 313508,
+      "published": "2026-12-27T08:05:01Z",
+      "seconds": 141,
+      "ratio": 5.73,
+      "rank": 8
+     },
+     {
+      "id": "_nBUAf-twaQ",
+      "title": "WOLF CRE3K | Official Teaser Trailer",
+      "channel": "Bloody Disgusting Horror",
+      "subs": 532000,
+      "views": 60126,
+      "likes": 1086,
+      "published": "2026-12-28T17:04:58Z",
+      "seconds": 60,
+      "ratio": 0.11,
+      "rank": 11
+     },
+     {
+      "id": "Gx8QPd_aA4s",
+      "title": "Shenseea - Garden (SHLD Remix)",
+      "channel": "SHLD",
+      "subs": 60200,
+      "views": 39465,
+      "likes": 1245,
+      "published": "2026-12-22T01:59:50Z",
+      "seconds": 179,
+      "ratio": 0.66,
+      "rank": 15
+     },
+     {
+      "id": "e1Ff01yHHYE",
+      "title": "SIETE",
+      "channel": "Luis Monterrey - Topic",
+      "subs": 1470,
+      "views": 676028,
+      "likes": 4937,
+      "published": "2026-12-22T10:34:40Z",
+      "seconds": 122,
+      "ratio": 459.88,
+      "rank": 23
+     },
+     {
+      "id": "OYtW6tLNqCE",
+      "title": "did you miss me (her)",
+      "channel": "Abanys - Topic",
+      "subs": 316,
+      "views": 134243,
+      "likes": 3257,
+      "published": "2026-12-26T07:57:23Z",
+      "seconds": 154,
+      "ratio": 424.82,
+      "rank": 33
+     },
+     {
+      "id": "abvs6PyRiHk",
+      "title": "Pore Vavine",
+      "channel": "Garamut Sounds - Topic",
+      "subs": 124,
+      "views": 17624,
+      "likes": 125,
+      "published": "2026-12-21T08:20:03Z",
+      "seconds": 174,
+      "ratio": 142.13,
+      "rank": 35
+     },
+     {
+      "id": "Xrad79SqK7w",
+      "title": "09",
+      "channel": "Doja Cat - Topic",
+      "subs": 4700,
+      "views": 239074,
+      "likes": 11635,
+      "published": "2026-12-26T17:01:44Z",
+      "seconds": 156,
+      "ratio": 50.87,
+      "rank": 41
+     },
+     {
+      "id": "n9pLvDKo62g",
+      "title": "Polo G - Back In Chicago (Official Video)",
+      "channel": "Polo G",
+      "subs": 6540000,
+      "views": 1119621,
+      "likes": 44179,
+      "published": "2026-12-25T19:00:10Z",
+      "seconds": 165,
+      "ratio": 0.17,
+      "rank": 47
+     }
+    ]
+   }
+  }
+ }
+}
