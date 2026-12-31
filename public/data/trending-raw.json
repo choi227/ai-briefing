@@ -1,83 +1,118 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2026-12-30 09:21 KST",
+ "fetched": "2026-12-31 09:21 KST",
  "repos": [
   {
+   "name": "cursor/plugins",
+   "today": 2574,
+   "total": 32641,
+   "lang": "TypeScript",
+   "desc": "Cursor plugin specification and official plugins"
+  },
+  {
    "name": "0x0funky/agent-sprite-forge",
-   "today": 2086,
-   "total": 12987,
+   "today": 2326,
+   "total": 14755,
    "lang": "Python",
    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
   },
   {
-   "name": "BitterSecurity/Decepticon",
-   "today": 2508,
-   "total": 30368,
-   "lang": "Python",
-   "desc": "Autonomous Hacking Agent for Red Team"
-  },
-  {
-   "name": "Thysrael/Horizon",
-   "today": 1197,
-   "total": 23756,
-   "lang": "Python",
-   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
-  },
-  {
-   "name": "thisnick/agent-wechat",
-   "today": 1877,
-   "total": 5115,
-   "lang": "Rust",
-   "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
-  },
-  {
-   "name": "shinyobjectz/raea",
-   "today": 295,
-   "total": 7757,
-   "lang": "TypeScript",
-   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows."
-  },
-  {
-   "name": "infiniflow/ragflow",
-   "today": 280,
-   "total": 96659,
-   "lang": "Go",
-   "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
-  },
-  {
-   "name": "Panniantong/Agent-Reach",
-   "today": 1676,
-   "total": 130229,
-   "lang": "Python",
-   "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
-  },
-  {
    "name": "mattpocock/skills",
-   "today": 1134,
-   "total": 360774,
+   "today": 1689,
+   "total": 362366,
    "lang": "Shell",
    "desc": "Skills for Real Engineers. Straight from my .agents directory."
   },
   {
+   "name": "OpenBMB/VoxCPM",
+   "today": 495,
+   "total": 46689,
+   "lang": "Python",
+   "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
+  },
+  {
    "name": "pbakaus/impeccable",
-   "today": 561,
-   "total": 132999,
+   "today": 1065,
+   "total": 133992,
    "lang": "Rust",
    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
   },
   {
-   "name": "HeyPuter/everything",
-   "today": 692,
-   "total": 17458,
+   "name": "BitterSecurity/Decepticon",
+   "today": 2052,
+   "total": 32077,
+   "lang": "Python",
+   "desc": "Autonomous Hacking Agent for Red Team"
+  },
+  {
+   "name": "infiniflow/ragflow",
+   "today": 635,
+   "total": 97203,
+   "lang": "Go",
+   "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+  },
+  {
+   "name": "thisnick/agent-wechat",
+   "today": 1024,
+   "total": 5775,
+   "lang": "HTML",
+   "desc": "Paused. Updates: thisnick.me/updates"
+  },
+  {
+   "name": "coreyhaines31/marketingskills",
+   "today": 313,
+   "total": 69914,
    "lang": "JavaScript",
-   "desc": "We're rebuilding and open-sourcing the world’s software from scratch."
+   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
+  },
+  {
+   "name": "opendatalab/MinerU",
+   "today": 403,
+   "total": 89704,
+   "lang": "Python",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+  },
+  {
+   "name": "firecrawl/firecrawl",
+   "today": 515,
+   "total": 226377,
+   "lang": "TypeScript",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+  },
+  {
+   "name": "obra/superpowers",
+   "today": 541,
+   "total": 346116,
+   "lang": "Shell",
+   "desc": "An agentic skills framework & software development methodology that works."
+  },
+  {
+   "name": "physicsdolphin/nv-uefi-unlocker",
+   "today": 1170,
+   "total": 5845,
+   "lang": "Rust",
+   "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
+  },
+  {
+   "name": "yushui2022/Moltskin-Browser",
+   "today": 520,
+   "total": 2802,
+   "lang": "Python",
+   "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)."
   },
   {
    "name": "NousResearch/hermes-agent",
-   "today": 390,
-   "total": 277501,
+   "today": 776,
+   "total": 278212,
    "lang": "Python",
    "desc": "The agent that grows with you"
+  },
+  {
+   "name": "togg53192-cmd/jailbreaks",
+   "today": 1164,
+   "total": 32930,
+   "lang": null,
+   "desc": "LIST OF ALL MY JAILBREAKS"
   }
  ]
 }
