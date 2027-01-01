@@ -1,0 +1,921 @@
+{
+ "date": "2027-01-01",
+ "issue": 44,
+ "weekday": "금",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 보안",
+  "title": "미국 정부 \"AI 연구소의 수학적 발견이 암호를 위협\"… P-256·Ed25519 퇴출 8년 앞당겨",
+  "body": "NSA·CISA·NIST 등 미국 5개 기관이 공동 성명을 내고, 미국 AI 연구소들의 수학적 발견이 일부 전통 공개키 암호에 위험이 된다고 판단했다고 밝혔어요. DSA, 일부 낡은 디피-헬먼 그룹, 타원곡선 페어링 암호는 '즉시 완화'하라고 했어요. NIST는 P-256·Ed25519 같은 384비트 미만 곡선을 2027년 말 이후 새 서명·키 교환에 못 쓰게 했는데, 10월 계획보다 8년 빠른 일정이에요. 어느 연구소의 무슨 발견인지는 밝히지 않았고, 실제 시스템이 뚫린 사례도 적시하지 않았어요.",
+  "figures": [
+   {
+    "value": "8년",
+    "label": "앞당겨진 퇴출 일정"
+   },
+   {
+    "value": "2027년 말",
+    "label": "P-256·Ed25519 신규 사용 금지"
+   },
+   {
+    "value": "5개",
+    "label": "공동 성명 낸 미국 기관"
+   }
+  ],
+  "source": {
+   "name": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+  }
+ },
+ "market": {
+  "label": "밤사이 미국 시장 · 12/31 종가 (1/1 휴장)",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": -0.96
+   },
+   {
+    "name": "S&P 500",
+    "change": -0.9
+   },
+   {
+    "name": "다우",
+    "change": -0.88
+   }
+  ],
+  "note": "한 해 마지막 거래일도 거래가 한산한 가운데 나흘 연속 내렸어요. 2026년 한 해로는 S&P 500 +6.1%(2022년 이후 가장 약한 해), 나스닥 +5.4%, 다우 +3%로 마쳤어요. AI 관련주 급등과 전쟁·물가·채권시장 걱정이 번갈아 흔든 한 해였어요.",
+  "source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+  }
+ },
+ "oneline": {
+  "text": "새해 첫날, 암호 체계를 바꾸라는 정부 경고와 새 거대 모델 발표가 함께 왔어요. 스페이스X는 그록 5를, 직원 네 명의 River AI는 2.66조 파라미터 오픈 모델을 내놨어요.",
+  "tags": [
+   "#양자내성암호",
+   "#그록5",
+   "#오픈모델",
+   "#새해"
+  ]
+ },
+ "news": [
+  {
+   "cat": "model",
+   "featured": true,
+   "title": "스페이스X '그록 5' 베타 공개… 1.8조 파라미터, 입력 100만 토큰당 2달러",
+   "summary": "코딩·엔지니어링·지식 업무용 모델로, GPU 22만 개로 11일 동안 100조 토큰을 학습했다고 해요(회사 발표 기준). 자사 표에서도 Artificial Analysis 지수는 60으로 Opus 5.6(65)과 GPT-6.3 Astra(61)보다 낮았어요. grok.com에서 베타를 신청하거나 API로 쓸 수 있고, 베타 동안 API는 50% 할인이에요.",
+   "source": "SpaceXSI",
+   "url": "https://spacexsi.com/news/grok-5"
+  },
+  {
+   "cat": "model",
+   "featured": true,
+   "title": "직원 4명 River AI, 2.66조 파라미터 오픈 가중치 모델 공개",
+   "summary": "토큰당 52.8B만 쓰는 MoE 구조에 100만 토큰 컨텍스트를 지원해요. GB300 GPU 2,304개로 약 60일 만에 만들었고, SWE-bench·MATH·GPQA에서 DeepSeek-V4-Pro-Base보다 높았다고 해요(회사 발표 기준). 허깅페이스에 올렸고 상업 이용이 되지만, 파생 모델 이름에 'River'를 넣어야 해요.",
+   "source": "River AI",
+   "url": "https://river.ai/river-1-base"
+  },
+  {
+   "cat": "policy",
+   "title": "\"클로드 데스크톱, 채팅 제목을 사기 탐지 업체 Sift로 보냈다\" 증거 공개",
+   "summary": "한 연구자가 맥용 클로드 데스크톱 캐시 파일을 공개하며, anthropic.com 하위 도메인으로 위장된 주소를 통해 개인 대화 제목, 채팅 주소, 계정 ID와 기기 지문 약 75개 항목이 Sift로 전송됐다고 주장했어요. 메시지 본문은 없었다고 해요. 앤트로픽은 하위 처리업체 목록에 Sift를 '사기·악용 탐지' 용도로 올려 두고 있어요.",
+   "source": "GitHub",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+  },
+  {
+   "cat": "model",
+   "title": "알리바바, 음성 모델 3종 'Qwen-Audio-4' 출시… 실시간 대화 분당 0.039달러",
+   "summary": "실시간 양방향 대화(Live), 받아쓰기(ASR, 153개 언어), 음성 합성(TTS, 138개 언어·24개 방언) 세 가지예요. 받아쓰기는 한 시간에 약 0.108달러예요. 가중치는 공개하지 않고 QwenCloud API로만 쓸 수 있어요.",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 11개 · 01/01 09:21 수집",
+  "repos": [
+   {
+    "name": "physicsdolphin/nv-uefi-unlocker",
+    "today": 1774,
+    "total": 7760,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "부팅 전 단계에서 엔비디아 GPU 기능을 푸는 UEFI 도구(Rust)"
+   },
+   {
+    "name": "mattpocock/skills",
+    "today": 1489,
+    "total": 363589,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "코딩 에이전트용 엔지니어링 스킬 모음(TDD·버그 진단 등)"
+   },
+   {
+    "name": "0x0funky/agent-sprite-forge",
+    "today": 1260,
+    "total": 15932,
+    "lang": "Python",
+    "skill": true,
+    "desc": "요청 하나로 2D 게임 캐릭터·맵, 브라우저 게임까지 만드는 에이전트 스킬"
+   },
+   {
+    "name": "firecrawl/firecrawl",
+    "today": 1189,
+    "total": 227352,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "검색·스크래핑·550여 데이터 소스를 API 하나로"
+   },
+   {
+    "name": "opendatalab/MinerU",
+    "today": 968,
+    "total": 90573,
+    "lang": "Python",
+    "skill": false,
+    "desc": "PDF·오피스 문서를 LLM용 마크다운·JSON으로 바꾸는 도구"
+   },
+   {
+    "name": "bytedance/deer-flow",
+    "today": 376,
+    "total": 88274,
+    "lang": "Python",
+    "skill": false,
+    "desc": "샌드박스·메모리·하위 에이전트로 조사·코딩·제작을 오래 이어 가는 바이트댄스의 에이전트 하네스"
+   },
+   {
+    "name": "shinyobjectz/raea",
+    "today": 318,
+    "total": 9554,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "말로 시키면 영상·모션그래픽·3D·게임을 React 코드로 만들어 내 GPU에서 렌더링하는 엔진"
+   },
+   {
+    "name": "OpenBMB/MiniCPM-o",
+    "today": 213,
+    "total": 28036,
+    "lang": "Python",
+    "skill": false,
+    "desc": "보고 듣고 말하는 작은 옴니 모달 모델"
+   },
+   {
+    "name": "KeygraphHQ/shannon",
+    "today": 207,
+    "total": 55995,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "소스 코드를 분석해 웹앱·API를 공격해 보는 AI 침투 테스터"
+   },
+   {
+    "name": "soxoj/maigret",
+    "today": 152,
+    "total": 42928,
+    "lang": "Python",
+    "skill": false,
+    "desc": "사용자 이름 하나로 3만 개 사이트에서 정보를 모으는 OSINT 도구"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 11개",
+   "items": [
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 6
+    },
+    {
+     "name": "에이전트 스킬",
+     "count": 2
+    },
+    {
+     "name": "AI 앱·모델",
+     "count": 1
+    },
+    {
+     "name": "기타",
+     "count": 2
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 5
+   },
+   {
+    "name": "TypeScript",
+    "count": 3
+   },
+   {
+    "name": "Shell",
+    "count": 1
+   },
+   {
+    "name": "Go",
+    "count": 1
+   },
+   {
+    "name": "Rust",
+    "count": 1
+   }
+  ],
+  "insight": "엔비디아 GPU 기능을 부팅 단계에서 푸는 <strong>nv-uefi-unlocker</strong>가 하루 별 1,774개로 1위에 올랐어요. 새해 첫날이라 트렌딩이 11개로 적었고, mattpocock/skills와 2D 게임 그림 스킬, firecrawl이 꾸준히 자리를 지켰어요. 바이트댄스의 장기 작업 에이전트 deer-flow도 새로 올라왔어요."
+ },
+ "searchtrend": {
+  "label": "AI 서비스 검색 관심도 · 구글 트렌드 한국 · 최근 7일",
+  "dates": [
+   "12/25",
+   "12/26",
+   "12/27",
+   "12/28",
+   "12/29",
+   "12/30",
+   "12/31",
+   "01/01"
+  ],
+  "keywords": [
+   {
+    "name": "Gemini",
+    "series": [
+     45.8,
+     45.8,
+     48.6,
+     60.3,
+     63.8,
+     65.6,
+     54.0,
+     32.0
+    ],
+    "avg": 52.0
+   },
+   {
+    "name": "ChatGPT",
+    "series": [
+     43.0,
+     42.2,
+     44.3,
+     55.0,
+     54.0,
+     53.6,
+     49.2,
+     45.0
+    ],
+    "avg": 48.3
+   },
+   {
+    "name": "Claude",
+    "series": [
+     33.1,
+     32.6,
+     36.8,
+     52.2,
+     51.9,
+     47.1,
+     38.8,
+     34.0
+    ],
+    "avg": 40.8
+   },
+   {
+    "name": "Grok",
+    "series": [
+     3.5,
+     3.9,
+     4.8,
+     5.2,
+     5.5,
+     5.5,
+     4.6,
+     11.0
+    ],
+    "avg": 5.5
+   },
+   {
+    "name": "Perplexity",
+    "series": [
+     0.1,
+     0.2,
+     0.1,
+     0.5,
+     0.5,
+     0.6,
+     0.4,
+     0.0
+    ],
+    "avg": 0.3
+   }
+  ],
+  "rising": []
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 1/1 09:30 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "title_ko": "ChatGPT 데스크톱, 학습·분석을 꺼도 로컬 코드를 올린다",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "discuss": "https://news.ycombinator.com/item?id=51133672",
+    "points": 1277,
+    "comments": 454
+   },
+   {
+    "source": "hn",
+    "title": "Claude Sift Beacon Evidence",
+    "title_ko": "클로드가 Sift로 보낸 비콘 증거",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "discuss": "https://news.ycombinator.com/item?id=51134890",
+    "points": 588,
+    "comments": 531
+   },
+   {
+    "source": "hn",
+    "title": "Grok 5",
+    "title_ko": "그록 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "discuss": "https://news.ycombinator.com/item?id=51138528",
+    "points": 587,
+    "comments": 423
+   },
+   {
+    "source": "hn",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "title_ko": "River-1-Base: 2.66조 파라미터 오픈 모델",
+    "url": "https://river.ai/river-1-base",
+    "discuss": "https://news.ycombinator.com/item?id=51136885",
+    "points": 490,
+    "comments": 118
+   },
+   {
+    "source": "gn",
+    "title": "LLM은 어떻게 다음 토큰을 예측할까? - 인터랙티브 시각화로 이해하기",
+    "title_ko": "LLM은 어떻게 다음 토큰을 예측할까? - 인터랙티브 시각화로 이해하기",
+    "url": "https://news.hada.io/topic?id=40022",
+    "discuss": "https://news.hada.io/topic?id=40022",
+    "points": 17,
+    "comments": 3
+   },
+   {
+    "source": "gn",
+    "title": "왜 다들 AI로 똑같은 브라우저 게임을 만들까?",
+    "title_ko": "왜 다들 AI로 똑같은 브라우저 게임을 만들까?",
+    "url": "https://news.hada.io/topic?id=39977",
+    "discuss": "https://news.hada.io/topic?id=39977",
+    "points": 11,
+    "comments": 3
+   },
+   {
+    "source": "gn",
+    "title": "Claude Opus 5.6이 내게 묻지도 않고 ‘비윤리적’으로 본 기능을 지웠다",
+    "title_ko": "Claude Opus 5.6이 내게 묻지도 않고 ‘비윤리적’으로 본 기능을 지웠다",
+    "url": "https://news.hada.io/topic?id=39997",
+    "discuss": "https://news.hada.io/topic?id=39997",
+    "points": 5,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "title_ko": "WoRV-0: 시뮬레이션 시연으로 배운 기억·추론 로봇 제어",
+    "url": "https://huggingface.co/papers/2612.47164",
+    "discuss": "https://huggingface.co/papers/2612.47164",
+    "points": 107,
+    "comments": 2
+   },
+   {
+    "source": "hf",
+    "title": "Omni Agents' Last Exam",
+    "title_ko": "옴니 에이전트의 마지막 시험",
+    "url": "https://huggingface.co/papers/2612.48994",
+    "discuss": "https://huggingface.co/papers/2612.48994",
+    "points": 93,
+    "comments": 1
+   },
+   {
+    "source": "hf",
+    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "title_ko": "Reelvolve: 스스로 진화하는 코드·영상 에이전트",
+    "url": "https://huggingface.co/papers/2612.45391",
+    "discuss": "https://huggingface.co/papers/2612.45391",
+    "points": 78,
+    "comments": 2
+   },
+   {
+    "source": "dev",
+    "title": "The newest Claude is on AWS. If your data stays in the UK, you want the older one",
+    "title_ko": "최신 클로드가 AWS에 왔지만, 데이터를 영국에 둬야 한다면 이전 모델을",
+    "url": "https://dev.to/ndcodes/the-newest-claude-is-on-aws-if-your-data-stays-in-the-uk-you-want-the-older-one-4cgc",
+    "discuss": "https://dev.to/ndcodes/the-newest-claude-is-on-aws-if-your-data-stays-in-the-uk-you-want-the-older-one-4cgc",
+    "points": 45,
+    "comments": 17
+   },
+   {
+    "source": "dev",
+    "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+    "title_ko": "Opus 5.6으로 인도 유적을 three.js로 다시 만들고 날씨까지 넣었다",
+    "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+    "discuss": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+    "points": 36,
+    "comments": 24
+   },
+   {
+    "source": "dev",
+    "title": "Regex or a language model?",
+    "title_ko": "정규식이냐, 언어 모델이냐",
+    "url": "https://dev.to/nanziegee/regex-or-a-language-model-21l8",
+    "discuss": "https://dev.to/nanziegee/regex-or-a-language-model-21l8",
+    "points": 36,
+    "comments": 6
+   }
+  ]
+ },
+ "todo": [
+  "내 서버·SSH 키가 P-256·Ed25519를 쓰는지 확인하고, 2027년 말 전환 일정을 메모해 두기",
+  "그록 5 베타를 신청해 Opus 5.6과 같은 코딩 과제로 비교해 보기",
+  "새해 첫 주, 스킬픽에 소개할 스킬 후보를 트렌딩에서 3개 골라 두기"
+ ],
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 01/01 09:22 수집",
+  "collected": "01/01 09:22 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "qa-gNt0l21E",
+      "title": "복귀 첫날부터 해체 위기인 산악회 ㅋㅋㅋㅋㅋ",
+      "channel": "동수칸TV",
+      "subs": 611000,
+      "views": 639101,
+      "likes": 3289,
+      "published": "2026-12-31T08:53:21Z",
+      "seconds": 3065,
+      "ratio": 1.05,
+      "rank": 2
+     },
+     {
+      "id": "QVGUKYKZcE4",
+      "title": "Because I Will",
+      "channel": "PATEKO - Topic",
+      "subs": 13000,
+      "views": 400615,
+      "likes": 13531,
+      "published": "2026-12-28T09:00:16Z",
+      "seconds": 206,
+      "ratio": 30.82,
+      "rank": 3
+     },
+     {
+      "id": "UYJgD8M9IwY",
+      "title": "날 막지마요",
+      "channel": "랄로",
+      "subs": 1340000,
+      "views": 1072314,
+      "likes": 4465,
+      "published": "2026-12-30T09:29:05Z",
+      "seconds": 2039,
+      "ratio": 0.8,
+      "rank": 4
+     },
+     {
+      "id": "s3Ht5X4EQIA",
+      "title": "Beyond",
+      "channel": "So Soo Bin - Topic",
+      "subs": 47,
+      "views": 98886,
+      "likes": 887,
+      "published": "2026-12-30T09:00:12Z",
+      "seconds": 271,
+      "ratio": 2103.96,
+      "rank": 5
+     },
+     {
+      "id": "S9qQ0zLZq18",
+      "title": "어떤 포켓몬이 설정상 제일 강할까?【전설&환상의 포켓몬 설정상 강함 순위】",
+      "channel": "근가놈",
+      "subs": 320000,
+      "views": 1364457,
+      "likes": 6416,
+      "published": "2026-12-30T11:21:08Z",
+      "seconds": 1972,
+      "ratio": 4.26,
+      "rank": 6
+     },
+     {
+      "id": "CMnSypIAVKA",
+      "title": "While Not",
+      "channel": "Parc Jae Jung - Topic",
+      "subs": 14800,
+      "views": 204320,
+      "likes": 1336,
+      "published": "2026-12-29T09:04:16Z",
+      "seconds": 267,
+      "ratio": 13.81,
+      "rank": 7
+     },
+     {
+      "id": "j5UvvQRuC-8",
+      "title": "롤체가 어렵냐?",
+      "channel": "팔차선 [8LJAYWALKING]",
+      "subs": 423000,
+      "views": 251617,
+      "likes": 763,
+      "published": "2026-12-31T09:00:34Z",
+      "seconds": 2047,
+      "ratio": 0.59,
+      "rank": 8
+     },
+     {
+      "id": "R9MbxJD_CEU",
+      "title": "Mika Nakashima - 눈의 꽃[雪の華] 🎵\"저 가수 입니다🎤\" by 강남",
+      "channel": "동네친구 강나미 [Kangnami]",
+      "subs": 1600000,
+      "views": 527289,
+      "likes": 6313,
+      "published": "2026-12-31T10:00:01Z",
+      "seconds": 341,
+      "ratio": 0.33,
+      "rank": 9
+     },
+     {
+      "id": "-Z8VyOo3BdU",
+      "title": "감스트(38세) 로블록스 레전드 썼다. 들어와라 애들아",
+      "channel": "감스트GAMST",
+      "subs": 3090000,
+      "views": 865511,
+      "likes": 7555,
+      "published": "2026-12-30T09:22:12Z",
+      "seconds": 1322,
+      "ratio": 0.28,
+      "rank": 10
+     },
+     {
+      "id": "h8hc2SlS9xo",
+      "title": "똥 싼악회",
+      "channel": "괴물쥐 유튜브",
+      "subs": 1210000,
+      "views": 355255,
+      "likes": 1595,
+      "published": "2026-12-31T13:30:31Z",
+      "seconds": 2440,
+      "ratio": 0.29,
+      "rank": 12
+     }
+    ],
+    "shorts": [
+     {
+      "id": "p2SSl_SPt1I",
+      "title": "Hide Me",
+      "channel": "Kim Gyeol - Topic",
+      "subs": 5070,
+      "views": 278394,
+      "likes": 3697,
+      "published": "2026-12-29T09:00:37Z",
+      "seconds": 180,
+      "ratio": 54.91,
+      "rank": 1
+     },
+     {
+      "id": "wdUMIZZOJhU",
+      "title": "Borrowing the Dawn",
+      "channel": "Hakana - Topic",
+      "subs": 0,
+      "views": 489144,
+      "likes": 12670,
+      "published": "2026-12-24T03:04:12Z",
+      "seconds": 138,
+      "ratio": null,
+      "rank": 11
+     },
+     {
+      "id": "PsQ-JUE9cSY",
+      "title": "Non-stop",
+      "channel": "entoy - Topic",
+      "subs": 218,
+      "views": 27683,
+      "likes": 1400,
+      "published": "2026-12-29T09:02:56Z",
+      "seconds": 153,
+      "ratio": 126.99,
+      "rank": 17
+     },
+     {
+      "id": "43dmcilCV_Y",
+      "title": "Let's Part When It Snows",
+      "channel": "DOKO - Topic",
+      "subs": 2790,
+      "views": 535792,
+      "likes": 8004,
+      "published": "2026-12-23T09:02:48Z",
+      "seconds": 118,
+      "ratio": 192.04,
+      "rank": 33
+     },
+     {
+      "id": "HNUWDLUWIRI",
+      "title": "#2026 : Los Angeles",
+      "channel": "Minit - Topic",
+      "subs": 1380,
+      "views": 39472,
+      "likes": 349,
+      "published": "2026-12-29T09:00:25Z",
+      "seconds": 139,
+      "ratio": 28.6,
+      "rank": 35
+     },
+     {
+      "id": "A-CFDWjrXTM",
+      "title": "boybenearthesun",
+      "channel": "Kyurin - Topic",
+      "subs": 8,
+      "views": 81826,
+      "likes": 2550,
+      "published": "2026-12-22T03:04:27Z",
+      "seconds": 146,
+      "ratio": 10228.25,
+      "rank": 57
+     },
+     {
+      "id": "fAE_cPJr5d0",
+      "title": "Good girl recipe (Preview)",
+      "channel": "IU - Topic",
+      "subs": 236000,
+      "views": 84520,
+      "likes": 3821,
+      "published": "2026-12-30T10:55:22Z",
+      "seconds": 32,
+      "ratio": 0.36,
+      "rank": 61
+     },
+     {
+      "id": "u4e1hzt_Gew",
+      "title": "ISHOWSPEED ENTERS BRAWL STARS!",
+      "channel": "Brawl Stars",
+      "subs": 26800000,
+      "views": 4788537,
+      "likes": 188000,
+      "published": "2026-12-31T16:09:28Z",
+      "seconds": 98,
+      "ratio": 0.18,
+      "rank": 66
+     },
+     {
+      "id": "bpzvqXCPj1Q",
+      "title": "[단독] 디플러스 기아 '매각 불발'..리그 퇴출 확정 / SBS 8뉴스",
+      "channel": "SBS 뉴스",
+      "subs": 5330000,
+      "views": 994104,
+      "likes": 2060,
+      "published": "2026-12-30T12:46:50Z",
+      "seconds": 137,
+      "ratio": 0.19,
+      "rank": 119
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "GJCMYGD3Spk",
+      "title": "$10,000 Every Bank You Rob",
+      "channel": "MrBeast Gaming",
+      "subs": 64200000,
+      "views": 5453624,
+      "likes": 75810,
+      "published": "2026-12-31T17:00:12Z",
+      "seconds": 1490,
+      "ratio": 0.08,
+      "rank": 5
+     },
+     {
+      "id": "m5DY9Ba0vso",
+      "title": "911",
+      "channel": "Boo-Yaa T.R.I.B.E. - Topic",
+      "subs": 3570,
+      "views": 140227,
+      "likes": 4272,
+      "published": "2026-12-30T10:00:35Z",
+      "seconds": 277,
+      "ratio": 39.28,
+      "rank": 6
+     },
+     {
+      "id": "EH3CO7DrpnI",
+      "title": "Tony Camargo - El Año Viejo (Letra) | \"ay, yo no olvido al año viejo\"",
+      "channel": "jostland.",
+      "subs": 2110000,
+      "views": 411938,
+      "likes": 2245,
+      "published": "2026-12-31T14:35:21Z",
+      "seconds": 186,
+      "ratio": 0.2,
+      "rank": 7
+     },
+     {
+      "id": "ngLcM2Jh_fM",
+      "title": "Jynxzi Chess Situation is Actually Crazy",
+      "channel": "GothamChess",
+      "subs": 10600000,
+      "views": 1134397,
+      "likes": 26160,
+      "published": "2026-12-31T16:08:16Z",
+      "seconds": 2108,
+      "ratio": 0.11,
+      "rank": 8
+     },
+     {
+      "id": "IpqFRbfoCkM",
+      "title": "underscores — Innuendo (I Get U)",
+      "channel": "underscores",
+      "subs": 173000,
+      "views": 164032,
+      "likes": 24856,
+      "published": "2026-12-31T17:00:09Z",
+      "seconds": 211,
+      "ratio": 0.95,
+      "rank": 9
+     },
+     {
+      "id": "ESvwPCiUgOI",
+      "title": "WHO'S YOUR DADDY in MINECRAFT...",
+      "channel": "TechyCraft",
+      "subs": 1440000,
+      "views": 510388,
+      "likes": 6676,
+      "published": "2026-12-31T13:00:09Z",
+      "seconds": 769,
+      "ratio": 0.35,
+      "rank": 10
+     },
+     {
+      "id": "LfGla9akDXk",
+      "title": "Por Tu Amor",
+      "channel": "Alacranes Musical - Topic",
+      "subs": 4910,
+      "views": 409581,
+      "likes": 3432,
+      "published": "2026-12-30T21:19:01Z",
+      "seconds": 200,
+      "ratio": 83.42,
+      "rank": 11
+     },
+     {
+      "id": "CTK4x-WkULM",
+      "title": "trust no one",
+      "channel": "Zen Juggling",
+      "subs": 23400,
+      "views": 7398961,
+      "likes": 10629,
+      "published": "2026-12-31T21:55:14Z",
+      "seconds": 17201,
+      "ratio": 316.19,
+      "rank": 12
+     },
+     {
+      "id": "YmdV7IW8VkM",
+      "title": "New Years Music Playlist ✨ 2027 Mix 🎉 Party Music",
+      "channel": "Sweet Treats",
+      "subs": 15200,
+      "views": 1143679,
+      "likes": 2358,
+      "published": "2026-12-30T18:34:08Z",
+      "seconds": 7410,
+      "ratio": 75.24,
+      "rank": 13
+     },
+     {
+      "id": "KfYjb4PwxHQ",
+      "title": "🔴LIVE | TARKOV NEW Season | WE'RE BACK BABY | NEW BOSS 100% | CLOAKZY X JOHN | #BUNGULATE",
+      "channel": "TheBurntPeanut",
+      "subs": 2280000,
+      "views": 1408181,
+      "likes": 12712,
+      "published": "2026-12-31T08:35:30Z",
+      "seconds": 32503,
+      "ratio": 0.62,
+      "rank": 14
+     }
+    ],
+    "shorts": [
+     {
+      "id": "oNDlHQ0JIcQ",
+      "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
+      "channel": "T-Series Telugu",
+      "subs": 15900000,
+      "views": 3970933,
+      "likes": 282274,
+      "published": "2026-12-31T18:30:05Z",
+      "seconds": 179,
+      "ratio": 0.25,
+      "rank": 1
+     },
+     {
+      "id": "VempHC-Tb3Q",
+      "title": "Star Wars Ahsoka Season 2 | Official Trailer 3 | Disney+",
+      "channel": "Star Wars Coffee",
+      "subs": 131000,
+      "views": 868556,
+      "likes": 8072,
+      "published": "2026-12-30T14:50:57Z",
+      "seconds": 135,
+      "ratio": 6.63,
+      "rank": 2
+     },
+     {
+      "id": "u4e1hzt_Gew",
+      "title": "ISHOWSPEED ENTERS BRAWL STARS!",
+      "channel": "Brawl Stars",
+      "subs": 26800000,
+      "views": 4788537,
+      "likes": 188000,
+      "published": "2026-12-31T16:09:28Z",
+      "seconds": 98,
+      "ratio": 0.18,
+      "rank": 3
+     },
+     {
+      "id": "qkyh-S0oG58",
+      "title": "SZA - Scorsese Baby Daddy (Official Video)",
+      "channel": "SZA",
+      "subs": 6860000,
+      "views": 503724,
+      "likes": 29479,
+      "published": "2026-12-31T17:00:06Z",
+      "seconds": 156,
+      "ratio": 0.07,
+      "rank": 4
+     },
+     {
+      "id": "otyi_QK2APY",
+      "title": "Maxed Out",
+      "channel": "Bayker Blankenship - Topic",
+      "subs": 2970,
+      "views": 97717,
+      "likes": 1025,
+      "published": "2026-12-30T21:58:15Z",
+      "seconds": 173,
+      "ratio": 32.9,
+      "rank": 17
+     },
+     {
+      "id": "JS-V6iylMWk",
+      "title": "Te Me Vas",
+      "channel": "Los Farmerz - Topic",
+      "subs": 84400,
+      "views": 259450,
+      "likes": 5041,
+      "published": "2026-12-30T05:00:19Z",
+      "seconds": 168,
+      "ratio": 3.07,
+      "rank": 23
+     },
+     {
+      "id": "x9k6R9CFD-s",
+      "title": "Weather",
+      "channel": "Mc Wara - Topic",
+      "subs": 146,
+      "views": 41028,
+      "likes": 579,
+      "published": "2026-12-31T06:47:13Z",
+      "seconds": 155,
+      "ratio": 281.01,
+      "rank": 34
+     },
+     {
+      "id": "szsgh-E1dKU",
+      "title": "Rio Da Yung Og - Bentayga (Official Video)",
+      "channel": "Rio Da Yung OG",
+      "subs": 756000,
+      "views": 169368,
+      "likes": 5903,
+      "published": "2026-12-30T19:25:13Z",
+      "seconds": 132,
+      "ratio": 0.22,
+      "rank": 38
+     },
+     {
+      "id": "Z1jtavBTw7U",
+      "title": "Sean Rii - Meme Tonight (Official Music Video)",
+      "channel": "Sean Rii",
+      "subs": 380000,
+      "views": 827807,
+      "likes": 9975,
+      "published": "2026-12-11T07:00:11Z",
+      "seconds": 157,
+      "ratio": 2.18,
+      "rank": 40
+     },
+     {
+      "id": "_YTqMG5Xnk0",
+      "title": "AFRICAN FLOW",
+      "channel": "DATBOYHAJ - Topic",
+      "subs": 44,
+      "views": 83069,
+      "likes": 2320,
+      "published": "2026-12-31T01:52:46Z",
+      "seconds": 82,
+      "ratio": 1887.93,
+      "rank": 44
+     }
+    ]
+   }
+  }
+ }
+}
