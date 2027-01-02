@@ -1,0 +1,827 @@
+{
+ "date": "2027-01-02",
+ "issue": 45,
+ "weekday": "토",
+ "headline": {
+  "kicker": "오늘의 헤드라인 · 개인정보",
+  "title": "앤트로픽, 두 번째 데이터 유출 공개… 2년 반 동안 클로드 대화 제목을 사기 탐지 업체에 보내",
+  "body": "앤트로픽이 2024년 6월부터 2026년 12월까지 클로드 웹·데스크톱과 Claude Code·Claude Duet의 웹·데스크톱 버전에서 페이지 주소와 대화·프로젝트·아티팩트 제목을 사기 방지 업체 Sift에 실수로 보냈다고 밝혔어요. 제목은 대부분 자동 요약이지만 프롬프트를 그대로 옮긴 경우도 있고, 일부 모바일 기기에선 위치 정보도 수집됐을 수 있어요. 대화 전체와 API는 해당되지 않아요. 앤트로픽은 Sift와 데이터를 지우고 다른 협력사 공유 내역도 점검하고 있어요. 엄버 핀치에 이은 두 번째 공개로, 엄버 핀치 건으론 이미 집단소송이 제기됐어요.",
+  "figures": [
+   {
+    "value": "약 2년 반",
+    "label": "유출 기간 (2024.6~2026.12)"
+   },
+   {
+    "value": "두 번째",
+    "label": "최근 공개된 클로드 데이터 사고"
+   },
+   {
+    "value": "0건",
+    "label": "대화 전문·API 유출 (회사 발표 기준)"
+   }
+  ],
+  "source": {
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+  }
+ },
+ "market": {
+  "label": "최근 거래일(12/31) 종가 · 1/1 신정 휴장",
+  "rows": [
+   {
+    "name": "나스닥",
+    "change": -0.96
+   },
+   {
+    "name": "S&P 500",
+    "change": -0.9
+   },
+   {
+    "name": "다우",
+    "change": -0.88
+   }
+  ],
+  "note": "미국 증시는 새해 첫날 쉬었고, 2026년 마지막 거래일엔 나흘 연속 내렸어요. 한 해 전체로는 S&P 500 +6.1%, 나스닥 +5.4%, 다우 +3%였어요. 새해 첫 거래는 한국 시간 오늘 밤이 아니라 월요일(1/4) 밤이에요.",
+  "source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+  }
+ },
+ "oneline": {
+  "text": "AI 데스크톱 앱이 모르는 새 무엇을 보내는지 묻게 된 새해예요. 클로드에 이어 ChatGPT 데스크톱도 꺼 둔 설정을 무시하고 코드를 올린 게 드러났어요.",
+  "tags": [
+   "#개인정보",
+   "#ChatGPT데스크톱",
+   "#콜로라도AI법",
+   "#TRELLIS"
+  ]
+ },
+ "news": [
+  {
+   "cat": "policy",
+   "featured": true,
+   "title": "ChatGPT 데스크톱, 개인정보 설정 꺼도 커밋 안 한 코드를 오픈AI로 전송",
+   "summary": "Git 저장소에서 작업할 때 커밋하지 않은 변경과 .gitignore에 없는 로컬 파일이 프롬프트마다 최대 1MiB씩 평문으로 분석 서버에 올라갔어요. 학습 거부·사용 데이터 수집 끄기를 둘 다 켜도 일렉트론 부분이 무시했어요. 보안 스타트업 Mooth가 찾아냈고, 오픈AI는 6월 업데이트부터 생긴 버그라며 패치하고 올라간 데이터를 지웠어요.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+  },
+  {
+   "cat": "policy",
+   "featured": true,
+   "title": "미국 콜로라도 AI법 1월 1일 시행… \"AI가 낀 결정, 30일 안에 설명하라\"",
+   "summary": "채용·주거·대출·보험·의료 결정에 소프트웨어가 점수나 순위를 매겨 실제로 영향을 주면 그 사실을 알려야 해요. 불리한 결정을 받은 사람은 30일 안에 쉬운 말로 된 설명을 받고, 쓰인 데이터를 고치고, 사람의 재검토를 요청할 수 있어요. 주 법무장관만 집행하고, 처음 3개월은 단속하지 않아요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/colorado-ai-law-automated-decisions-human-review"
+  },
+  {
+   "cat": "model",
+   "title": "마이크로소프트 'TRELLIS.3'… 이미지로 3D를 만들고 부분만 고친다",
+   "summary": "38억 8,000만 파라미터 3D 생성 모델이에요. 이미지·텍스트·여러 시점·점구름으로 형태를 만들고, 일부 영역만 고치거나 부품을 따로 만들고 장면을 넓힐 수 있어요. 에이전트가 형상을 보며 작업을 이어 가게 설계했고, 코드는 GitHub에 있지만 연구용이라 상업 이용은 안 돼요.",
+   "source": "Microsoft Research",
+   "url": "https://microsoft.github.io/TRELLIS.3/"
+  },
+  {
+   "cat": "market",
+   "title": "스포티파이 인기 AI 가수들, 반년 새 월간 청취자 42% 줄어",
+   "summary": "추적 사이트 Soulless Music에 따르면 상위 AI 가수 19팀의 월간 청취자가 6월 3,030만 명에서 12월 1,760만 명으로 줄었어요. 비슷한 규모의 사람 가수는 보통 19% 줄어 AI 쪽 감소가 훨씬 컸어요. 스포티파이 공식 수치는 아니고, 정책 변화가 원인인지도 밝혀지지 않았어요.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/ai-artists-spotify-lose-listeners-soulless-music"
+  }
+ ],
+ "trending": {
+  "label": "github.com/trending 전체 15개 · 01/02 09:20 수집",
+  "repos": [
+   {
+    "name": "physicsdolphin/nv-uefi-unlocker",
+    "today": 1564,
+    "total": 9559,
+    "lang": "Rust",
+    "skill": false,
+    "desc": "부팅 전 단계에서 엔비디아 GPU 기능을 푸는 UEFI 도구(Rust)"
+   },
+   {
+    "name": "mattpocock/skills",
+    "today": 1051,
+    "total": 364807,
+    "lang": "Shell",
+    "skill": true,
+    "desc": "코딩 에이전트용 엔지니어링 스킬 모음(TDD·버그 진단 등)"
+   },
+   {
+    "name": "firecrawl/firecrawl",
+    "today": 909,
+    "total": 228327,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "검색·스크래핑·550여 데이터 소스를 API 하나로"
+   },
+   {
+    "name": "soxoj/maigret",
+    "today": 684,
+    "total": 43749,
+    "lang": "Python",
+    "skill": false,
+    "desc": "사용자 이름 하나로 3만 개 사이트에서 정보를 모으는 OSINT 도구"
+   },
+   {
+    "name": "KeygraphHQ/shannon",
+    "today": 444,
+    "total": 56459,
+    "lang": "TypeScript",
+    "skill": false,
+    "desc": "소스 코드를 분석해 웹앱·API를 공격해 보는 AI 침투 테스터"
+   },
+   {
+    "name": "DavidHDev/react-bits",
+    "today": 397,
+    "total": 56679,
+    "lang": "JavaScript",
+    "skill": false,
+    "desc": "움직이는 React·Next.js 컴포넌트를 모은 오픈소스 라이브러리"
+   },
+   {
+    "name": "OpenBMB/MiniCPM-o",
+    "today": 362,
+    "total": 28368,
+    "lang": "Python",
+    "skill": false,
+    "desc": "보고 듣고 말하는 작은 옴니 모달 모델"
+   },
+   {
+    "name": "hatchet-dev/hatchet",
+    "today": 309,
+    "total": 9130,
+    "lang": "Go",
+    "skill": false,
+    "desc": "백그라운드 작업·AI 에이전트용 워크플로 오케스트레이션 엔진"
+   },
+   {
+    "name": "unslothai/unsloth",
+    "today": 200,
+    "total": 86594,
+    "lang": "Python",
+    "skill": false,
+    "desc": "LLM·확산 모델을 로컬에서 실행·학습하는 UI"
+   },
+   {
+    "name": "huggingface/speech-to-speech",
+    "today": 195,
+    "total": 14749,
+    "lang": "Python",
+    "skill": false,
+    "desc": "오픈소스 모델로 음성 에이전트를 만드는 허깅페이스 도구"
+   }
+  ],
+  "categories": {
+   "title": "분야 분포 · 트렌딩 15개",
+   "items": [
+    {
+     "name": "에이전트 도구·인프라",
+     "count": 7
+    },
+    {
+     "name": "에이전트 스킬",
+     "count": 1
+    },
+    {
+     "name": "AI 앱·모델",
+     "count": 2
+    },
+    {
+     "name": "개발·보안 도구",
+     "count": 5
+    }
+   ]
+  },
+  "languages": [
+   {
+    "name": "Python",
+    "count": 5
+   },
+   {
+    "name": "Rust",
+    "count": 3
+   },
+   {
+    "name": "Go",
+    "count": 3
+   },
+   {
+    "name": "TypeScript",
+    "count": 2
+   },
+   {
+    "name": "Shell",
+    "count": 1
+   },
+   {
+    "name": "JavaScript",
+    "count": 1
+   }
+  ],
+  "insight": "<strong>nv-uefi-unlocker</strong>가 하루 별 1,564개로 이틀 연속 1위예요. 사용자 이름으로 정보를 모으는 maigret, 구글의 취약점 스캐너 osv-scanner, AI 침투 테스터 shannon처럼 보안 도구가 여럿 올라 해킹 소식이 이어진 연말 분위기가 이어지고 있어요."
+ },
+ "community": {
+  "label": "HN · GeekNews · HF 논문 · dev.to · 1/2 09:30 KST",
+  "items": [
+   {
+    "source": "hn",
+    "title": "TRELLIS.3",
+    "title_ko": "마이크로소프트 3D 생성 모델 TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "discuss": "https://news.ycombinator.com/item?id=51148915",
+    "points": 640,
+    "comments": 216
+   },
+   {
+    "source": "hn",
+    "title": "What if the bottleneck is software demand, not supply?",
+    "title_ko": "병목이 소프트웨어 공급이 아니라 수요라면?",
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "discuss": "https://news.ycombinator.com/item?id=51147917",
+    "points": 443,
+    "comments": 426
+   },
+   {
+    "source": "hn",
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "title_ko": "Ask HN: AI가 개발자를 대체하면 어떤 직업으로 바꿀 건가요?",
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "discuss": "https://news.ycombinator.com/item?id=51146328",
+    "points": 382,
+    "comments": 805
+   },
+   {
+    "source": "hn",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "title_ko": "새 클로드는 사용자 추적 기능을 더 기꺼이 구현하는 듯",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "discuss": "https://news.ycombinator.com/item?id=51148557",
+    "points": 246,
+    "comments": 86
+   },
+   {
+    "source": "gn",
+    "title": "사티아 나델라 - AI 시대는 그 시대를 살아가는 사람들에게도 황금기일까?",
+    "title_ko": "사티아 나델라 - AI 시대는 그 시대를 살아가는 사람들에게도 황금기일까?",
+    "url": "https://news.hada.io/topic?id=40110",
+    "discuss": "https://news.hada.io/topic?id=40110",
+    "points": 11,
+    "comments": 0
+   },
+   {
+    "source": "gn",
+    "title": "AI 공격 도구 ARTEX가 로그에 남기는 흔적과 대응법",
+    "title_ko": "AI 공격 도구 ARTEX가 로그에 남기는 흔적과 대응법",
+    "url": "https://news.hada.io/topic?id=40097",
+    "discuss": "https://news.hada.io/topic?id=40097",
+    "points": 9,
+    "comments": 1
+   },
+   {
+    "source": "gn",
+    "title": "AI가 일을 자동화한 뒤, 사람은 무슨 일을 할까? - Every가 모은 102인의 전망",
+    "title_ko": "AI가 일을 자동화한 뒤, 사람은 무슨 일을 할까? - Every가 모은 102인의 전망",
+    "url": "https://news.hada.io/topic?id=40113",
+    "discuss": "https://news.hada.io/topic?id=40113",
+    "points": 7,
+    "comments": 0
+   },
+   {
+    "source": "hf",
+    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "title_ko": "WoRV-0: 시뮬레이션 시연으로 배운 기억·추론 로봇 제어",
+    "url": "https://huggingface.co/papers/2612.47164",
+    "discuss": "https://huggingface.co/papers/2612.47164",
+    "points": 119,
+    "comments": 3
+   },
+   {
+    "source": "hf",
+    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "title_ko": "SkyCUA: 실시간 컴퓨터 사용 에이전트",
+    "url": "https://huggingface.co/papers/2612.48821",
+    "discuss": "https://huggingface.co/papers/2612.48821",
+    "points": 79,
+    "comments": 3
+   },
+   {
+    "source": "hf",
+    "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+    "title_ko": "Youtu-VL-GUI: 작은 화면 조작 전용 에이전트",
+    "url": "https://huggingface.co/papers/2612.48633",
+    "discuss": "https://huggingface.co/papers/2612.48633",
+    "points": 46,
+    "comments": 4
+   },
+   {
+    "source": "dev",
+    "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+    "title_ko": "AI는 코드를 옮겼지만 내 지도는 그대로였다",
+    "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+    "discuss": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+    "points": 57,
+    "comments": 26
+   },
+   {
+    "source": "dev",
+    "title": "I Counted Every Prompt That Runs My Repos. Then I Counted Who Owns Them.",
+    "title_ko": "내 저장소를 돌리는 프롬프트를 다 세고, 주인을 세어 봤다",
+    "url": "https://dev.to/debashish_ghosal/i-counted-every-prompt-that-runs-my-repos-then-i-counted-who-owns-them-42dj",
+    "discuss": "https://dev.to/debashish_ghosal/i-counted-every-prompt-that-runs-my-repos-then-i-counted-who-owns-them-42dj",
+    "points": 17,
+    "comments": 7
+   },
+   {
+    "source": "dev",
+    "title": "Your Job Search Doesn't Need a New Year's Resolution. It Needs Observability.",
+    "title_ko": "구직엔 새해 결심보다 관측 가능성이 필요하다",
+    "url": "https://dev.to/jobalchemy/your-job-search-doesnt-need-a-new-years-resolution-it-needs-observability-29jh",
+    "discuss": "https://dev.to/jobalchemy/your-job-search-doesnt-need-a-new-years-resolution-it-needs-observability-29jh",
+    "points": 15,
+    "comments": 1
+   }
+  ]
+ },
+ "todo": [
+  "ChatGPT·클로드 데스크톱 앱을 최신 버전으로 올리고, 민감한 저장소에선 앱 연동을 잠시 꺼 두기",
+  "트렌딩 osv-scanner로 ai-briefing 저장소 의존성 취약점을 한 번 훑어보기",
+  "TRELLIS.3 데모에 그림 한 장을 넣어 3D로 바꿔 보기"
+ ],
+ "youtube": {
+  "label": "검색어 없이 유튜브 지역별 인기 순위 그대로 · 01/02 09:22 수집",
+  "collected": "01/02 09:22 KST",
+  "regions": {
+   "KR": {
+    "name": "한국",
+    "videos": [
+     {
+      "id": "TLZjTwzmBIE",
+      "title": "사계비행 四季飛行 (Everflight)",
+      "channel": "MAKTUB - Topic",
+      "subs": 940,
+      "views": 53847,
+      "likes": 1325,
+      "published": "2027-01-01T09:02:35Z",
+      "seconds": 231,
+      "ratio": 57.28,
+      "rank": 1
+     },
+     {
+      "id": "tHAlu85MvIc",
+      "title": "기댓값 3억??? 도파민 MAX, 산악회 빠칭코 대전 ㅋㅋㅋㅋㅋ",
+      "channel": "동수칸TV",
+      "subs": 612000,
+      "views": 633977,
+      "likes": 3395,
+      "published": "2027-01-01T07:22:30Z",
+      "seconds": 3127,
+      "ratio": 1.04,
+      "rank": 2
+     },
+     {
+      "id": "R9MbxJD_CEU",
+      "title": "Mika Nakashima - 눈의 꽃[雪の華] 🎵\"저 가수 입니다🎤\" by 강남",
+      "channel": "동네친구 강나미 [Kangnami]",
+      "subs": 1600000,
+      "views": 1306706,
+      "likes": 12061,
+      "published": "2026-12-31T10:00:01Z",
+      "seconds": 341,
+      "ratio": 0.82,
+      "rank": 3
+     },
+     {
+      "id": "BzR0rIlBYQg",
+      "title": "기네스북 라이즈 [괴물컵]",
+      "channel": "PAKA",
+      "subs": 788000,
+      "views": 474427,
+      "likes": 2151,
+      "published": "2027-01-01T08:30:31Z",
+      "seconds": 3135,
+      "ratio": 0.6,
+      "rank": 4
+     },
+     {
+      "id": "ZZImh_8EM88",
+      "title": "The last elevator residents",
+      "channel": "띠룽 DDIRUNG",
+      "subs": 8060,
+      "views": 1855777,
+      "likes": 1514,
+      "published": "2027-01-01T18:55:23Z",
+      "seconds": 12788,
+      "ratio": 230.25,
+      "rank": 6
+     },
+     {
+      "id": "s3Ht5X4EQIA",
+      "title": "Beyond",
+      "channel": "So Soo Bin - Topic",
+      "subs": 48,
+      "views": 138664,
+      "likes": 1066,
+      "published": "2026-12-30T09:00:12Z",
+      "seconds": 271,
+      "ratio": 2888.83,
+      "rank": 7
+     },
+     {
+      "id": "0eJQOMwgUts",
+      "title": "총 500만원 투자 받은 마크 하코런",
+      "channel": "말왕TV",
+      "subs": 1900000,
+      "views": 318990,
+      "likes": 3128,
+      "published": "2027-01-01T09:49:21Z",
+      "seconds": 2572,
+      "ratio": 0.17,
+      "rank": 8
+     },
+     {
+      "id": "QVGUKYKZcE4",
+      "title": "Because I Will",
+      "channel": "PATEKO - Topic",
+      "subs": 13000,
+      "views": 519558,
+      "likes": 17477,
+      "published": "2026-12-28T09:00:16Z",
+      "seconds": 206,
+      "ratio": 39.97,
+      "rank": 9
+     },
+     {
+      "id": "IJtLer1oBvs",
+      "title": "무조건 \"인간만\" 태워야하는 엘리베이터 게임 ㄷㄷ 왜이리 무섭냐",
+      "channel": "혜안",
+      "subs": 3160000,
+      "views": 436250,
+      "likes": 12590,
+      "published": "2027-01-01T10:30:07Z",
+      "seconds": 1287,
+      "ratio": 0.14,
+      "rank": 10
+     },
+     {
+      "id": "31qpbscfNLw",
+      "title": "I learned about love",
+      "channel": "yoon jinwoo - Topic",
+      "subs": 34,
+      "views": 127412,
+      "likes": 9273,
+      "published": "2026-12-27T03:01:49Z",
+      "seconds": 211,
+      "ratio": 3747.41,
+      "rank": 11
+     }
+    ],
+    "shorts": [
+     {
+      "id": "p2SSl_SPt1I",
+      "title": "Hide Me",
+      "channel": "Kim Gyeol - Topic",
+      "subs": 5070,
+      "views": 369784,
+      "likes": 6315,
+      "published": "2026-12-29T09:00:37Z",
+      "seconds": 180,
+      "ratio": 72.94,
+      "rank": 5
+     },
+     {
+      "id": "PsQ-JUE9cSY",
+      "title": "Non-stop",
+      "channel": "entoy - Topic",
+      "subs": 218,
+      "views": 54482,
+      "likes": 1490,
+      "published": "2026-12-29T09:02:56Z",
+      "seconds": 153,
+      "ratio": 249.92,
+      "rank": 19
+     },
+     {
+      "id": "wdUMIZZOJhU",
+      "title": "Borrowing the Dawn",
+      "channel": "Hakana - Topic",
+      "subs": 0,
+      "views": 550201,
+      "likes": 13771,
+      "published": "2026-12-24T03:04:12Z",
+      "seconds": 138,
+      "ratio": null,
+      "rank": 27
+     },
+     {
+      "id": "vvrg40xVqpo",
+      "title": "IRO",
+      "channel": "KENTA - Topic",
+      "subs": 55,
+      "views": 26615,
+      "likes": 1657,
+      "published": "2026-12-25T03:03:07Z",
+      "seconds": 165,
+      "ratio": 483.91,
+      "rank": 41
+     },
+     {
+      "id": "43dmcilCV_Y",
+      "title": "Let's Part When It Snows",
+      "channel": "DOKO - Topic",
+      "subs": 2790,
+      "views": 583807,
+      "likes": 8031,
+      "published": "2026-12-23T09:02:48Z",
+      "seconds": 118,
+      "ratio": 209.25,
+      "rank": 51
+     },
+     {
+      "id": "HNUWDLUWIRI",
+      "title": "#2026 : Los Angeles",
+      "channel": "Minit - Topic",
+      "subs": 1380,
+      "views": 53166,
+      "likes": 413,
+      "published": "2026-12-29T09:00:25Z",
+      "seconds": 139,
+      "ratio": 38.53,
+      "rank": 53
+     },
+     {
+      "id": "u4e1hzt_Gew",
+      "title": "ISHOWSPEED ENTERS BRAWL STARS!",
+      "channel": "Brawl Stars",
+      "subs": 26800000,
+      "views": 7878799,
+      "likes": 241351,
+      "published": "2026-12-31T16:09:28Z",
+      "seconds": 98,
+      "ratio": 0.29,
+      "rank": 56
+     },
+     {
+      "id": "f1eCLOX_0Fk",
+      "title": "피파4 오늘 꼭 사야할 떡락선수 모음",
+      "channel": "나현우",
+      "subs": 156000,
+      "views": 56863,
+      "likes": 231,
+      "published": "2026-12-31T18:50:25Z",
+      "seconds": 59,
+      "ratio": 0.36,
+      "rank": 188
+     }
+    ]
+   },
+   "US": {
+    "name": "미국",
+    "videos": [
+     {
+      "id": "0ng5sW5To04",
+      "title": "Rap Up 2026",
+      "channel": "Uncle Murda - Topic",
+      "subs": 59200,
+      "views": 261043,
+      "likes": 13590,
+      "published": "2026-12-31T10:00:11Z",
+      "seconds": 1247,
+      "ratio": 4.41,
+      "rank": 1
+     },
+     {
+      "id": "RoyE9AezTF4",
+      "title": "ROBLOX THATS NOT AUNTIE…",
+      "channel": "Techys",
+      "subs": 1220000,
+      "views": 472908,
+      "likes": 6282,
+      "published": "2027-01-01T16:00:12Z",
+      "seconds": 1858,
+      "ratio": 0.39,
+      "rank": 3
+     },
+     {
+      "id": "7efluElb2sY",
+      "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
+      "channel": "Star Wars Theory",
+      "subs": 3390000,
+      "views": 59473,
+      "likes": 2184,
+      "published": "2027-01-01T19:51:31Z",
+      "seconds": 646,
+      "ratio": 0.02,
+      "rank": 5
+     },
+     {
+      "id": "-Hq69UW8nBc",
+      "title": "RIDING THE MOON | Moon Sweepers - Part 2",
+      "channel": "Markiplier",
+      "subs": 39000000,
+      "views": 375155,
+      "likes": 18910,
+      "published": "2027-01-01T18:31:20Z",
+      "seconds": 4278,
+      "ratio": 0.01,
+      "rank": 6
+     },
+     {
+      "id": "EH3CO7DrpnI",
+      "title": "Tony Camargo - El Año Viejo (Letra) | \"ay, yo no olvido al año viejo\"",
+      "channel": "jostland.",
+      "subs": 2110000,
+      "views": 2465235,
+      "likes": 7456,
+      "published": "2026-12-31T14:35:21Z",
+      "seconds": 186,
+      "ratio": 1.17,
+      "rank": 7
+     },
+     {
+      "id": "YZcKOoTV4ao",
+      "title": "🔴LIVE | Goose Goose Duck | NEW YEARS SPECIAL STREAM | PEANUT & FRIENDS | #BUNGULATE",
+      "channel": "TheBurntPeanut",
+      "subs": 2280000,
+      "views": 2510618,
+      "likes": 24247,
+      "published": "2027-01-01T08:21:52Z",
+      "seconds": 44125,
+      "ratio": 1.1,
+      "rank": 9
+     },
+     {
+      "id": "w7_NihOaoa8",
+      "title": "Lainey Wilson – New Year’s Eve Medley (Live from Dick Clark’s New Year’s Rockin’ Eve 2027)",
+      "channel": "Lainey Wilson",
+      "subs": 868000,
+      "views": 373569,
+      "likes": 3095,
+      "published": "2027-01-01T08:00:52Z",
+      "seconds": 378,
+      "ratio": 0.43,
+      "rank": 10
+     },
+     {
+      "id": "c9uMUSSrTpc",
+      "title": "I Entered A Duo Hunger Games Tournament With Ludwig…",
+      "channel": "Joe Bart Games",
+      "subs": 3010000,
+      "views": 269390,
+      "likes": 7041,
+      "published": "2027-01-01T16:21:32Z",
+      "seconds": 5076,
+      "ratio": 0.09,
+      "rank": 12
+     },
+     {
+      "id": "YEdzKs1okEE",
+      "title": "HOLY. FINAL AHSOKA TRAILER FULL BREAKDOWN",
+      "channel": "EckhartsLadder",
+      "subs": 1060000,
+      "views": 23060,
+      "likes": 1262,
+      "published": "2027-01-01T21:35:17Z",
+      "seconds": 887,
+      "ratio": 0.02,
+      "rank": 14
+     },
+     {
+      "id": "y2NsgsVaFic",
+      "title": "CHESS SPEEDRUN FROM 100 to 2000 (Episode 1)",
+      "channel": "GothamChess",
+      "subs": 10600000,
+      "views": 888996,
+      "likes": 32499,
+      "published": "2027-01-01T18:45:08Z",
+      "seconds": 2431,
+      "ratio": 0.08,
+      "rank": 15
+     }
+    ],
+    "shorts": [
+     {
+      "id": "fxsU7IsaJm0",
+      "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
+      "channel": "Star Wars",
+      "subs": 4330000,
+      "views": 2753435,
+      "likes": 57986,
+      "published": "2027-01-01T01:44:54Z",
+      "seconds": 125,
+      "ratio": 0.64,
+      "rank": 2
+     },
+     {
+      "id": "oNDlHQ0JIcQ",
+      "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
+      "channel": "T-Series Telugu",
+      "subs": 15900000,
+      "views": 21296959,
+      "likes": 496042,
+      "published": "2026-12-31T18:30:05Z",
+      "seconds": 179,
+      "ratio": 1.34,
+      "rank": 4
+     },
+     {
+      "id": "GAZ-97xOHIA",
+      "title": "P-VALLEY SEASON 3 EPISODE 7 TRAILER!!!",
+      "channel": "MarcDarkTV",
+      "subs": 292000,
+      "views": 32494,
+      "likes": 599,
+      "published": "2027-01-01T06:06:43Z",
+      "seconds": 44,
+      "ratio": 0.11,
+      "rank": 8
+     },
+     {
+      "id": "jha0iNY6wJs",
+      "title": "Dracula by Stern Pinball Teaser Trailer",
+      "channel": "Stern Pinball",
+      "subs": 39300,
+      "views": 15978,
+      "likes": 333,
+      "published": "2027-01-01T17:12:29Z",
+      "seconds": 25,
+      "ratio": 0.41,
+      "rank": 11
+     },
+     {
+      "id": "qkyh-S0oG58",
+      "title": "SZA - Scorsese Baby Daddy (Official Video)",
+      "channel": "SZA",
+      "subs": 6870000,
+      "views": 982363,
+      "likes": 43519,
+      "published": "2026-12-31T17:00:06Z",
+      "seconds": 156,
+      "ratio": 0.14,
+      "rank": 13
+     },
+     {
+      "id": "HIE5koojgeI",
+      "title": "Fetty P Franklin x Trap Dickey - RIPPIN AND RUNNIN",
+      "channel": "FETTY P FRANKLIN",
+      "subs": 136000,
+      "views": 70777,
+      "likes": 4019,
+      "published": "2027-01-01T15:00:08Z",
+      "seconds": 169,
+      "ratio": 0.52,
+      "rank": 16
+     },
+     {
+      "id": "sOw8hL-19FM",
+      "title": "Star Wars Ahsoka Season 2 | Official Extended Trailer | Disney+",
+      "channel": "Star Wars Coffee",
+      "subs": 131000,
+      "views": 152258,
+      "likes": 1501,
+      "published": "2027-01-01T13:27:19Z",
+      "seconds": 162,
+      "ratio": 1.16,
+      "rank": 17
+     },
+     {
+      "id": "u4e1hzt_Gew",
+      "title": "ISHOWSPEED ENTERS BRAWL STARS!",
+      "channel": "Brawl Stars",
+      "subs": 26800000,
+      "views": 7878799,
+      "likes": 241351,
+      "published": "2026-12-31T16:09:28Z",
+      "seconds": 98,
+      "ratio": 0.29,
+      "rank": 20
+     },
+     {
+      "id": "QLHkBFPSw1w",
+      "title": "BOOGERS",
+      "channel": "Release - Topic",
+      "subs": 110,
+      "views": 43433,
+      "likes": 3527,
+      "published": "2026-12-31T10:03:06Z",
+      "seconds": 134,
+      "ratio": 394.85,
+      "rank": 28
+     },
+     {
+      "id": "Gfjw8foeB3k",
+      "title": "BigXthaPlug - ONE (Official Xclusive Visualizer)",
+      "channel": "BigXthaPlug",
+      "subs": 1950000,
+      "views": 54771,
+      "likes": 2906,
+      "published": "2027-01-01T19:00:01Z",
+      "seconds": 160,
+      "ratio": 0.03,
+      "rank": 38
+     }
+    ]
+   }
+  }
+ }
+}
