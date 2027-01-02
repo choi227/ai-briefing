@@ -1,83 +1,111 @@
 {
  "source": "https://github.com/trending?since=daily",
- "fetched": "2027-01-01 09:21 KST",
+ "fetched": "2027-01-02 09:20 KST",
  "repos": [
   {
-   "name": "0x0funky/agent-sprite-forge",
-   "today": 1260,
-   "total": 15932,
-   "lang": "Python",
-   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-  },
-  {
-   "name": "mattpocock/skills",
-   "today": 1489,
-   "total": 363589,
-   "lang": "Shell",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory."
-  },
-  {
-   "name": "KeygraphHQ/shannon",
-   "today": 207,
-   "total": 55995,
-   "lang": "TypeScript",
-   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
-  },
-  {
-   "name": "opendatalab/MinerU",
-   "today": 968,
-   "total": 90573,
-   "lang": "Python",
-   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
-  },
-  {
-   "name": "soxoj/maigret",
-   "today": 152,
-   "total": 42928,
-   "lang": "Python",
-   "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
-  },
-  {
-   "name": "firecrawl/firecrawl",
-   "today": 1189,
-   "total": 227352,
-   "lang": "TypeScript",
-   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
-  },
-  {
-   "name": "shinyobjectz/raea",
-   "today": 318,
-   "total": 9554,
-   "lang": "TypeScript",
-   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
-  },
-  {
-   "name": "hatchet-dev/hatchet",
-   "today": 35,
-   "total": 8751,
-   "lang": "Go",
-   "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
-  },
-  {
-   "name": "bytedance/deer-flow",
-   "today": 376,
-   "total": 88274,
-   "lang": "Python",
-   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
-  },
-  {
    "name": "physicsdolphin/nv-uefi-unlocker",
-   "today": 1774,
-   "total": 7760,
+   "today": 1564,
+   "total": 9559,
    "lang": "Rust",
    "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
   },
   {
+   "name": "mattpocock/skills",
+   "today": 1051,
+   "total": 364807,
+   "lang": "Shell",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory."
+  },
+  {
+   "name": "firecrawl/firecrawl",
+   "today": 909,
+   "total": 228327,
+   "lang": "TypeScript",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+  },
+  {
+   "name": "t8y2/motty",
+   "today": 124,
+   "total": 6902,
+   "lang": "Go",
+   "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
+  },
+  {
+   "name": "AlexsJones/llmfit",
+   "today": 45,
+   "total": 42467,
+   "lang": "Rust",
+   "desc": "Hundreds of models & providers. One command to find what runs on your hardware."
+  },
+  {
    "name": "OpenBMB/MiniCPM-o",
-   "today": 213,
-   "total": 28036,
+   "today": 362,
+   "total": 28368,
    "lang": "Python",
    "desc": "See, listen, and speak while thinking and acting."
+  },
+  {
+   "name": "KeygraphHQ/shannon",
+   "today": 444,
+   "total": 56459,
+   "lang": "TypeScript",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+  },
+  {
+   "name": "soxoj/maigret",
+   "today": 684,
+   "total": 43749,
+   "lang": "Python",
+   "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+  },
+  {
+   "name": "google/osv-scanner",
+   "today": 144,
+   "total": 12626,
+   "lang": "Go",
+   "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
+  },
+  {
+   "name": "LadybirdBrowser/ladybird",
+   "today": 161,
+   "total": 73608,
+   "lang": "Rust",
+   "desc": "Truly independent web browser"
+  },
+  {
+   "name": "unslothai/unsloth",
+   "today": 200,
+   "total": 86594,
+   "lang": "Python",
+   "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+  },
+  {
+   "name": "huggingface/speech-to-speech",
+   "today": 195,
+   "total": 14749,
+   "lang": "Python",
+   "desc": "Build voice agents with open-source models"
+  },
+  {
+   "name": "hatchet-dev/hatchet",
+   "today": 309,
+   "total": 9130,
+   "lang": "Go",
+   "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+  },
+  {
+   "name": "NVIDIA/SkillEvaluator",
+   "today": 177,
+   "total": 5861,
+   "lang": "Python",
+   "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository."
+  },
+  {
+   "name": "DavidHDev/react-bits",
+   "today": 397,
+   "total": 56679,
+   "lang": "JavaScript",
+   "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
   }
  ]
 }
